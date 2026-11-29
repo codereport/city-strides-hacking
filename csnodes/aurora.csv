@@ -2653,7 +2653,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9825003,-79.4702097,2,Richardson Drive (413),a,Richardson Drive,29,5377448,93212413,Aurora,37870
 43.9825037,-79.4810704,2,Seaton Drive (573),a,Seaton Drive,48,5377343,92579573,Aurora,37870
 43.9825037,-79.4810704,2,Knowles Crescent (618),a,Knowles Crescent,40,5377447,93206618,Aurora,37870
-43.9825121,-79.4884909,2,Marsh Harbour (395),a,Marsh Harbour,15,5377300,92313395,Aurora,37870
 43.9825131,-79.4522774,2,Ken Sinclair Crescent (090),a,Ken Sinclair Crescent,20,15729498,328456090,Aurora,37870
 43.9825168,-79.4726614,2,Davidson Road (472),a,Davidson Road,29,5377468,93299472,Aurora,37870
 43.9825276,-79.4700783,2,Davis Road (607),a,Davis Road,25,5377416,477977607,Aurora,37870
@@ -2664,57 +2663,34 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9825629,-79.4633556,2,Yonge Street (515),a,Yonge Street,267,5377116,91404515,Aurora,37870
 43.9825629,-79.4633556,2,Yonge Street (716),a,Yonge Street,267,5377116,91404716,Aurora,37870
 43.9825669,-79.4699119,2,Davis Road (363),a,Davis Road,25,5377416,93026363,Aurora,37870
-43.9825762,-79.4848038,2,Dennis Reed Court (059),a,Dennis Reed Court,38,23994011,560835059,Aurora,37870
-43.9825803,-79.4848492,2,Dennis Reed Court (058),a,Dennis Reed Court,38,23994011,560835058,Aurora,37870
-43.9825829,-79.4847591,2,Dennis Reed Court (060),a,Dennis Reed Court,38,23994011,560835060,Aurora,37870
 43.9825919,-79.4674535,2,Poplar Crescent (327),a,Poplar Crescent,36,5377376,92807327,Aurora,37870
-43.9825948,-79.4848902,2,Dennis Reed Court (057),a,Dennis Reed Court,38,23994011,560835057,Aurora,37870
-43.9825998,-79.4847198,2,Dennis Reed Court (061),a,Dennis Reed Court,38,23994011,560835061,Aurora,37870
 43.9826124,-79.4534596,2,Falconwood Hollow (523),a,Falconwood Hollow,7,5377204,91698523,Aurora,37870
-43.9826181,-79.4849224,2,Dennis Reed Court (056),a,Dennis Reed Court,38,23994011,560835056,Aurora,37870
-43.9826249,-79.4846903,2,Dennis Reed Court (052),a,Dennis Reed Court,38,23994011,560835052,Aurora,37870
 43.9826295,-79.4727072,2,Bailey Crescent (640),a,Bailey Crescent,17,5377350,92626640,Aurora,37870
 43.9826295,-79.4727072,2,Davidson Road (474),a,Davidson Road,29,5377468,93299474,Aurora,37870
 43.9826467,-79.4656291,2,Henderson Drive (766),a,Henderson Drive,56,5377117,91411766,Aurora,37870
-43.9826477,-79.4849423,2,Dennis Reed Court (055),a,Dennis Reed Court,38,23994011,560835055,Aurora,37870
-43.9826554,-79.4846739,2,Dennis Reed Court (053),a,Dennis Reed Court,38,23994011,560835053,Aurora,37870
 43.9826617,-79.4741697,2,Patrick Drive (996),a,Patrick Drive,18,5377347,92610996,Aurora,37870
 43.9826654,-79.4549455,2,Jarvis Avenue (598),a,Jarvis Avenue,15,5377201,91694598,Aurora,37870
 43.9826714,-79.4795639,2,Glass Drive (805),a,Glass Drive,30,5377297,92290805,Aurora,37870
 43.9826742,-79.4693997,2,Davis Road (367),a,Davis Road,25,5377416,93026367,Aurora,37870
 43.9826744,-79.471452,2,Bailey Crescent (632),a,Bailey Crescent,17,5377350,92626632,Aurora,37870
-43.9826804,-79.4849477,2,Dennis Reed Court (054),a,Dennis Reed Court,38,23994011,560835054,Aurora,37870
 43.9826849,-79.4663289,2,Poplar Crescent (329),a,Poplar Crescent,36,5377376,92807329,Aurora,37870
-43.982688,-79.484672,2,Dennis Reed Court (062),a,Dennis Reed Court,38,23994011,560835062,Aurora,37870
 43.9826919,-79.482364,2,Morning Crescent (804),a,Morning Crescent,17,5377387,92869804,Aurora,37870
 43.9826965,-79.4517946,2,Ken Sinclair Crescent (089),a,Ken Sinclair Crescent,20,15729498,328456089,Aurora,37870
 43.9827091,-79.4750485,2,Glass Drive (816),a,Glass Drive,30,5377297,92290816,Aurora,37870
-43.9827125,-79.484938,2,Dennis Reed Court (051),a,Dennis Reed Court,38,23994011,560835051,Aurora,37870
-43.9827193,-79.484685,2,Dennis Reed Court (063),a,Dennis Reed Court,38,23994011,560835063,Aurora,37870
 43.982721,-79.4722667,2,Bailey Crescent (639),a,Bailey Crescent,17,5377350,92626639,Aurora,37870
-43.9827407,-79.4849144,2,Dennis Reed Court (050),a,Dennis Reed Court,38,23994011,560835050,Aurora,37870
-43.982746,-79.4847113,2,Dennis Reed Court (040),a,Dennis Reed Court,38,23994011,560835040,Aurora,37870
-43.982746,-79.4847113,2,Dennis Reed Court (207),a,Dennis Reed Court,38,23994011,579512207,Aurora,37870
 43.9827476,-79.4690429,2,Davis Road (372),a,Davis Road,25,5377416,93026372,Aurora,37870
 43.9827501,-79.4567408,2,Industrial Parkway South (961),a,Industrial Parkway South,129,5377248,91900961,Aurora,37870
 43.9827507,-79.4515589,2,Ken Sinclair Crescent (295),a,Ken Sinclair Crescent,20,15729498,334957295,Aurora,37870
-43.9827616,-79.4848795,2,Dennis Reed Court (067),a,Dennis Reed Court,38,23994011,560835067,Aurora,37870
 43.982762,-79.4515141,2,Ken Sinclair Crescent (088),a,Ken Sinclair Crescent,20,15729498,328456088,Aurora,37870
-43.9827651,-79.4847482,2,Dennis Reed Court (064),a,Dennis Reed Court,38,23994011,560835064,Aurora,37870
 43.9827659,-79.4742931,2,Patrick Drive (997),a,Patrick Drive,18,5377347,92610997,Aurora,37870
-43.9827723,-79.4847814,2,Dennis Reed Court (065),a,Dennis Reed Court,38,23994011,560835065,Aurora,37870
-43.9827733,-79.4848371,2,Dennis Reed Court (066),a,Dennis Reed Court,38,23994011,560835066,Aurora,37870
 43.9827741,-79.4714854,2,Bailey Crescent (633),a,Bailey Crescent,17,5377350,92626633,Aurora,37870
-43.9827746,-79.4848055,2,Dennis Reed Court (070),a,Dennis Reed Court,38,23994011,560835070,Aurora,37870
 43.9827753,-79.4514487,2,Ken Sinclair Crescent (087),a,Ken Sinclair Crescent,20,15729498,328456087,Aurora,37870
-43.982776,-79.4846824,2,Dennis Reed Court (069),a,Dennis Reed Court,38,23994011,560835069,Aurora,37870
 43.9827775,-79.4509577,2,Match Point Court (072),a,Match Point Court,15,15729497,328456072,Aurora,37870
 43.9827775,-79.4509577,2,Ken Sinclair Crescent (084),a,Ken Sinclair Crescent,20,15729498,328456084,Aurora,37870
 43.9827825,-79.4514071,2,Ken Sinclair Crescent (086),a,Ken Sinclair Crescent,20,15729498,328456086,Aurora,37870
 43.9827825,-79.4514071,2,Timberlane Boulevard (100),a,Timberlane Boulevard,7,15729499,328456100,Aurora,37870
 43.9827927,-79.4719616,2,Bailey Crescent (638),a,Bailey Crescent,17,5377350,92626638,Aurora,37870
 43.9828047,-79.4513214,2,Ken Sinclair Crescent (294),a,Ken Sinclair Crescent,20,15729498,334957294,Aurora,37870
-43.9828101,-79.4846239,2,Dennis Reed Court (068),a,Dennis Reed Court,38,23994011,560835068,Aurora,37870
 43.9828131,-79.451108,2,Ken Sinclair Crescent (293),a,Ken Sinclair Crescent,20,15729498,334957293,Aurora,37870
 43.9828173,-79.4823109,2,Morning Crescent (807),a,Morning Crescent,17,5377387,92869807,Aurora,37870
 43.9828219,-79.4797999,2,Glass Drive (804),a,Glass Drive,30,5377297,92290804,Aurora,37870
@@ -2729,9 +2705,7 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9828528,-79.4744433,2,Patrick Drive (998),a,Patrick Drive,18,5377347,92610998,Aurora,37870
 43.9828564,-79.4714945,2,Bailey Crescent (634),a,Bailey Crescent,17,5377350,92626634,Aurora,37870
 43.982866,-79.4717384,2,Bailey Crescent (637),a,Bailey Crescent,17,5377350,92626637,Aurora,37870
-43.9828788,-79.4844309,2,Dennis Reed Court (041),a,Dennis Reed Court,38,23994011,560835041,Aurora,37870
 43.9828874,-79.4535357,2,Falconwood Hollow (522),a,Falconwood Hollow,7,5377204,91698522,Aurora,37870
-43.9829004,-79.4872216,2,Marsh Harbour (399),a,Marsh Harbour,15,5377300,92313399,Aurora,37870
 43.982902,-79.4529284,2,Ken Sinclair Crescent (093),a,Ken Sinclair Crescent,20,15729498,328456093,Aurora,37870
 43.9829041,-79.4716449,2,Bailey Crescent (636),a,Bailey Crescent,17,5377350,92626636,Aurora,37870
 43.9829097,-79.4548254,2,Jarvis Avenue (595),a,Jarvis Avenue,15,5377201,91694595,Aurora,37870
@@ -2739,77 +2713,41 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9829199,-79.4745544,2,Patrick Drive (098),a,Patrick Drive,18,5377347,334957098,Aurora,37870
 43.9829253,-79.412743,2,Leslie Street (693),a,Leslie Street,225,5377572,486769693,Aurora,37870
 43.982928,-79.4799821,2,Glass Drive (803),a,Glass Drive,30,5377297,92290803,Aurora,37870
-43.9829399,-79.4891658,2,Kenneth Campbell Court (023),a,Kenneth Campbell Court,29,23994010,560835023,Aurora,37870
 43.982941,-79.4745894,2,Patrick Drive (605),a,Patrick Drive,18,5377347,477977605,Aurora,37870
-43.982944,-79.4892112,2,Kenneth Campbell Court (024),a,Kenneth Campbell Court,29,23994010,560835024,Aurora,37870
 43.9829446,-79.4528967,2,Ken Sinclair Crescent (094),a,Ken Sinclair Crescent,20,15729498,328456094,Aurora,37870
-43.9829466,-79.4891211,2,Kenneth Campbell Court (022),a,Kenneth Campbell Court,29,23994010,560835022,Aurora,37870
 43.9829466,-79.4747495,2,Glass Drive (817),a,Glass Drive,30,5377297,92290817,Aurora,37870
 43.9829483,-79.4634413,2,Yonge Street (615),a,Yonge Street,267,5377116,91404615,Aurora,37870
 43.9829483,-79.4634413,2,Yonge Street (717),a,Yonge Street,267,5377116,91404717,Aurora,37870
 43.982951,-79.4535533,2,Falconwood Hollow (521),a,Falconwood Hollow,7,5377204,91698521,Aurora,37870
-43.9829585,-79.4892522,2,Kenneth Campbell Court (025),a,Kenneth Campbell Court,29,23994010,560835025,Aurora,37870
 43.9829611,-79.4822948,2,Morning Crescent (809),a,Morning Crescent,17,5377387,92869809,Aurora,37870
-43.9829635,-79.4890818,2,Kenneth Campbell Court (021),a,Kenneth Campbell Court,29,23994010,560835021,Aurora,37870
-43.9829645,-79.4866215,2,Marsh Harbour (402),a,Marsh Harbour,15,5377300,92313402,Aurora,37870
 43.9829712,-79.463607,2,Yonge Street (620),a,Yonge Street,267,5377116,91404620,Aurora,37870
 43.9829729,-79.4655903,2,Henderson Drive (778),a,Henderson Drive,56,5377117,91411778,Aurora,37870
-43.9829792,-79.4863717,2,Marsh Harbour (404),a,Marsh Harbour,15,5377300,92313404,Aurora,37870
-43.9829818,-79.4892844,2,Kenneth Campbell Court (026),a,Kenneth Campbell Court,29,23994010,560835026,Aurora,37870
 43.9829869,-79.4684756,2,Davis Road (381),a,Davis Road,25,5377416,93026381,Aurora,37870
-43.9829876,-79.4841068,2,Dennis Reed Court (047),a,Dennis Reed Court,38,23994011,560835047,Aurora,37870
-43.9829886,-79.4890523,2,Kenneth Campbell Court (020),a,Kenneth Campbell Court,29,23994010,560835020,Aurora,37870
 43.9829955,-79.4526477,2,Ken Sinclair Crescent (095),a,Ken Sinclair Crescent,20,15729498,328456095,Aurora,37870
 43.9829972,-79.4746823,2,Glass Drive (818),a,Glass Drive,30,5377297,92290818,Aurora,37870
 43.9829972,-79.4746823,2,Patrick Drive (999),a,Patrick Drive,18,5377347,92610999,Aurora,37870
-43.9830114,-79.4893043,2,Kenneth Campbell Court (027),a,Kenneth Campbell Court,29,23994010,560835027,Aurora,37870
-43.9830191,-79.4890359,2,Kenneth Campbell Court (019),a,Kenneth Campbell Court,29,23994010,560835019,Aurora,37870
 43.983023,-79.4636199,2,Yonge Street (582),a,Yonge Street,267,5377116,91404582,Aurora,37870
 43.983023,-79.4636199,2,Yonge Street (619),a,Yonge Street,267,5377116,91404619,Aurora,37870
 43.9830284,-79.4801966,2,Glass Drive (802),a,Glass Drive,30,5377297,92290802,Aurora,37870
 43.9830291,-79.4561065,2,Industrial Parkway South (960),a,Industrial Parkway South,129,5377248,91900960,Aurora,37870
-43.9830441,-79.4893097,2,Kenneth Campbell Court (028),a,Kenneth Campbell Court,29,23994010,560835028,Aurora,37870
-43.9830464,-79.4860084,2,Marsh Harbour (407),a,Marsh Harbour,15,5377300,92313407,Aurora,37870
-43.9830517,-79.489034,2,Kenneth Campbell Court (037),a,Kenneth Campbell Court,29,23994010,560835037,Aurora,37870
 43.98306,-79.4524039,2,Ken Sinclair Crescent (096),a,Ken Sinclair Crescent,20,15729498,328456096,Aurora,37870
-43.9830762,-79.4893,2,Kenneth Campbell Court (029),a,Kenneth Campbell Court,29,23994010,560835029,Aurora,37870
-43.9830766,-79.4838077,2,Dennis Reed Court (206),a,Dennis Reed Court,38,23994011,579512206,Aurora,37870
 43.9830777,-79.465559,2,Henderson Drive (779),a,Henderson Drive,56,5377117,91411779,Aurora,37870
 43.9830786,-79.4823292,2,Morning Crescent (811),a,Morning Crescent,17,5377387,92869811,Aurora,37870
-43.983083,-79.489047,2,Kenneth Campbell Court (036),a,Kenneth Campbell Court,29,23994010,560835036,Aurora,37870
-43.9830941,-79.4837714,2,Dennis Reed Court (205),a,Dennis Reed Court,38,23994011,579512205,Aurora,37870
-43.9831044,-79.4892764,2,Kenneth Campbell Court (030),a,Kenneth Campbell Court,29,23994010,560835030,Aurora,37870
-43.9831097,-79.4890733,2,Kenneth Campbell Court (035),a,Kenneth Campbell Court,29,23994010,560835035,Aurora,37870
 43.9831107,-79.4636407,2,Yonge Street (580),a,Yonge Street,267,5377116,91404580,Aurora,37870
-43.9831126,-79.4837486,2,Dennis Reed Court (204),a,Dennis Reed Court,38,23994011,579512204,Aurora,37870
-43.9831233,-79.4856947,2,Marsh Harbour (408),a,Marsh Harbour,15,5377300,92313408,Aurora,37870
 43.9831245,-79.4804095,2,Glass Drive (801),a,Glass Drive,30,5377297,92290801,Aurora,37870
-43.9831253,-79.4892415,2,Kenneth Campbell Court (031),a,Kenneth Campbell Court,29,23994010,560835031,Aurora,37870
-43.9831288,-79.4891102,2,Kenneth Campbell Court (016),a,Kenneth Campbell Court,29,23994010,560835016,Aurora,37870
-43.9831288,-79.4891102,2,Kenneth Campbell Court (452),a,Kenneth Campbell Court,29,23994010,579512452,Aurora,37870
-43.983136,-79.4891434,2,Kenneth Campbell Court (034),a,Kenneth Campbell Court,29,23994010,560835034,Aurora,37870
-43.983137,-79.4891991,2,Kenneth Campbell Court (032),a,Kenneth Campbell Court,29,23994010,560835032,Aurora,37870
-43.9831383,-79.4891675,2,Kenneth Campbell Court (033),a,Kenneth Campbell Court,29,23994010,560835033,Aurora,37870
-43.9831407,-79.4837313,2,Dennis Reed Court (203),a,Dennis Reed Court,38,23994011,579512203,Aurora,37870
 43.983159,-79.4547999,2,Jarvis Avenue (152),a,Jarvis Avenue,15,5377201,389655152,Aurora,37870
 43.9831596,-79.4745586,2,Glass Drive (819),a,Glass Drive,30,5377297,92290819,Aurora,37870
 43.9831617,-79.4498813,2,Beacon Hall Drive (430),a,Beacon Hall Drive,22,5377205,91701430,Aurora,37870
 43.9831625,-79.4681548,2,Davis Road (383),a,Davis Road,25,5377416,93026383,Aurora,37870
-43.9831665,-79.489045,2,Kenneth Campbell Court (451),a,Kenneth Campbell Court,29,23994010,579512451,Aurora,37870
-43.9831689,-79.4837317,2,Dennis Reed Court (202),a,Dennis Reed Court,38,23994011,579512202,Aurora,37870
 43.9831707,-79.4805119,2,Glass Drive (800),a,Glass Drive,30,5377297,92290800,Aurora,37870
 43.9831707,-79.4805119,2,Seaton Drive (579),a,Seaton Drive,48,5377343,92579579,Aurora,37870
 43.9831943,-79.452137,2,Ken Sinclair Crescent (097),a,Ken Sinclair Crescent,20,15729498,328456097,Aurora,37870
-43.9831948,-79.4889693,2,Kenneth Campbell Court (450),a,Kenneth Campbell Court,29,23994010,579512450,Aurora,37870
 43.9831955,-79.4654679,2,Henderson Drive (750),a,Henderson Drive,56,5377117,91411750,Aurora,37870
 43.9831955,-79.4654679,2,Henderson Drive (781),a,Henderson Drive,56,5377117,91411781,Aurora,37870
 43.9832042,-79.4547923,2,Jarvis Avenue (592),a,Jarvis Avenue,15,5377201,91694592,Aurora,37870
-43.9832093,-79.4853933,2,Marsh Harbour (410),a,Marsh Harbour,15,5377300,92313410,Aurora,37870
 43.9832117,-79.4730083,2,Davidson Road (478),a,Davidson Road,29,5377468,93299478,Aurora,37870
-43.9832206,-79.4837454,2,Dennis Reed Court (201),a,Dennis Reed Court,38,23994011,579512201,Aurora,37870
 43.9832208,-79.4828617,2,Simmons Crescent (181),a,Simmons Crescent,40,5377315,92421181,Aurora,37870
 43.9832214,-79.4829116,2,Simmons Crescent (182),a,Simmons Crescent,40,5377315,92421182,Aurora,37870
-43.9832263,-79.485318,2,Marsh Harbour (412),a,Marsh Harbour,15,5377300,92313412,Aurora,37870
 43.9832371,-79.4547898,2,Vandorf Sideroad (772),a,Vandorf Sideroad,75,5377191,91652772,Aurora,37870
 43.9832371,-79.4547898,2,Jarvis Avenue (589),a,Jarvis Avenue,15,5377201,91694589,Aurora,37870
 43.9832376,-79.482774,2,Simmons Crescent (180),a,Simmons Crescent,40,5377315,92421180,Aurora,37870
@@ -2819,11 +2757,9 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9832517,-79.4516139,2,Timberlane Boulevard (297),a,Timberlane Boulevard,7,15729499,334957297,Aurora,37870
 43.983252,-79.4557489,2,Industrial Parkway South (959),a,Industrial Parkway South,129,5377248,91900959,Aurora,37870
 43.9832526,-79.4655967,2,Henderson Drive (256),a,Henderson Drive,56,5377117,328455256,Aurora,37870
-43.9832527,-79.4852675,2,Marsh Harbour (414),a,Marsh Harbour,15,5377300,92313414,Aurora,37870
 43.9832581,-79.454313,2,Vandorf Sideroad (770),a,Vandorf Sideroad,75,5377191,91652770,Aurora,37870
 43.9832582,-79.4823818,2,Morning Crescent (813),a,Morning Crescent,17,5377387,92869813,Aurora,37870
 43.9832685,-79.4518559,2,Ken Sinclair Crescent (296),a,Ken Sinclair Crescent,20,15729498,334957296,Aurora,37870
-43.9832703,-79.4852421,2,Marsh Harbour (416),a,Marsh Harbour,15,5377300,92313416,Aurora,37870
 43.983278,-79.4549114,2,Vandorf Sideroad (773),a,Vandorf Sideroad,75,5377191,91652773,Aurora,37870
 43.9833019,-79.4804081,2,Seaton Drive (583),a,Seaton Drive,48,5377343,92579583,Aurora,37870
 43.9833025,-79.4517839,2,Ken Sinclair Crescent (098),a,Ken Sinclair Crescent,20,15729498,328456098,Aurora,37870
@@ -2836,26 +2772,21 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9833155,-79.4653424,2,Henderson Drive (782),a,Henderson Drive,56,5377117,91411782,Aurora,37870
 43.9833218,-79.4517142,2,Match Point Court (083),a,Match Point Court,15,15729497,328456083,Aurora,37870
 43.9833218,-79.4517142,2,Ken Sinclair Crescent (099),a,Ken Sinclair Crescent,20,15729498,328456099,Aurora,37870
-43.9833239,-79.4852033,2,Marsh Harbour (418),a,Marsh Harbour,15,5377300,92313418,Aurora,37870
 43.9833251,-79.4536567,2,Falconwood Hollow (519),a,Falconwood Hollow,7,5377204,91698519,Aurora,37870
-43.9833343,-79.4884732,2,Kenneth Campbell Court (449),a,Kenneth Campbell Court,29,23994010,579512449,Aurora,37870
 43.9833353,-79.4502604,2,Match Point Court (074),a,Match Point Court,15,15729497,328456074,Aurora,37870
 43.9833469,-79.451631,2,Match Point Court (082),a,Match Point Court,15,15729497,328456082,Aurora,37870
 43.9833469,-79.451631,2,Timberlane Boulevard (101),a,Timberlane Boulevard,7,15729499,328456101,Aurora,37870
 43.9833524,-79.4536623,2,Falconwood Hollow (520),a,Falconwood Hollow,7,5377204,91698520,Aurora,37870
 43.9833555,-79.4677957,2,Davis Road (388),a,Davis Road,25,5377416,93026388,Aurora,37870
-43.9833677,-79.4884302,2,Kenneth Campbell Court (448),a,Kenneth Campbell Court,29,23994010,579512448,Aurora,37870
 43.9833767,-79.4498137,2,Beacon Hall Drive (427),a,Beacon Hall Drive,22,5377205,91701427,Aurora,37870
 43.9833809,-79.4803705,2,Seaton Drive (073),a,Seaton Drive,48,5377343,440559073,Aurora,37870
 43.9833812,-79.4658871,2,Henderson Drive (751),a,Henderson Drive,56,5377117,91411751,Aurora,37870
 43.9833813,-79.4552519,2,Vandorf Sideroad (774),a,Vandorf Sideroad,75,5377191,91652774,Aurora,37870
 43.9833833,-79.412843,2,Leslie Street (697),a,Leslie Street,225,5377572,486769697,Aurora,37870
 43.9833859,-79.4743813,2,Glass Drive (821),a,Glass Drive,30,5377297,92290821,Aurora,37870
-43.9833869,-79.4852017,2,Marsh Harbour (420),a,Marsh Harbour,15,5377300,92313420,Aurora,37870
 43.9833898,-79.4514939,2,Match Point Court (292),a,Match Point Court,15,15729497,334957292,Aurora,37870
 43.9833983,-79.4819968,2,Simmons Crescent (170),a,Simmons Crescent,40,5377315,92421170,Aurora,37870
 43.983405,-79.4555773,2,Industrial Parkway South (958),a,Industrial Parkway South,129,5377248,91900958,Aurora,37870
-43.9834086,-79.4884063,2,Kenneth Campbell Court (447),a,Kenneth Campbell Court,29,23994010,579512447,Aurora,37870
 43.9834106,-79.4536753,2,Vandorf Sideroad (768),a,Vandorf Sideroad,75,5377191,91652768,Aurora,37870
 43.9834106,-79.4536753,2,Falconwood Hollow (518),a,Falconwood Hollow,7,5377204,91698518,Aurora,37870
 43.9834112,-79.4730642,2,Davidson Road (479),a,Davidson Road,29,5377468,93299479,Aurora,37870
@@ -2867,8 +2798,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9834364,-79.4730689,2,Davidson Road (481),a,Davidson Road,29,5377468,93299481,Aurora,37870
 43.9834366,-79.4498307,2,Beacon Hall Drive (424),a,Beacon Hall Drive,22,5377205,91701424,Aurora,37870
 43.9834418,-79.4818835,2,Simmons Crescent (172),a,Simmons Crescent,40,5377315,92421172,Aurora,37870
-43.9834502,-79.485225,2,Marsh Harbour (423),a,Marsh Harbour,15,5377300,92313423,Aurora,37870
-43.983455,-79.4884109,2,Kenneth Campbell Court (446),a,Kenneth Campbell Court,29,23994010,579512446,Aurora,37870
 43.9834597,-79.4818706,2,Simmons Crescent (173),a,Simmons Crescent,40,5377315,92421173,Aurora,37870
 43.9834598,-79.4803447,2,Seaton Drive (588),a,Seaton Drive,48,5377343,92579588,Aurora,37870
 43.9834723,-79.4676991,2,Davis Road (395),a,Davis Road,25,5377416,93026395,Aurora,37870
@@ -2878,45 +2807,34 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9834845,-79.4554961,2,Industrial Parkway South (956),a,Industrial Parkway South,129,5377248,91900956,Aurora,37870
 43.9834852,-79.4128652,2,Leslie Street (692),a,Leslie Street,225,5377572,486769692,Aurora,37870
 43.9834954,-79.4818447,2,Simmons Crescent (174),a,Simmons Crescent,40,5377315,92421174,Aurora,37870
-43.9835006,-79.4884411,2,Kenneth Campbell Court (445),a,Kenneth Campbell Court,29,23994010,579512445,Aurora,37870
 43.983501,-79.4694217,2,Jones Court (194),a,Jones Court,10,5377318,92432194,Aurora,37870
 43.9835086,-79.4743216,2,Glass Drive (683),a,Glass Drive,30,5377297,328455683,Aurora,37870
-43.9835186,-79.4897122,2,Cranberry Lane (038),a,Cranberry Lane,59,5377407,92978038,Aurora,37870
-43.9835204,-79.4898493,2,Cranberry Lane (037),a,Cranberry Lane,59,5377407,92978037,Aurora,37870
 43.9835224,-79.481844,2,Simmons Crescent (175),a,Simmons Crescent,40,5377315,92421175,Aurora,37870
 43.9835261,-79.4733128,2,Murray Drive (563),a,Murray Drive,111,5377469,93311563,Aurora,37870
 43.9835301,-79.4730857,2,Davidson Road (483),a,Davidson Road,29,5377468,93299483,Aurora,37870
 43.9835301,-79.4730857,2,Murray Drive (562),a,Murray Drive,111,5377469,93311562,Aurora,37870
 43.9835313,-79.4738817,2,Murray Drive (564),a,Murray Drive,111,5377469,93311564,Aurora,37870
 43.9835321,-79.4676894,2,Davis Road (399),a,Davis Road,25,5377416,93026399,Aurora,37870
-43.9835336,-79.4894874,2,Cranberry Lane (040),a,Cranberry Lane,59,5377407,92978040,Aurora,37870
 43.9835391,-79.4648777,2,Henderson Drive (785),a,Henderson Drive,56,5377117,91411785,Aurora,37870
-43.9835401,-79.4899735,2,Cranberry Lane (036),a,Cranberry Lane,59,5377407,92978036,Aurora,37870
 43.9835476,-79.4501799,2,Match Point Court (075),a,Match Point Court,15,15729497,328456075,Aurora,37870
-43.9835615,-79.4838712,2,Dennis Reed Court (200),a,Dennis Reed Court,38,23994011,579512200,Aurora,37870
 43.9835617,-79.4728755,2,Murray Drive (561),a,Murray Drive,111,5377469,93311561,Aurora,37870
 43.9835642,-79.4692745,2,Jones Court (195),a,Jones Court,10,5377318,92432195,Aurora,37870
 43.983569,-79.4803018,2,Seaton Drive (074),a,Seaton Drive,48,5377343,440559074,Aurora,37870
 43.9835718,-79.4741757,2,Murray Drive (082),a,Murray Drive,111,5377469,440559082,Aurora,37870
-43.983587,-79.490122,2,Cranberry Lane (035),a,Cranberry Lane,59,5377407,92978035,Aurora,37870
 43.9835875,-79.474289,2,Glass Drive (822),a,Glass Drive,30,5377297,92290822,Aurora,37870
 43.9835875,-79.474289,2,Murray Drive (565),a,Murray Drive,111,5377469,93311565,Aurora,37870
 43.98359,-79.4512475,2,Match Point Court (080),a,Match Point Court,15,15729497,328456080,Aurora,37870
 43.9835911,-79.466767,2,Mosaics Avenue (386),a,Mosaics Avenue,33,5377320,92443386,Aurora,37870
-43.983593,-79.4892116,2,Cranberry Lane (041),a,Cranberry Lane,59,5377407,92978041,Aurora,37870
 43.9836,-79.4646764,2,Henderson Drive (752),a,Henderson Drive,56,5377117,91411752,Aurora,37870
 43.9836,-79.4646764,2,Henderson Drive (786),a,Henderson Drive,56,5377117,91411786,Aurora,37870
 43.9836032,-79.4818295,2,Simmons Crescent (176),a,Simmons Crescent,40,5377315,92421176,Aurora,37870
-43.9836114,-79.4901877,2,Cranberry Lane (034),a,Cranberry Lane,59,5377407,92978034,Aurora,37870
 43.9836156,-79.4744021,2,Murray Drive (385),a,Murray Drive,111,5377469,328455385,Aurora,37870
 43.9836218,-79.4744355,2,Murray Drive (566),a,Murray Drive,111,5377469,93311566,Aurora,37870
 43.9836278,-79.480288,2,Seaton Drive (075),a,Seaton Drive,48,5377343,440559075,Aurora,37870
-43.9836303,-79.4902433,2,Cranberry Lane (033),a,Cranberry Lane,59,5377407,92978033,Aurora,37870
 43.9836363,-79.4690855,2,Jones Court (196),a,Jones Court,10,5377318,92432196,Aurora,37870
 43.983641,-79.4724714,2,Murray Drive (560),a,Murray Drive,111,5377469,93311560,Aurora,37870
 43.9836518,-79.4643822,2,Henderson Drive (753),a,Henderson Drive,56,5377117,91411753,Aurora,37870
 43.9836533,-79.4637687,2,Yonge Street (578),a,Yonge Street,267,5377116,91404578,Aurora,37870
-43.9836562,-79.4902906,2,Cranberry Lane (895),a,Cranberry Lane,59,5377407,438001895,Aurora,37870
 43.9836713,-79.4636145,2,Yonge Street (617),a,Yonge Street,267,5377116,91404617,Aurora,37870
 43.9836714,-79.4517553,2,Timberlane Boulevard (298),a,Timberlane Boulevard,7,15729499,334957298,Aurora,37870
 43.983674,-79.467726,2,Davis Road (402),a,Davis Road,25,5377416,93026402,Aurora,37870
@@ -2924,7 +2842,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9836806,-79.4802691,2,Seaton Drive (590),a,Seaton Drive,48,5377343,92579590,Aurora,37870
 43.9836816,-79.4398718,2,Benville Crescent (233),a,Benville Crescent,10,5377200,91693233,Aurora,37870
 43.9836816,-79.4398718,2,Crossing Bridge Place (956),a,Crossing Bridge Place,11,5377603,94123956,Aurora,37870
-43.9836827,-79.4903326,2,Cranberry Lane (894),a,Cranberry Lane,59,5377407,438001894,Aurora,37870
 43.9836835,-79.4406915,2,Crossing Bridge Place (954),a,Crossing Bridge Place,11,5377603,94123954,Aurora,37870
 43.983695,-79.4746901,2,Murray Drive (567),a,Murray Drive,111,5377469,93311567,Aurora,37870
 43.9837014,-79.4409904,2,Crossing Bridge Place (952),a,Crossing Bridge Place,11,5377603,94123952,Aurora,37870
@@ -2934,7 +2851,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.983717,-79.4412496,2,Crossing Bridge Place (950),a,Crossing Bridge Place,11,5377603,94123950,Aurora,37870
 43.983717,-79.4412496,2,Crossing Bridge Place (951),a,Crossing Bridge Place,11,5377603,94123951,Aurora,37870
 43.9837174,-79.440225,2,Crossing Bridge Place (955),a,Crossing Bridge Place,11,5377603,94123955,Aurora,37870
-43.983726,-79.4904177,2,Cranberry Lane (032),a,Cranberry Lane,59,5377407,92978032,Aurora,37870
 43.983729,-79.4689058,2,Jones Court (197),a,Jones Court,10,5377318,92432197,Aurora,37870
 43.9837375,-79.463904,2,Henderson Drive (754),a,Henderson Drive,56,5377117,91411754,Aurora,37870
 43.9837406,-79.4511348,2,Match Point Court (079),a,Match Point Court,15,15729497,328456079,Aurora,37870
@@ -2945,8 +2861,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9837555,-79.4637938,2,Henderson Drive (755),a,Henderson Drive,56,5377117,91411755,Aurora,37870
 43.9837555,-79.4637938,2,Allaura Boulevard (487),a,Allaura Boulevard,33,5377193,91661487,Aurora,37870
 43.9837614,-79.4517864,2,Timberlane Boulevard (103),a,Timberlane Boulevard,7,15729499,328456103,Aurora,37870
-43.9837686,-79.4885942,2,Cranberry Lane (181),a,Cranberry Lane,59,5377407,579512181,Aurora,37870
-43.9837686,-79.4885942,2,Kenneth Campbell Court (444),a,Kenneth Campbell Court,29,23994010,579512444,Aurora,37870
 43.9837686,-79.4749107,2,Murray Drive (568),a,Murray Drive,111,5377469,93311568,Aurora,37870
 43.9837774,-79.452033,2,Vandorf Sideroad (669),a,Vandorf Sideroad,75,5377191,328455669,Aurora,37870
 43.9837791,-79.4636368,2,Yonge Street (516),a,Yonge Street,267,5377116,91404516,Aurora,37870
@@ -2958,7 +2872,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9837925,-79.4635284,2,Allaura Boulevard (490),a,Allaura Boulevard,33,5377193,91661490,Aurora,37870
 43.9837929,-79.4832337,2,Simmons Crescent (185),a,Simmons Crescent,40,5377315,92421185,Aurora,37870
 43.9838064,-79.4390309,2,Crossing Bridge Place (347),a,Crossing Bridge Place,11,5377603,363931347,Aurora,37870
-43.9838082,-79.4905029,2,Cranberry Lane (031),a,Cranberry Lane,59,5377407,92978031,Aurora,37870
 43.9838178,-79.4668357,2,Mosaics Avenue (366),a,Mosaics Avenue,33,5377320,92443366,Aurora,37870
 43.9838178,-79.4668357,2,Mosaics Avenue (372),a,Mosaics Avenue,33,5377320,92443372,Aurora,37870
 43.9838178,-79.4668357,2,Mosaics Avenue (387),a,Mosaics Avenue,33,5377320,92443387,Aurora,37870
@@ -2976,7 +2889,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9838705,-79.4664021,2,Mosaics Avenue (373),a,Mosaics Avenue,33,5377320,92443373,Aurora,37870
 43.9838713,-79.4714211,2,Murray Drive (558),a,Murray Drive,111,5377469,93311558,Aurora,37870
 43.9838718,-79.4502765,2,Match Point Court (077),a,Match Point Court,15,15729497,328456077,Aurora,37870
-43.9838728,-79.4840868,2,Dennis Reed Court (199),a,Dennis Reed Court,38,23994011,579512199,Aurora,37870
 43.9838737,-79.4832192,2,Simmons Crescent (187),a,Simmons Crescent,40,5377315,92421187,Aurora,37870
 43.9838767,-79.4630341,2,Allaura Boulevard (489),a,Allaura Boulevard,33,5377193,91661489,Aurora,37870
 43.9838767,-79.4630341,2,Allaura Boulevard (492),a,Allaura Boulevard,33,5377193,91661492,Aurora,37870
@@ -2991,7 +2903,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9839025,-79.4628057,2,Allaura Boulevard (494),a,Allaura Boulevard,33,5377193,91661494,Aurora,37870
 43.9839042,-79.4707621,2,Richardson Drive (416),a,Richardson Drive,29,5377448,93212416,Aurora,37870
 43.9839055,-79.4751585,2,Murray Drive (571),a,Murray Drive,111,5377469,93311571,Aurora,37870
-43.9839085,-79.4906001,2,Cranberry Lane (030),a,Cranberry Lane,59,5377407,92978030,Aurora,37870
 43.9839237,-79.4707701,2,Richardson Drive (417),a,Richardson Drive,29,5377448,93212417,Aurora,37870
 43.9839269,-79.4831555,2,Simmons Crescent (189),a,Simmons Crescent,40,5377315,92421189,Aurora,37870
 43.9839335,-79.4801971,2,Simmons Crescent (193),a,Simmons Crescent,40,5377315,92421193,Aurora,37870
@@ -3009,8 +2920,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9839972,-79.4708069,2,Murray Drive (557),a,Murray Drive,111,5377469,93311557,Aurora,37870
 43.9840001,-79.4683399,2,Jones Court (200),a,Jones Court,10,5377318,92432200,Aurora,37870
 43.9840116,-79.4813951,2,Simmons Crescent (205),a,Simmons Crescent,40,5377315,92421205,Aurora,37870
-43.9840162,-79.4842052,2,Dennis Reed Court (045),a,Dennis Reed Court,38,23994011,560835045,Aurora,37870
-43.9840171,-79.4906473,2,Cranberry Lane (029),a,Cranberry Lane,59,5377407,92978029,Aurora,37870
 43.9840436,-79.4681521,2,Jones Court (201),a,Jones Court,10,5377318,92432201,Aurora,37870
 43.9840469,-79.4753536,2,Murray Drive (573),a,Murray Drive,111,5377469,93311573,Aurora,37870
 43.9840558,-79.455163,2,Industrial Parkway South (952),a,Industrial Parkway South,129,5377248,91900952,Aurora,37870
@@ -3026,8 +2935,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9840947,-79.4704079,2,Murray Drive (556),a,Murray Drive,111,5377469,93311556,Aurora,37870
 43.9840969,-79.4356653,2,Carisbrooke Circle (356),a,Carisbrooke Circle,34,5377210,91720356,Aurora,37870
 43.9840984,-79.4615776,2,Allaura Boulevard (498),a,Allaura Boulevard,33,5377193,91661498,Aurora,37870
-43.9841186,-79.4842565,2,Dennis Reed Court (198),a,Dennis Reed Court,38,23994011,579512198,Aurora,37870
-43.9841256,-79.4906819,2,Cranberry Lane (028),a,Cranberry Lane,59,5377407,92978028,Aurora,37870
 43.9841307,-79.4352588,2,Carisbrooke Circle (355),a,Carisbrooke Circle,34,5377210,91720355,Aurora,37870
 43.9841336,-79.4810928,2,Simmons Crescent (202),a,Simmons Crescent,40,5377315,92421202,Aurora,37870
 43.9841356,-79.480569,2,Simmons Crescent (195),a,Simmons Crescent,40,5377315,92421195,Aurora,37870
@@ -3036,27 +2943,18 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9841599,-79.4810422,2,Simmons Crescent (201),a,Simmons Crescent,40,5377315,92421201,Aurora,37870
 43.9841641,-79.4806805,2,Simmons Crescent (196),a,Simmons Crescent,40,5377315,92421196,Aurora,37870
 43.9841646,-79.4360549,2,Carisbrooke Circle (357),a,Carisbrooke Circle,34,5377210,91720357,Aurora,37870
-43.9841695,-79.4917323,2,Highland Gate (097),a,Highland Gate,4,5377441,411694097,Aurora,37870
 43.984172,-79.4500388,2,Beacon Hall Drive (422),a,Beacon Hall Drive,22,5377205,91701422,Aurora,37870
-43.9841723,-79.4917002,2,Highland Gate (504),a,Highland Gate,4,5377441,93170504,Aurora,37870
 43.984175,-79.4798182,2,Seaton Drive (597),a,Seaton Drive,48,5377343,92579597,Aurora,37870
 43.9841752,-79.4612933,2,Allaura Boulevard (504),a,Allaura Boulevard,33,5377193,91661504,Aurora,37870
 43.9841771,-79.4809794,2,Simmons Crescent (200),a,Simmons Crescent,40,5377315,92421200,Aurora,37870
 43.9841835,-79.4807798,2,Simmons Crescent (197),a,Simmons Crescent,40,5377315,92421197,Aurora,37870
 43.9841846,-79.480867,2,Simmons Crescent (198),a,Simmons Crescent,40,5377315,92421198,Aurora,37870
 43.9841855,-79.4809293,2,Simmons Crescent (199),a,Simmons Crescent,40,5377315,92421199,Aurora,37870
-43.9841914,-79.4906997,2,Cranberry Lane (657),a,Cranberry Lane,59,5377407,503121657,Aurora,37870
 43.9841945,-79.4701053,2,Murray Drive (555),a,Murray Drive,111,5377469,93311555,Aurora,37870
 43.9841976,-79.4755261,2,Murray Drive (574),a,Murray Drive,111,5377469,93311574,Aurora,37870
 43.9842216,-79.4500519,2,Vandorf Sideroad (767),a,Vandorf Sideroad,75,5377191,91652767,Aurora,37870
 43.9842216,-79.4500519,2,Beacon Hall Drive (418),a,Beacon Hall Drive,22,5377205,91701418,Aurora,37870
-43.9842311,-79.4911656,2,Highland Gate (505),a,Highland Gate,4,5377441,93170505,Aurora,37870
 43.9842437,-79.4611151,2,Allaura Boulevard (955),a,Allaura Boulevard,33,5377193,499205955,Aurora,37870
-43.9842478,-79.4843019,2,Wallace Merchant Court (013),a,Wallace Merchant Court,4,23994009,560835013,Aurora,37870
-43.9842478,-79.4843019,2,Dennis Reed Court (046),a,Dennis Reed Court,38,23994011,560835046,Aurora,37870
-43.9842521,-79.4907161,2,Timberline Trail (602),a,Timberline Trail,40,5377293,92245602,Aurora,37870
-43.9842521,-79.4907161,2,Cranberry Lane (027),a,Cranberry Lane,59,5377407,92978027,Aurora,37870
-43.9842521,-79.4907161,2,Highland Gate (507),a,Highland Gate,4,5377441,93170507,Aurora,37870
 43.9842673,-79.4722112,2,Corbett Crescent (326),a,Corbett Crescent,49,5377278,92138326,Aurora,37870
 43.9842797,-79.4795709,2,Seaton Drive (600),a,Seaton Drive,48,5377343,92579600,Aurora,37870
 43.9843006,-79.4497084,2,Vandorf Sideroad (766),a,Vandorf Sideroad,75,5377191,91652766,Aurora,37870
@@ -3065,7 +2963,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9843048,-79.4669481,2,Mosaics Avenue (361),a,Mosaics Avenue,33,5377320,92443361,Aurora,37870
 43.9843048,-79.4669481,2,Mosaics Avenue (367),a,Mosaics Avenue,33,5377320,92443367,Aurora,37870
 43.9843157,-79.4678718,2,Davis Road (409),a,Davis Road,25,5377416,93026409,Aurora,37870
-43.9843373,-79.4853824,2,Marsh Harbour (425),a,Marsh Harbour,15,5377300,92313425,Aurora,37870
 43.9843398,-79.4722467,2,Corbett Crescent (327),a,Corbett Crescent,49,5377278,92138327,Aurora,37870
 43.9843403,-79.4756762,2,Murray Drive (575),a,Murray Drive,111,5377469,93311575,Aurora,37870
 43.9843439,-79.4665107,2,Mosaics Avenue (360),a,Mosaics Avenue,33,5377320,92443360,Aurora,37870
@@ -3076,8 +2973,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9843521,-79.4738425,2,Corbett Crescent (359),a,Corbett Crescent,49,5377278,92138359,Aurora,37870
 43.9843529,-79.4739048,2,Corbett Crescent (360),a,Corbett Crescent,49,5377278,92138360,Aurora,37870
 43.9843588,-79.4639419,2,Yonge Street (529),a,Yonge Street,267,5377116,91404529,Aurora,37870
-43.9843605,-79.4907383,2,Timberline Trail (604),a,Timberline Trail,40,5377293,92245604,Aurora,37870
-43.9843658,-79.4863739,2,Cranberry Lane (043),a,Cranberry Lane,59,5377407,92978043,Aurora,37870
 43.9843664,-79.4735678,2,Corbett Crescent (354),a,Corbett Crescent,49,5377278,92138354,Aurora,37870
 43.9843679,-79.4366053,2,Carisbrooke Circle (358),a,Carisbrooke Circle,34,5377210,91720358,Aurora,37870
 43.9843724,-79.4740165,2,Corbett Crescent (361),a,Corbett Crescent,49,5377278,92138361,Aurora,37870
@@ -3087,7 +2982,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9843896,-79.4637866,2,Yonge Street (519),a,Yonge Street,267,5377116,91404519,Aurora,37870
 43.9843896,-79.4637866,2,Yonge Street (624),a,Yonge Street,267,5377116,91404624,Aurora,37870
 43.9843921,-79.4734674,2,Corbett Crescent (353),a,Corbett Crescent,49,5377278,92138353,Aurora,37870
-43.9843988,-79.4861486,2,Cranberry Lane (044),a,Cranberry Lane,59,5377407,92978044,Aurora,37870
 43.9844031,-79.47227,2,Corbett Crescent (328),a,Corbett Crescent,49,5377278,92138328,Aurora,37870
 43.9844036,-79.4492601,2,Vandorf Sideroad (765),a,Vandorf Sideroad,75,5377191,91652765,Aurora,37870
 43.9844036,-79.4492601,2,Englehard Drive (457),a,Englehard Drive,50,5377212,91733457,Aurora,37870
@@ -3096,31 +2990,22 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9844171,-79.4790649,2,Seaton Drive (602),a,Seaton Drive,48,5377343,92579602,Aurora,37870
 43.9844218,-79.4339235,2,Carisbrooke Circle (354),a,Carisbrooke Circle,34,5377210,91720354,Aurora,37870
 43.9844259,-79.4733044,2,Corbett Crescent (351),a,Corbett Crescent,49,5377278,92138351,Aurora,37870
-43.9844339,-79.4853995,2,Marsh Harbour (427),a,Marsh Harbour,15,5377300,92313427,Aurora,37870
-43.9844339,-79.4853995,2,Cranberry Lane (045),a,Cranberry Lane,59,5377407,92978045,Aurora,37870
-43.9844339,-79.4853995,2,Cranberry Lane (065),a,Cranberry Lane,59,5377407,92978065,Aurora,37870
 43.9844379,-79.4742019,2,Corbett Crescent (363),a,Corbett Crescent,49,5377278,92138363,Aurora,37870
-43.9844399,-79.4851749,2,Cranberry Lane (066),a,Cranberry Lane,59,5377407,92978066,Aurora,37870
 43.9844514,-79.4731915,2,Corbett Crescent (350),a,Corbett Crescent,49,5377278,92138350,Aurora,37870
 43.9844561,-79.4606664,2,Allaura Boulevard (508),a,Allaura Boulevard,33,5377193,91661508,Aurora,37870
 43.9844574,-79.4722936,2,Corbett Crescent (331),a,Corbett Crescent,49,5377278,92138331,Aurora,37870
-43.984464,-79.4835936,2,Wallace Merchant Court (014),a,Wallace Merchant Court,4,23994009,560835014,Aurora,37870
 43.9844645,-79.4757951,2,Murray Drive (577),a,Murray Drive,111,5377469,93311577,Aurora,37870
 43.984467,-79.4697492,2,Nisbet Drive (229),a,Nisbet Drive,28,5377327,92478229,Aurora,37870
 43.9844673,-79.4694925,2,Murray Drive (553),a,Murray Drive,111,5377469,93311553,Aurora,37870
 43.9844686,-79.4731287,2,Corbett Crescent (349),a,Corbett Crescent,49,5377278,92138349,Aurora,37870
-43.9844724,-79.4849122,2,Cranberry Lane (067),a,Cranberry Lane,59,5377407,92978067,Aurora,37870
-43.9844777,-79.4907478,2,Timberline Trail (606),a,Timberline Trail,40,5377293,92245606,Aurora,37870
 43.9844839,-79.4742755,2,Corbett Crescent (364),a,Corbett Crescent,49,5377278,92138364,Aurora,37870
 43.9844856,-79.4730535,2,Corbett Crescent (348),a,Corbett Crescent,49,5377278,92138348,Aurora,37870
 43.9844963,-79.47885,2,Seaton Drive (604),a,Seaton Drive,48,5377343,92579604,Aurora,37870
 43.9845026,-79.4729782,2,Corbett Crescent (347),a,Corbett Crescent,49,5377278,92138347,Aurora,37870
 43.9845028,-79.4723173,2,Corbett Crescent (334),a,Corbett Crescent,49,5377278,92138334,Aurora,37870
-43.984506,-79.4847244,2,Cranberry Lane (068),a,Cranberry Lane,59,5377407,92978068,Aurora,37870
 43.9845098,-79.4493258,2,Englehard Drive (458),a,Englehard Drive,50,5377212,91733458,Aurora,37870
 43.9845106,-79.4729032,2,Corbett Crescent (345),a,Corbett Crescent,49,5377278,92138345,Aurora,37870
 43.9845175,-79.4605617,2,Allaura Boulevard (159),a,Allaura Boulevard,33,5377193,389655159,Aurora,37870
-43.9845277,-79.4843847,2,Dennis Reed Court (039),a,Dennis Reed Court,38,23994011,560835039,Aurora,37870
 43.9845296,-79.4758452,2,Murray Drive (578),a,Murray Drive,111,5377469,93311578,Aurora,37870
 43.9845299,-79.4723291,2,Corbett Crescent (336),a,Corbett Crescent,49,5377278,92138336,Aurora,37870
 43.9845326,-79.4130867,2,Leslie Street (696),a,Leslie Street,225,5377572,486769696,Aurora,37870
@@ -3131,108 +3016,64 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9845573,-79.4723533,2,Corbett Crescent (337),a,Corbett Crescent,49,5377278,92138337,Aurora,37870
 43.9845614,-79.4390798,2,Bayview Avenue (665),a,Bayview Avenue,270,5377249,91922665,Aurora,37870
 43.9845614,-79.4390798,2,Bayview Avenue (682),a,Bayview Avenue,270,5377249,91922682,Aurora,37870
-43.9845678,-79.490758,2,Timberline Trail (608),a,Timberline Trail,40,5377293,92245608,Aurora,37870
-43.9845746,-79.4844732,2,Cranberry Lane (069),a,Cranberry Lane,59,5377407,92978069,Aurora,37870
 43.9845758,-79.4723903,2,Corbett Crescent (338),a,Corbett Crescent,49,5377278,92138338,Aurora,37870
 43.9845786,-79.4726022,2,Corbett Crescent (341),a,Corbett Crescent,49,5377278,92138341,Aurora,37870
-43.9845828,-79.4914514,2,Matthew Lepper Court (565),a,Matthew Lepper Court,28,15729495,579512565,Aurora,37870
-43.9845856,-79.4914126,2,Matthew Lepper Court (566),a,Matthew Lepper Court,28,15729495,579512566,Aurora,37870
-43.984589,-79.4914894,2,Matthew Lepper Court (564),a,Matthew Lepper Court,28,15729495,579512564,Aurora,37870
-43.9845935,-79.4844268,2,Cranberry Lane (070),a,Cranberry Lane,59,5377407,92978070,Aurora,37870
-43.9845935,-79.4844268,2,Dennis Reed Court (038),a,Dennis Reed Court,38,23994011,560835038,Aurora,37870
 43.9845946,-79.4724521,2,Corbett Crescent (339),a,Corbett Crescent,49,5377278,92138339,Aurora,37870
 43.9845954,-79.4725145,2,Corbett Crescent (340),a,Corbett Crescent,49,5377278,92138340,Aurora,37870
-43.9845971,-79.4913771,2,Matthew Lepper Court (567),a,Matthew Lepper Court,28,15729495,579512567,Aurora,37870
 43.9846031,-79.4744346,2,Corbett Crescent (366),a,Corbett Crescent,49,5377278,92138366,Aurora,37870
-43.9846035,-79.4915228,2,Matthew Lepper Court (563),a,Matthew Lepper Court,28,15729495,579512563,Aurora,37870
 43.9846054,-79.478621,2,Seaton Drive (607),a,Seaton Drive,48,5377343,92579607,Aurora,37870
 43.9846084,-79.4483247,2,Vandorf Sideroad (764),a,Vandorf Sideroad,75,5377191,91652764,Aurora,37870
-43.9846172,-79.4913472,2,Matthew Lepper Court (568),a,Matthew Lepper Court,28,15729495,579512568,Aurora,37870
 43.9846208,-79.4744514,2,Corbett Crescent (367),a,Corbett Crescent,49,5377278,92138367,Aurora,37870
-43.9846249,-79.491548,2,Matthew Lepper Court (562),a,Matthew Lepper Court,28,15729495,579512562,Aurora,37870
 43.9846262,-79.4758988,2,Murray Drive (579),a,Murray Drive,111,5377469,93311579,Aurora,37870
 43.9846286,-79.4670274,2,Mosaics Avenue (362),a,Mosaics Avenue,33,5377320,92443362,Aurora,37870
-43.9846433,-79.4913283,2,Matthew Lepper Court (569),a,Matthew Lepper Court,28,15729495,579512569,Aurora,37870
 43.9846468,-79.4785422,2,Seaton Drive (077),a,Seaton Drive,48,5377343,440559077,Aurora,37870
-43.9846509,-79.4915625,2,Matthew Lepper Court (561),a,Matthew Lepper Court,28,15729495,579512561,Aurora,37870
-43.9846618,-79.484259,2,Cranberry Lane (071),a,Cranberry Lane,59,5377407,92978071,Aurora,37870
-43.9846668,-79.4907555,2,Timberline Trail (610),a,Timberline Trail,40,5377293,92245610,Aurora,37870
 43.9846669,-79.4744953,2,Corbett Crescent (368),a,Corbett Crescent,49,5377278,92138368,Aurora,37870
 43.9846698,-79.467958,2,Davis Road (414),a,Davis Road,25,5377416,93026414,Aurora,37870
-43.9846725,-79.4913225,2,Matthew Lepper Court (570),a,Matthew Lepper Court,28,15729495,579512570,Aurora,37870
-43.9846789,-79.4915649,2,Matthew Lepper Court (560),a,Matthew Lepper Court,28,15729495,579512560,Aurora,37870
 43.9846796,-79.4640206,2,Yonge Street (527),a,Yonge Street,267,5377116,91404527,Aurora,37870
 43.9846804,-79.4784489,2,Seaton Drive (610),a,Seaton Drive,48,5377343,92579610,Aurora,37870
 43.9846976,-79.4691192,2,Murray Drive (551),a,Murray Drive,111,5377469,93311551,Aurora,37870
-43.9847013,-79.4913305,2,Matthew Lepper Court (571),a,Matthew Lepper Court,28,15729495,579512571,Aurora,37870
 43.9847045,-79.4638579,2,Yonge Street (625),a,Yonge Street,267,5377116,91404625,Aurora,37870
-43.984706,-79.4915547,2,Matthew Lepper Court (559),a,Matthew Lepper Court,28,15729495,579512559,Aurora,37870
 43.9847135,-79.4548906,2,Industrial Parkway South (337),a,Industrial Parkway South,129,5377248,497559337,Aurora,37870
 43.9847206,-79.4782938,2,Seaton Drive (613),a,Seaton Drive,48,5377343,92579613,Aurora,37870
 43.9847206,-79.4782938,2,Seaton Drive (616),a,Seaton Drive,48,5377343,92579616,Aurora,37870
-43.9847234,-79.4841452,2,Cranberry Lane (072),a,Cranberry Lane,59,5377407,92978072,Aurora,37870
-43.9847267,-79.4913514,2,Matthew Lepper Court (572),a,Matthew Lepper Court,28,15729495,579512572,Aurora,37870
-43.9847294,-79.4915332,2,Matthew Lepper Court (556),a,Matthew Lepper Court,28,15729495,579512556,Aurora,37870
-43.9847294,-79.4915332,2,Matthew Lepper Court (558),a,Matthew Lepper Court,28,15729495,579512558,Aurora,37870
 43.9847304,-79.4601986,2,Allaura Boulevard (160),a,Allaura Boulevard,33,5377193,389655160,Aurora,37870
-43.9847456,-79.4913827,2,Matthew Lepper Court (573),a,Matthew Lepper Court,28,15729495,579512573,Aurora,37870
-43.9847474,-79.4915008,2,Matthew Lepper Court (557),a,Matthew Lepper Court,28,15729495,579512557,Aurora,37870
-43.9847474,-79.4915008,2,Matthew Lepper Court (576),a,Matthew Lepper Court,28,15729495,579512576,Aurora,37870
 43.9847491,-79.4745805,2,Corbett Crescent (369),a,Corbett Crescent,49,5377278,92138369,Aurora,37870
 43.984755,-79.4699255,2,Nisbet Drive (232),a,Nisbet Drive,28,5377327,92478232,Aurora,37870
-43.9847559,-79.491421,2,Matthew Lepper Court (574),a,Matthew Lepper Court,28,15729495,579512574,Aurora,37870
-43.9847565,-79.4914619,2,Matthew Lepper Court (575),a,Matthew Lepper Court,28,15729495,579512575,Aurora,37870
 43.9847655,-79.4670609,2,Mosaics Avenue (363),a,Mosaics Avenue,33,5377320,92443363,Aurora,37870
 43.9847655,-79.4670609,2,Mosaics Avenue (364),a,Mosaics Avenue,33,5377320,92443364,Aurora,37870
 43.9847655,-79.4670609,2,Mosaics Avenue (375),a,Mosaics Avenue,33,5377320,92443375,Aurora,37870
-43.9847657,-79.4907405,2,Timberline Trail (612),a,Timberline Trail,40,5377293,92245612,Aurora,37870
-43.9847675,-79.4840818,2,Cranberry Lane (073),a,Cranberry Lane,59,5377407,92978073,Aurora,37870
 43.9847847,-79.4373748,2,Carisbrooke Circle (359),a,Carisbrooke Circle,34,5377210,91720359,Aurora,37870
 43.9847865,-79.4780217,2,Seaton Drive (618),a,Seaton Drive,48,5377343,92579618,Aurora,37870
-43.9847893,-79.4916036,2,Matthew Lepper Court (555),a,Matthew Lepper Court,28,15729495,579512555,Aurora,37870
 43.9847953,-79.4680086,2,Davis Road (418),a,Davis Road,25,5377416,93026418,Aurora,37870
 43.984796,-79.4639677,2,Yonge Street (525),a,Yonge Street,267,5377116,91404525,Aurora,37870
 43.984796,-79.4639677,2,Yonge Street (626),a,Yonge Street,267,5377116,91404626,Aurora,37870
 43.984796,-79.4639677,2,Yonge Street (903),a,Yonge Street,267,5377116,579512903,Aurora,37870
-43.9848027,-79.4840185,2,Cranberry Lane (074),a,Cranberry Lane,59,5377407,92978074,Aurora,37870
 43.984814,-79.4666482,2,Mosaics Avenue (365),a,Mosaics Avenue,33,5377320,92443365,Aurora,37870
-43.9848283,-79.490714,2,Timberline Trail (613),a,Timberline Trail,40,5377293,92245613,Aurora,37870
-43.9848327,-79.4839754,2,Cranberry Lane (896),a,Cranberry Lane,59,5377407,438001896,Aurora,37870
 43.9848337,-79.4920778,2,Bathurst Street (697),a,Bathurst Street,106,5377589,328455697,Aurora,37870
 43.984836,-79.4689269,2,Murray Drive (081),a,Murray Drive,111,5377469,440559081,Aurora,37870
 43.9848399,-79.4408536,2,Monkman Court (354),a,Monkman Court,17,5377199,91691354,Aurora,37870
 43.9848432,-79.4340751,2,Carisbrooke Circle (353),a,Carisbrooke Circle,34,5377210,91720353,Aurora,37870
-43.9848469,-79.483955,2,Cranberry Lane (075),a,Cranberry Lane,59,5377407,92978075,Aurora,37870
 43.9848488,-79.4746278,2,Corbett Crescent (370),a,Corbett Crescent,49,5377278,92138370,Aurora,37870
 43.9848585,-79.475993,2,Murray Drive (581),a,Murray Drive,111,5377469,93311581,Aurora,37870
 43.9848676,-79.4680435,2,Davis Road (422),a,Davis Road,25,5377416,93026422,Aurora,37870
 43.984868,-79.4410168,2,Monkman Court (355),a,Monkman Court,17,5377199,91691355,Aurora,37870
-43.9848821,-79.4838918,2,Cranberry Lane (077),a,Cranberry Lane,59,5377407,92978077,Aurora,37870
 43.9848898,-79.4775415,2,Seaton Drive (620),a,Seaton Drive,48,5377343,92579620,Aurora,37870
-43.9848998,-79.4811872,2,Wallace Merchant Court (011),a,Wallace Merchant Court,4,23994009,560835011,Aurora,37870
 43.9848999,-79.4710477,2,Stoddart Drive (380),a,Stoddart Drive,43,5377303,92328380,Aurora,37870
 43.9849006,-79.4710976,2,Stoddart Drive (381),a,Stoddart Drive,43,5377303,92328381,Aurora,37870
-43.9849081,-79.4838163,2,Cranberry Lane (079),a,Cranberry Lane,59,5377407,92978079,Aurora,37870
 43.9849084,-79.4710101,2,Stoddart Drive (379),a,Stoddart Drive,43,5377303,92328379,Aurora,37870
-43.984909,-79.490687,2,Timberline Trail (615),a,Timberline Trail,40,5377293,92245615,Aurora,37870
 43.9849101,-79.4711348,2,Stoddart Drive (382),a,Stoddart Drive,43,5377303,92328382,Aurora,37870
 43.9849113,-79.4470013,2,Vandorf Sideroad (507),a,Vandorf Sideroad,75,5377191,490766507,Aurora,37870
 43.9849183,-79.4376215,2,Carisbrooke Circle (360),a,Carisbrooke Circle,34,5377210,91720360,Aurora,37870
 43.9849218,-79.4548043,2,Industrial Parkway South (950),a,Industrial Parkway South,129,5377248,91900950,Aurora,37870
-43.9849224,-79.4837788,2,Cranberry Lane (081),a,Cranberry Lane,59,5377407,92978081,Aurora,37870
 43.9849258,-79.4709598,2,Stoddart Drive (378),a,Stoddart Drive,43,5377303,92328378,Aurora,37870
 43.9849288,-79.4711841,2,Stoddart Drive (383),a,Stoddart Drive,43,5377303,92328383,Aurora,37870
 43.9849352,-79.4681001,2,Davis Road (426),a,Davis Road,25,5377416,93026426,Aurora,37870
 43.9849373,-79.4598456,2,Allaura Boulevard (161),a,Allaura Boulevard,33,5377193,389655161,Aurora,37870
-43.9849387,-79.4814849,2,Wallace Merchant Court (012),a,Wallace Merchant Court,4,23994009,560835012,Aurora,37870
 43.9849431,-79.4709095,2,Stoddart Drive (377),a,Stoddart Drive,43,5377303,92328377,Aurora,37870
 43.9849484,-79.4746751,2,Corbett Crescent (371),a,Corbett Crescent,49,5377278,92138371,Aurora,37870
-43.9849509,-79.4836531,2,Cranberry Lane (083),a,Cranberry Lane,59,5377407,92978083,Aurora,37870
 43.9849869,-79.470821,2,Stoddart Drive (375),a,Stoddart Drive,43,5377303,92328375,Aurora,37870
-43.9849892,-79.4906226,2,Timberline Trail (617),a,Timberline Trail,40,5377293,92245617,Aurora,37870
 43.9849919,-79.4687555,2,Murray Drive (550),a,Murray Drive,111,5377469,93311550,Aurora,37870
 43.9849923,-79.4712199,2,Stoddart Drive (384),a,Stoddart Drive,43,5377303,92328384,Aurora,37870
-43.9849938,-79.4834899,2,Cranberry Lane (085),a,Cranberry Lane,59,5377407,92978085,Aurora,37870
 43.9849958,-79.4770732,2,Seaton Drive (622),a,Seaton Drive,48,5377343,92579622,Aurora,37870
 43.9849958,-79.4770732,2,Teasdale Court (549),a,Teasdale Court,4,5377399,92928549,Aurora,37870
 43.9850058,-79.4760543,2,Murray Drive (582),a,Murray Drive,111,5377469,93311582,Aurora,37870
@@ -3257,8 +3098,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9851217,-79.4762196,2,Seaton Drive (684),a,Seaton Drive,48,5377343,328455684,Aurora,37870
 43.9851237,-79.4357013,2,Longthorpe Court (177),a,Longthorpe Court,6,5377209,91717177,Aurora,37870
 43.9851239,-79.4743339,2,Springburn Crescent (390),a,Springburn Crescent,20,5377348,92614390,Aurora,37870
-43.9851251,-79.4904658,2,Timberline Trail (771),a,Timberline Trail,40,5377293,579512771,Aurora,37870
-43.9851251,-79.4904658,2,Klees Crescent (457),a,Klees Crescent,36,15729491,579512457,Aurora,37870
 43.9851317,-79.440032,2,Monkman Court (352),a,Monkman Court,17,5377199,91691352,Aurora,37870
 43.9851331,-79.470306,2,Stoddart Drive (371),a,Stoddart Drive,43,5377303,92328371,Aurora,37870
 43.9851359,-79.4702639,2,Stoddart Drive (370),a,Stoddart Drive,43,5377303,92328370,Aurora,37870
@@ -3281,12 +3120,10 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9852568,-79.4640823,2,Yonge Street (902),a,Yonge Street,267,5377116,579512902,Aurora,37870
 43.9852568,-79.4640823,2,Yonge Street (906),a,Yonge Street,267,5377116,579512906,Aurora,37870
 43.985282,-79.4592576,2,Allaura Boulevard (510),a,Allaura Boulevard,33,5377193,91661510,Aurora,37870
-43.9852999,-79.4906839,2,Klees Crescent (456),a,Klees Crescent,36,15729491,579512456,Aurora,37870
 43.9853062,-79.4771973,2,Teasdale Court (551),a,Teasdale Court,4,5377399,92928551,Aurora,37870
 43.9853078,-79.4672216,2,Mosaics Avenue (357),a,Mosaics Avenue,33,5377320,92443357,Aurora,37870
 43.9853078,-79.4672216,2,Mosaics Avenue (377),a,Mosaics Avenue,33,5377320,92443377,Aurora,37870
 43.9853078,-79.4672216,2,Mosaics Avenue (388),a,Mosaics Avenue,33,5377320,92443388,Aurora,37870
-43.9853169,-79.4902153,2,Timberline Trail (624),a,Timberline Trail,40,5377293,92245624,Aurora,37870
 43.9853183,-79.4713612,2,Stoddart Drive (385),a,Stoddart Drive,43,5377303,92328385,Aurora,37870
 43.9853277,-79.4640999,2,Yonge Street (905),a,Yonge Street,267,5377116,579512905,Aurora,37870
 43.9853383,-79.4684035,2,Murray Drive (548),a,Murray Drive,111,5377469,93311548,Aurora,37870
@@ -3294,20 +3131,14 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9853579,-79.4346499,2,Longthorpe Court (161),a,Longthorpe Court,6,5377209,328455161,Aurora,37870
 43.9853653,-79.4668086,2,Mosaics Avenue (358),a,Mosaics Avenue,33,5377320,92443358,Aurora,37870
 43.9853701,-79.4732178,2,Springburn Crescent (392),a,Springburn Crescent,20,5377348,92614392,Aurora,37870
-43.9853713,-79.4907374,2,Klees Crescent (455),a,Klees Crescent,36,15729491,579512455,Aurora,37870
 43.9853726,-79.4713847,2,Stoddart Drive (386),a,Stoddart Drive,43,5377303,92328386,Aurora,37870
-43.9853786,-79.491772,2,Matthew Lepper Court (554),a,Matthew Lepper Court,28,15729495,579512554,Aurora,37870
 43.9853935,-79.4448946,2,Vandorf Sideroad (762),a,Vandorf Sideroad,75,5377191,91652762,Aurora,37870
 43.9854031,-79.4361544,2,Longthorpe Court (175),a,Longthorpe Court,6,5377209,91717175,Aurora,37870
 43.9854031,-79.434503,2,Longthorpe Court (180),a,Longthorpe Court,6,5377209,91717180,Aurora,37870
 43.9854031,-79.434503,2,Carisbrooke Circle (352),a,Carisbrooke Circle,34,5377210,91720352,Aurora,37870
 43.9854245,-79.477294,2,Teasdale Court (552),a,Teasdale Court,4,5377399,92928552,Aurora,37870
 43.9854288,-79.4701987,2,Nisbet Drive (246),a,Nisbet Drive,28,5377327,92478246,Aurora,37870
-43.9854345,-79.4814212,2,Trillium Drive (053),a,Trillium Drive,34,5377369,92755053,Aurora,37870
-43.9854345,-79.4814212,2,Cranberry Lane (046),a,Cranberry Lane,59,5377407,92978046,Aurora,37870
-43.9854345,-79.4814212,2,Cranberry Lane (089),a,Cranberry Lane,59,5377407,92978089,Aurora,37870
 43.9854371,-79.472842,2,Springburn Crescent (393),a,Springburn Crescent,20,5377348,92614393,Aurora,37870
-43.9854483,-79.4917853,2,Matthew Lepper Court (553),a,Matthew Lepper Court,28,15729495,579512553,Aurora,37870
 43.9854579,-79.4413738,2,Monkman Court (356),a,Monkman Court,17,5377199,91691356,Aurora,37870
 43.9854594,-79.4591414,2,Allaura Boulevard (514),a,Allaura Boulevard,33,5377193,91661514,Aurora,37870
 43.985471,-79.4726791,2,Springburn Crescent (394),a,Springburn Crescent,20,5377348,92614394,Aurora,37870
@@ -3315,37 +3146,24 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9854891,-79.4761139,2,Murray Drive (591),a,Murray Drive,111,5377469,93311591,Aurora,37870
 43.9854941,-79.4413529,2,Monkman Court (357),a,Monkman Court,17,5377199,91691357,Aurora,37870
 43.985497,-79.4726036,2,Springburn Crescent (395),a,Springburn Crescent,20,5377348,92614395,Aurora,37870
-43.9855001,-79.4917549,2,Matthew Lepper Court (552),a,Matthew Lepper Court,28,15729495,579512552,Aurora,37870
-43.9855072,-79.4814417,2,Trillium Drive (685),a,Trillium Drive,34,5377369,630408685,Aurora,37870
 43.9855096,-79.4748977,2,Corbett Crescent (319),a,Corbett Crescent,49,5377278,92138319,Aurora,37870
 43.9855246,-79.4641487,2,Yonge Street (881),a,Yonge Street,267,5377116,579512881,Aurora,37870
 43.9855246,-79.4641487,2,Yonge Street (904),a,Yonge Street,267,5377116,579512904,Aurora,37870
-43.9855412,-79.4916627,2,Matthew Lepper Court (551),a,Matthew Lepper Court,28,15729495,579512551,Aurora,37870
 43.9855505,-79.4725648,2,Springburn Crescent (396),a,Springburn Crescent,20,5377348,92614396,Aurora,37870
-43.9855698,-79.4807693,2,Cranberry Lane (047),a,Cranberry Lane,59,5377407,92978047,Aurora,37870
 43.9855722,-79.4591587,2,Allaura Boulevard (516),a,Allaura Boulevard,33,5377193,91661516,Aurora,37870
 43.9855795,-79.4412942,2,Monkman Court (358),a,Monkman Court,17,5377199,91691358,Aurora,37870
-43.9856242,-79.4913572,2,Matthew Lepper Court (997),a,Matthew Lepper Court,28,15729495,328455997,Aurora,37870
 43.9856278,-79.4702684,2,Nisbet Drive (247),a,Nisbet Drive,28,5377327,92478247,Aurora,37870
 43.9856313,-79.4725502,2,Springburn Crescent (397),a,Springburn Crescent,20,5377348,92614397,Aurora,37870
-43.9856462,-79.4804182,2,Cranberry Lane (048),a,Cranberry Lane,59,5377407,92978048,Aurora,37870
 43.9856528,-79.4681266,2,Murray Drive (546),a,Murray Drive,111,5377469,93311546,Aurora,37870
 43.9856613,-79.4714272,2,Stoddart Drive (387),a,Stoddart Drive,43,5377303,92328387,Aurora,37870
-43.9856629,-79.4803181,2,Cranberry Lane (049),a,Cranberry Lane,59,5377407,92978049,Aurora,37870
 43.9856676,-79.4347391,2,Carisbrooke Circle (535),a,Carisbrooke Circle,34,5377210,328455535,Aurora,37870
-43.9856786,-79.4815023,2,Trillium Drive (054),a,Trillium Drive,34,5377369,92755054,Aurora,37870
 43.9856845,-79.4117467,2,Westview Drive (827),a,Westview Drive,27,5377573,93982827,Aurora,37870
-43.9856892,-79.4802675,2,Cranberry Lane (050),a,Cranberry Lane,59,5377407,92978050,Aurora,37870
 43.9856921,-79.4116467,2,Westview Drive (828),a,Westview Drive,27,5377573,93982828,Aurora,37870
 43.985695,-79.4118586,2,Westview Drive (826),a,Westview Drive,27,5377573,93982826,Aurora,37870
 43.9856995,-79.4115343,2,Westview Drive (830),a,Westview Drive,27,5377573,93982830,Aurora,37870
 43.9857051,-79.4119332,2,Westview Drive (825),a,Westview Drive,27,5377573,93982825,Aurora,37870
 43.9857127,-79.4725731,2,Springburn Crescent (398),a,Springburn Crescent,20,5377348,92614398,Aurora,37870
-43.9857189,-79.4909213,2,Klees Crescent (454),a,Klees Crescent,36,15729491,579512454,Aurora,37870
-43.9857189,-79.4909213,2,Klees Crescent (489),a,Klees Crescent,36,15729491,579512489,Aurora,37870
-43.9857189,-79.4909213,2,Matthew Lepper Court (550),a,Matthew Lepper Court,28,15729495,579512550,Aurora,37870
 43.9857246,-79.4120449,2,Westview Drive (824),a,Westview Drive,27,5377573,93982824,Aurora,37870
-43.9857251,-79.4802541,2,Cranberry Lane (051),a,Cranberry Lane,59,5377407,92978051,Aurora,37870
 43.9857261,-79.4406612,2,Monkman Court (359),a,Monkman Court,17,5377199,91691359,Aurora,37870
 43.9857261,-79.4406612,2,Monkman Court (634),a,Monkman Court,17,5377199,579512634,Aurora,37870
 43.9857261,-79.4406612,2,Monkman Court (635),a,Monkman Court,17,5377199,579512635,Aurora,37870
@@ -3354,7 +3172,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9857362,-79.4401789,2,Monkman Court (351),a,Monkman Court,17,5377199,91691351,Aurora,37870
 43.9857504,-79.4113085,2,Westview Drive (831),a,Westview Drive,27,5377573,93982831,Aurora,37870
 43.9857537,-79.4121938,2,Westview Drive (823),a,Westview Drive,27,5377573,93982823,Aurora,37870
-43.9857611,-79.4802532,2,Cranberry Lane (052),a,Cranberry Lane,59,5377407,92978052,Aurora,37870
 43.9857729,-79.4112498,2,Westview Drive (828),a,Westview Drive,27,5377573,579512828,Aurora,37870
 43.9857758,-79.4680491,2,Murray Drive (545),a,Murray Drive,111,5377469,93311545,Aurora,37870
 43.9857785,-79.4714367,2,Stoddart Drive (390),a,Stoddart Drive,43,5377303,92328390,Aurora,37870
@@ -3365,12 +3182,10 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9858034,-79.4406955,2,Monkman Court (864),a,Monkman Court,17,5377199,482710864,Aurora,37870
 43.9858051,-79.4676216,2,Mosaics Avenue (371),a,Mosaics Avenue,33,5377320,92443371,Aurora,37870
 43.9858052,-79.4131947,2,Westview Drive (818),a,Westview Drive,27,5377573,93982818,Aurora,37870
-43.9858061,-79.4802521,2,Cranberry Lane (053),a,Cranberry Lane,59,5377407,92978053,Aurora,37870
 43.9858128,-79.4905203,2,Klees Crescent (488),a,Klees Crescent,36,15729491,579512488,Aurora,37870
 43.9858136,-79.4673424,2,Mosaics Avenue (368),a,Mosaics Avenue,33,5377320,92443368,Aurora,37870
 43.9858136,-79.4673424,2,Mosaics Avenue (378),a,Mosaics Avenue,33,5377320,92443378,Aurora,37870
 43.9858136,-79.4673424,2,Mosaics Avenue (389),a,Mosaics Avenue,33,5377320,92443389,Aurora,37870
-43.9858145,-79.4815612,2,Trillium Drive (056),a,Trillium Drive,34,5377369,92755056,Aurora,37870
 43.9858209,-79.4674058,2,Mosaics Avenue (369),a,Mosaics Avenue,33,5377320,92443369,Aurora,37870
 43.985823,-79.4431555,2,Vandorf Sideroad (760),a,Vandorf Sideroad,75,5377191,91652760,Aurora,37870
 43.9858242,-79.4674789,2,Mosaics Avenue (370),a,Mosaics Avenue,33,5377320,92443370,Aurora,37870
@@ -3398,7 +3213,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9859073,-79.4750122,2,Corbett Crescent (321),a,Corbett Crescent,49,5377278,92138321,Aurora,37870
 43.9859073,-79.4750122,2,Cossar Drive (031),a,Cossar Drive,13,5377372,92778031,Aurora,37870
 43.9859091,-79.4380026,2,Carisbrooke Circle (362),a,Carisbrooke Circle,34,5377210,91720362,Aurora,37870
-43.9859104,-79.489477,2,Timberline Trail (626),a,Timberline Trail,40,5377293,92245626,Aurora,37870
 43.985911,-79.472593,2,Springburn Crescent (400),a,Springburn Crescent,20,5377348,92614400,Aurora,37870
 43.9859246,-79.4749619,2,Cossar Drive (032),a,Cossar Drive,13,5377372,92778032,Aurora,37870
 43.9859256,-79.4703231,2,Nisbet Drive (214),a,Nisbet Drive,28,5377327,92478214,Aurora,37870
@@ -3412,66 +3226,48 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9859503,-79.4677496,2,Murray Drive (543),a,Murray Drive,111,5377469,93311543,Aurora,37870
 43.985951,-79.4749113,2,Cossar Drive (033),a,Cossar Drive,13,5377372,92778033,Aurora,37870
 43.9859602,-79.410854,2,Westview Drive (834),a,Westview Drive,27,5377573,93982834,Aurora,37870
-43.9859627,-79.4859467,2,Owls Foot Crescent (155),a,Owls Foot Crescent,20,5377435,93131155,Aurora,37870
-43.9859634,-79.4859966,2,Owls Foot Crescent (154),a,Owls Foot Crescent,20,5377435,93131154,Aurora,37870
-43.9859642,-79.4860589,2,Owls Foot Crescent (153),a,Owls Foot Crescent,20,5377435,93131153,Aurora,37870
-43.9859706,-79.4858592,2,Owls Foot Crescent (156),a,Owls Foot Crescent,20,5377435,93131156,Aurora,37870
-43.9859806,-79.4893381,2,Timberline Trail (628),a,Timberline Trail,40,5377293,92245628,Aurora,37870
-43.9859837,-79.4861707,2,Owls Foot Crescent (152),a,Owls Foot Crescent,20,5377435,93131152,Aurora,37870
-43.9859863,-79.4816191,2,Trillium Drive (057),a,Trillium Drive,34,5377369,92755057,Aurora,37870
 43.9859878,-79.4902027,2,Klees Crescent (484),a,Klees Crescent,36,15729491,579512484,Aurora,37870
 43.9859945,-79.4714311,2,Stoddart Drive (395),a,Stoddart Drive,43,5377303,92328395,Aurora,37870
 43.985995,-79.4667674,2,Mosaics Avenue (385),a,Mosaics Avenue,33,5377320,92443385,Aurora,37870
-43.9859967,-79.4857962,2,Owls Foot Crescent (157),a,Owls Foot Crescent,20,5377435,93131157,Aurora,37870
 43.9860007,-79.467562,2,Murray Drive (542),a,Murray Drive,111,5377469,93311542,Aurora,37870
 43.9860086,-79.4499536,2,Englehard Drive (459),a,Englehard Drive,50,5377212,91733459,Aurora,37870
 43.9860104,-79.4703111,2,Nisbet Drive (693),a,Nisbet Drive,28,5377327,420128693,Aurora,37870
 43.9860166,-79.4350508,2,Carisbrooke Circle (534),a,Carisbrooke Circle,34,5377210,328455534,Aurora,37870
 43.9860192,-79.4726027,2,Springburn Crescent (401),a,Springburn Crescent,20,5377348,92614401,Aurora,37870
 43.9860289,-79.4678061,2,Wiles Court (710),a,Wiles Court,18,5377360,92699710,Aurora,37870
-43.9860321,-79.4891497,2,Timberline Trail (631),a,Timberline Trail,40,5377293,92245631,Aurora,37870
 43.9860335,-79.4703078,2,Nisbet Drive (216),a,Nisbet Drive,28,5377327,92478216,Aurora,37870
 43.9860425,-79.4696342,2,Sandusky Crescent (508),a,Sandusky Crescent,27,5377375,92799508,Aurora,37870
 43.9860537,-79.4678206,2,Wiles Court (155),a,Wiles Court,18,5377360,389655155,Aurora,37870
-43.9860586,-79.4816422,2,Trillium Drive (058),a,Trillium Drive,34,5377369,92755058,Aurora,37870
-43.9860594,-79.4803453,2,Cranberry Lane (054),a,Cranberry Lane,59,5377407,92978054,Aurora,37870
 43.9860653,-79.4499769,2,Englehard Drive (460),a,Englehard Drive,50,5377212,91733460,Aurora,37870
 43.9860675,-79.469484,2,Sandusky Crescent (509),a,Sandusky Crescent,27,5377375,92799509,Aurora,37870
 43.9860747,-79.4106764,2,Westview Drive (836),a,Westview Drive,27,5377573,93982836,Aurora,37870
 43.9860749,-79.4900968,2,Klees Crescent (483),a,Klees Crescent,36,15729491,579512483,Aurora,37870
 43.9860753,-79.4714166,2,Stoddart Drive (397),a,Stoddart Drive,43,5377303,92328397,Aurora,37870
 43.9860846,-79.4694212,2,Sandusky Crescent (510),a,Sandusky Crescent,27,5377375,92799510,Aurora,37870
-43.9860915,-79.4888739,2,Timberline Trail (633),a,Timberline Trail,40,5377293,92245633,Aurora,37870
 43.9861002,-79.4726006,2,Springburn Crescent (402),a,Springburn Crescent,20,5377348,92614402,Aurora,37870
 43.9861059,-79.4642956,2,Yonge Street (551),a,Yonge Street,267,5377116,91404551,Aurora,37870
 43.9861059,-79.4642956,2,Yonge Street (560),a,Yonge Street,267,5377116,91404560,Aurora,37870
 43.9861059,-79.4642956,2,Yonge Street (586),a,Yonge Street,267,5377116,91404586,Aurora,37870
 43.9861111,-79.4693831,2,Sandusky Crescent (511),a,Sandusky Crescent,27,5377375,92799511,Aurora,37870
 43.9861185,-79.4786978,2,Devlin Place (596),a,Devlin Place,25,5377339,92544596,Aurora,37870
-43.9861428,-79.486628,2,Owls Foot Crescent (151),a,Owls Foot Crescent,20,5377435,93131151,Aurora,37870
 43.9861466,-79.4693448,2,Sandusky Crescent (512),a,Sandusky Crescent,27,5377375,92799512,Aurora,37870
 43.9861489,-79.4134177,2,Leslie Street (511),a,Leslie Street,225,5377572,93977511,Aurora,37870
 43.9861541,-79.440851,2,Monkman Court (282),a,Monkman Court,17,5377199,363931282,Aurora,37870
 43.9861561,-79.4668348,2,Murray Drive (540),a,Murray Drive,111,5377469,93311540,Aurora,37870
 43.9861604,-79.4678833,2,Wiles Court (711),a,Wiles Court,18,5377360,92699711,Aurora,37870
-43.9861626,-79.4854055,2,Owls Foot Crescent (158),a,Owls Foot Crescent,20,5377435,93131158,Aurora,37870
-43.9861673,-79.4816893,2,Trillium Drive (059),a,Trillium Drive,34,5377369,92755059,Aurora,37870
 43.9861705,-79.4785469,2,Devlin Place (597),a,Devlin Place,25,5377339,92544597,Aurora,37870
 43.9861726,-79.4900107,2,Klees Crescent (482),a,Klees Crescent,36,15729491,579512482,Aurora,37870
 43.9861738,-79.4713766,2,Stoddart Drive (398),a,Stoddart Drive,43,5377303,92328398,Aurora,37870
 43.986179,-79.464381,2,Yonge Street (585),a,Yonge Street,267,5377116,91404585,Aurora,37870
 43.9861825,-79.4693314,2,Sandusky Crescent (513),a,Sandusky Crescent,27,5377375,92799513,Aurora,37870
 43.9861864,-79.4642561,2,Yonge Street (562),a,Yonge Street,267,5377116,91404562,Aurora,37870
-43.9861886,-79.4866892,2,Owls Foot Crescent (150),a,Owls Foot Crescent,20,5377435,93131150,Aurora,37870
 43.9862053,-79.4784587,2,Devlin Place (598),a,Devlin Place,25,5377339,92544598,Aurora,37870
 43.9862088,-79.4726477,2,Springburn Crescent (403),a,Springburn Crescent,20,5377348,92614403,Aurora,37870
 43.9862131,-79.4702783,2,Nisbet Drive (218),a,Nisbet Drive,28,5377327,92478218,Aurora,37870
 43.9862164,-79.4761559,2,Murray Drive (593),a,Murray Drive,111,5377469,93311593,Aurora,37870
 43.9862257,-79.4408827,2,Monkman Court (347),a,Monkman Court,17,5377199,91691347,Aurora,37870
 43.9862402,-79.4783705,2,Devlin Place (599),a,Devlin Place,25,5377339,92544599,Aurora,37870
-43.9862513,-79.4880219,2,Timberline Trail (636),a,Timberline Trail,40,5377293,92245636,Aurora,37870
 43.9862574,-79.4783077,2,Devlin Place (600),a,Devlin Place,25,5377339,92544600,Aurora,37870
-43.9862578,-79.4817244,2,Trillium Drive (060),a,Trillium Drive,34,5377369,92755060,Aurora,37870
 43.9862614,-79.4593017,2,Allaura Boulevard (518),a,Allaura Boulevard,33,5377193,91661518,Aurora,37870
 43.9862679,-79.4103221,2,Westview Drive (837),a,Westview Drive,27,5377573,93982837,Aurora,37870
 43.9862725,-79.4733693,2,Cossar Drive (034),a,Cossar Drive,13,5377372,92778034,Aurora,37870
@@ -3481,15 +3277,12 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9862917,-79.440912,2,Monkman Court (346),a,Monkman Court,17,5377199,91691346,Aurora,37870
 43.9863038,-79.4898974,2,Klees Crescent (481),a,Klees Crescent,36,15729491,579512481,Aurora,37870
 43.9863104,-79.4782315,2,Devlin Place (601),a,Devlin Place,25,5377339,92544601,Aurora,37870
-43.9863183,-79.4876461,2,Timberline Trail (637),a,Timberline Trail,40,5377293,92245637,Aurora,37870
 43.986341,-79.4924659,2,Bathurst Street (698),a,Bathurst Street,106,5377589,328455698,Aurora,37870
 43.9863433,-79.4727091,2,Springburn Crescent (404),a,Springburn Crescent,20,5377348,92614404,Aurora,37870
 43.9863544,-79.4781556,2,Devlin Place (602),a,Devlin Place,25,5377339,92544602,Aurora,37870
-43.9863553,-79.4850015,2,Owls Foot Crescent (159),a,Owls Foot Crescent,20,5377435,93131159,Aurora,37870
 43.9863555,-79.4659766,2,Murray Drive (539),a,Murray Drive,111,5377469,93311539,Aurora,37870
 43.9863636,-79.4727178,2,Springburn Crescent (697),a,Springburn Crescent,20,5377348,420128697,Aurora,37870
 43.9863681,-79.4679819,2,Wiles Court (713),a,Wiles Court,18,5377360,92699713,Aurora,37870
-43.9863753,-79.4817588,2,Trillium Drive (061),a,Trillium Drive,34,5377369,92755061,Aurora,37870
 43.9863783,-79.4367311,2,Carisbrooke Circle (536),a,Carisbrooke Circle,34,5377210,328455536,Aurora,37870
 43.9863814,-79.4100696,2,Westview Drive (838),a,Westview Drive,27,5377573,93982838,Aurora,37870
 43.9863835,-79.470224,2,Nisbet Drive (219),a,Nisbet Drive,28,5377327,92478219,Aurora,37870
@@ -3499,8 +3292,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9863995,-79.4366397,2,Carisbrooke Circle (363),a,Carisbrooke Circle,34,5377210,91720363,Aurora,37870
 43.9863995,-79.4366397,2,Carisbrooke Circle (365),a,Carisbrooke Circle,34,5377210,91720365,Aurora,37870
 43.9864033,-79.4897734,2,Klees Crescent (480),a,Klees Crescent,36,15729491,579512480,Aurora,37870
-43.9864078,-79.4848879,2,Owls Foot Crescent (160),a,Owls Foot Crescent,20,5377435,93131160,Aurora,37870
-43.9864124,-79.4872696,2,Timberline Trail (638),a,Timberline Trail,40,5377293,92245638,Aurora,37870
 43.9864172,-79.4727421,2,Springburn Crescent (405),a,Springburn Crescent,20,5377348,92614405,Aurora,37870
 43.9864172,-79.4727421,2,Cossar Drive (035),a,Cossar Drive,13,5377372,92778035,Aurora,37870
 43.9864172,-79.4727421,2,Cossar Drive (036),a,Cossar Drive,13,5377372,92778036,Aurora,37870
@@ -3510,18 +3301,14 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.986429,-79.4365361,2,Carisbrooke Circle (349),a,Carisbrooke Circle,34,5377210,91720349,Aurora,37870
 43.986429,-79.4365361,2,Carisbrooke Circle (350),a,Carisbrooke Circle,34,5377210,91720350,Aurora,37870
 43.9864295,-79.4395229,2,Bayview Avenue (666),a,Bayview Avenue,270,5377249,91922666,Aurora,37870
-43.986434,-79.4848249,2,Owls Foot Crescent (161),a,Owls Foot Crescent,20,5377435,93131161,Aurora,37870
 43.9864359,-79.4713271,2,Stoddart Drive (707),a,Stoddart Drive,43,5377303,420128707,Aurora,37870
 43.9864385,-79.4655954,2,Murray Drive (538),a,Murray Drive,111,5377469,93311538,Aurora,37870
 43.9864552,-79.4366684,2,Carisbrooke Circle (068),a,Carisbrooke Circle,34,5377210,440559068,Aurora,37870
 43.986457,-79.4364247,2,Carisbrooke Circle (531),a,Carisbrooke Circle,34,5377210,328455531,Aurora,37870
-43.9864581,-79.4868524,2,Owls Foot Crescent (149),a,Owls Foot Crescent,20,5377435,93131149,Aurora,37870
-43.9864658,-79.4817939,2,Trillium Drive (062),a,Trillium Drive,34,5377369,92755062,Aurora,37870
 43.9864681,-79.4098304,2,Westview Drive (839),a,Westview Drive,27,5377573,93982839,Aurora,37870
 43.9864733,-79.4366778,2,Carisbrooke Circle (539),a,Carisbrooke Circle,34,5377210,328455539,Aurora,37870
 43.9864812,-79.4896384,2,Klees Crescent (479),a,Klees Crescent,36,15729491,579512479,Aurora,37870
 43.9864841,-79.4365642,2,Carisbrooke Circle (066),a,Carisbrooke Circle,34,5377210,440559066,Aurora,37870
-43.9864877,-79.4847986,2,Owls Foot Crescent (162),a,Owls Foot Crescent,20,5377435,93131162,Aurora,37870
 43.9864969,-79.4780397,2,Devlin Place (604),a,Devlin Place,25,5377339,92544604,Aurora,37870
 43.9864972,-79.4713185,2,Stoddart Drive (400),a,Stoddart Drive,43,5377303,92328400,Aurora,37870
 43.9864972,-79.4713185,2,Stoddart Drive (401),a,Stoddart Drive,43,5377303,92328401,Aurora,37870
@@ -3532,15 +3319,11 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9865192,-79.4680152,2,Wiles Court (715),a,Wiles Court,18,5377360,92699715,Aurora,37870
 43.9865196,-79.4541424,2,Industrial Parkway South (170),a,Industrial Parkway South,129,5377248,389655170,Aurora,37870
 43.9865216,-79.4714725,2,Cossar Drive (045),a,Cossar Drive,13,5377372,92778045,Aurora,37870
-43.9865244,-79.4868926,2,Timberline Trail (590),a,Timberline Trail,40,5377293,92245590,Aurora,37870
-43.9865244,-79.4868926,2,Timberline Trail (639),a,Timberline Trail,40,5377293,92245639,Aurora,37870
-43.9865244,-79.4868926,2,Owls Foot Crescent (148),a,Owls Foot Crescent,20,5377435,93131148,Aurora,37870
 43.9865267,-79.4715048,2,Cossar Drive (043),a,Cossar Drive,13,5377372,92778043,Aurora,37870
 43.986528,-79.4096043,2,Westview Drive (840),a,Westview Drive,27,5377573,93982840,Aurora,37870
 43.9865306,-79.4397762,2,Vandorf Sideroad (741),a,Vandorf Sideroad,75,5377191,91652741,Aurora,37870
 43.9865472,-79.4716913,2,Cossar Drive (042),a,Cossar Drive,13,5377372,92778042,Aurora,37870
 43.9865503,-79.4894969,2,Klees Crescent (478),a,Klees Crescent,36,15729491,579512478,Aurora,37870
-43.9865507,-79.484797,2,Owls Foot Crescent (163),a,Owls Foot Crescent,20,5377435,93131163,Aurora,37870
 43.9865577,-79.4644748,2,Yonge Street (584),a,Yonge Street,267,5377116,91404584,Aurora,37870
 43.986568,-79.4719027,2,Cossar Drive (041),a,Cossar Drive,13,5377372,92778041,Aurora,37870
 43.98657,-79.4720523,2,Cossar Drive (040),a,Cossar Drive,13,5377372,92778040,Aurora,37870
@@ -3557,7 +3340,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9866069,-79.4088041,2,Westview Drive (842),a,Westview Drive,27,5377573,93982842,Aurora,37870
 43.9866161,-79.435586,2,Carisbrooke Circle (533),a,Carisbrooke Circle,34,5377210,328455533,Aurora,37870
 43.9866167,-79.4701557,2,Nisbet Drive (221),a,Nisbet Drive,28,5377327,92478221,Aurora,37870
-43.986623,-79.4848201,2,Owls Foot Crescent (164),a,Owls Foot Crescent,20,5377435,93131164,Aurora,37870
 43.9866278,-79.4540976,2,Industrial Parkway South (598),a,Industrial Parkway South,129,5377248,328455598,Aurora,37870
 43.9866287,-79.4393593,2,Vandorf Sideroad (735),a,Vandorf Sideroad,75,5377191,91652735,Aurora,37870
 43.9866306,-79.435633,2,Carisbrooke Circle (532),a,Carisbrooke Circle,34,5377210,328455532,Aurora,37870
@@ -3566,57 +3348,42 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9866376,-79.464657,2,Murray Drive (666),a,Murray Drive,111,5377469,473355666,Aurora,37870
 43.9866385,-79.4084916,2,Westview Drive (843),a,Westview Drive,27,5377573,93982843,Aurora,37870
 43.9866389,-79.4679833,2,Wiles Court (718),a,Wiles Court,18,5377360,92699718,Aurora,37870
-43.9866653,-79.4819011,2,Trillium Drive (064),a,Trillium Drive,34,5377369,92755064,Aurora,37870
-43.9866657,-79.4805793,2,Cranberry Lane (055),a,Cranberry Lane,59,5377407,92978055,Aurora,37870
 43.9866759,-79.4645053,2,Yonge Street (583),a,Yonge Street,267,5377116,91404583,Aurora,37870
 43.9866759,-79.4645053,2,Yonge Street (886),a,Yonge Street,267,5377116,579512886,Aurora,37870
 43.9866759,-79.4645053,2,Murray Drive (665),a,Murray Drive,111,5377469,473355665,Aurora,37870
 43.9866772,-79.4679698,2,Wiles Court (719),a,Wiles Court,18,5377360,92699719,Aurora,37870
-43.9866775,-79.4848561,2,Owls Foot Crescent (165),a,Owls Foot Crescent,20,5377435,93131165,Aurora,37870
 43.9867012,-79.4761026,2,Devlin Place (616),a,Devlin Place,25,5377339,92544616,Aurora,37870
 43.9867012,-79.4761026,2,Murray Drive (594),a,Murray Drive,111,5377469,93311594,Aurora,37870
 43.9867035,-79.4712633,2,Stoddart Drive (402),a,Stoddart Drive,43,5377303,92328402,Aurora,37870
-43.9867045,-79.4862147,2,Timberline Trail (594),a,Timberline Trail,40,5377293,92245594,Aurora,37870
 43.9867065,-79.4679464,2,Wiles Court (720),a,Wiles Court,18,5377360,92699720,Aurora,37870
 43.9867096,-79.4077789,2,Westview Drive (844),a,Westview Drive,27,5377573,93982844,Aurora,37870
 43.9867126,-79.4643571,2,Yonge Street (565),a,Yonge Street,267,5377116,91404565,Aurora,37870
 43.9867126,-79.4643571,2,Yonge Street (570),a,Yonge Street,267,5377116,91404570,Aurora,37870
 43.9867126,-79.4643571,2,Edward Street (574),a,Edward Street,56,5377247,473355574,Aurora,37870
 43.9867188,-79.4762449,2,Devlin Place (390),a,Devlin Place,25,5377339,328455390,Aurora,37870
-43.9867198,-79.4819371,2,Trillium Drive (065),a,Trillium Drive,34,5377369,92755065,Aurora,37870
 43.9867201,-79.469143,2,Sandusky Crescent (515),a,Sandusky Crescent,27,5377375,92799515,Aurora,37870
 43.9867225,-79.4762886,2,Devlin Place (617),a,Devlin Place,25,5377339,92544617,Aurora,37870
 43.9867354,-79.4679253,2,Wiles Court (721),a,Wiles Court,18,5377360,92699721,Aurora,37870
 43.9867375,-79.4642246,2,Edward Street (575),a,Edward Street,56,5377247,473355575,Aurora,37870
 43.9867416,-79.4074912,2,Westview Drive (845),a,Westview Drive,27,5377573,93982845,Aurora,37870
-43.9867472,-79.4806146,2,Cranberry Lane (056),a,Cranberry Lane,59,5377407,92978056,Aurora,37870
 43.9867585,-79.4594664,2,Allaura Boulevard (522),a,Allaura Boulevard,33,5377193,91661522,Aurora,37870
 43.986764,-79.4396097,2,Bayview Avenue (663),a,Bayview Avenue,270,5377249,91922663,Aurora,37870
-43.9867738,-79.4819357,2,Trillium Drive (066),a,Trillium Drive,34,5377369,92755066,Aurora,37870
 43.9867743,-79.4679025,2,Wiles Court (722),a,Wiles Court,18,5377360,92699722,Aurora,37870
 43.9867918,-79.4771967,2,Devlin Place (618),a,Devlin Place,25,5377339,92544618,Aurora,37870
 43.9868029,-79.4645403,2,Yonge Street (608),a,Yonge Street,267,5377116,473355608,Aurora,37870
 43.9868072,-79.4639222,2,Edward Street (466),a,Edward Street,56,5377247,328455466,Aurora,37870
 43.9868072,-79.4639222,2,Edward Street (207),a,Edward Street,56,5377247,328456207,Aurora,37870
-43.9868106,-79.4806379,2,Cranberry Lane (057),a,Cranberry Lane,59,5377407,92978057,Aurora,37870
 43.9868126,-79.467859,2,Wiles Court (723),a,Wiles Court,18,5377360,92699723,Aurora,37870
-43.9868185,-79.4819097,2,Trillium Drive (067),a,Trillium Drive,34,5377369,92755067,Aurora,37870
 43.9868377,-79.4643847,2,Yonge Street (571),a,Yonge Street,267,5377116,91404571,Aurora,37870
 43.9868434,-79.4878657,2,Klees Crescent (475),a,Klees Crescent,36,15729491,579512475,Aurora,37870
-43.986854,-79.4818713,2,Trillium Drive (069),a,Trillium Drive,34,5377369,92755069,Aurora,37870
 43.986856,-79.471222,2,Stoddart Drive (403),a,Stoddart Drive,43,5377303,92328403,Aurora,37870
 43.9868621,-79.4777436,2,Devlin Place (605),a,Devlin Place,25,5377339,92544605,Aurora,37870
 43.9868621,-79.4777436,2,Devlin Place (606),a,Devlin Place,25,5377339,92544606,Aurora,37870
 43.9868621,-79.4777436,2,Devlin Place (619),a,Devlin Place,25,5377339,92544619,Aurora,37870
 43.9868698,-79.4678076,2,Wiles Court (724),a,Wiles Court,18,5377360,92699724,Aurora,37870
-43.986878,-79.4836789,2,Greenlefe Court (920),a,Greenlefe Court,7,5377472,93332920,Aurora,37870
-43.9868829,-79.480661,2,Cranberry Lane (058),a,Cranberry Lane,59,5377407,92978058,Aurora,37870
 43.9868954,-79.4635273,2,Edward Street (127),a,Edward Street,56,5377247,91888127,Aurora,37870
 43.9869037,-79.4700735,2,Nisbet Drive (222),a,Nisbet Drive,28,5377327,92478222,Aurora,37870
 43.98692,-79.4677438,2,Wiles Court (725),a,Wiles Court,18,5377360,92699725,Aurora,37870
-43.986932,-79.4836775,2,Greenlefe Court (923),a,Greenlefe Court,7,5377472,93332923,Aurora,37870
-43.9869371,-79.4806721,2,Cranberry Lane (059),a,Cranberry Lane,59,5377407,92978059,Aurora,37870
-43.9869415,-79.4816821,2,Trillium Drive (071),a,Trillium Drive,34,5377369,92755071,Aurora,37870
 43.9869582,-79.4502509,2,Englehard Drive (462),a,Englehard Drive,50,5377212,91733462,Aurora,37870
 43.9869615,-79.4135831,2,Leslie Street (512),a,Leslie Street,225,5377572,93977512,Aurora,37870
 43.9869676,-79.4632052,2,Edward Street (128),a,Edward Street,56,5377247,91888128,Aurora,37870
@@ -3625,42 +3392,24 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9869795,-79.4645857,2,Yonge Street (158),a,Yonge Street,267,5377116,389655158,Aurora,37870
 43.9869795,-79.4645857,2,Yonge Street (183),a,Yonge Street,267,5377116,389655183,Aurora,37870
 43.986981,-79.4747092,2,Glenview Drive (280),a,Glenview Drive,24,5377287,579512280,Aurora,37870
-43.986987,-79.4912329,2,Corner Ridge Road (274),a,Corner Ridge Road,45,5377352,92637274,Aurora,37870
 43.9869909,-79.471206,2,Stoddart Drive (404),a,Stoddart Drive,43,5377303,92328404,Aurora,37870
-43.9869914,-79.4806957,2,Cranberry Lane (060),a,Cranberry Lane,59,5377407,92978060,Aurora,37870
 43.9869919,-79.4676424,2,Wiles Court (726),a,Wiles Court,18,5377360,92699726,Aurora,37870
 43.9869935,-79.4700587,2,Nisbet Drive (224),a,Nisbet Drive,28,5377327,92478224,Aurora,37870
-43.9869953,-79.4837008,2,Greenlefe Court (926),a,Greenlefe Court,7,5377472,93332926,Aurora,37870
 43.986996,-79.4596489,2,Allaura Boulevard (524),a,Allaura Boulevard,33,5377193,91661524,Aurora,37870
-43.9869977,-79.4913573,2,Corner Ridge Road (276),a,Corner Ridge Road,45,5377352,92637276,Aurora,37870
-43.9870035,-79.4911203,2,Corner Ridge Road (271),a,Corner Ridge Road,45,5377352,92637271,Aurora,37870
 43.9870098,-79.4871585,2,Klees Crescent (474),a,Klees Crescent,36,15729491,579512474,Aurora,37870
-43.9870105,-79.485071,2,Owls Foot Crescent (166),a,Owls Foot Crescent,20,5377435,93131166,Aurora,37870
 43.9870125,-79.4788994,2,Devlin Place (615),a,Devlin Place,25,5377339,92544615,Aurora,37870
 43.9870149,-79.4777272,2,Devlin Place (607),a,Devlin Place,25,5377339,92544607,Aurora,37870
 43.9870258,-79.4744226,2,Glenview Drive (279),a,Glenview Drive,24,5377287,579512279,Aurora,37870
-43.9870295,-79.4815302,2,Timberline Trail (640),a,Timberline Trail,40,5377293,92245640,Aurora,37870
-43.9870295,-79.4815302,2,Trillium Drive (073),a,Trillium Drive,34,5377369,92755073,Aurora,37870
-43.9870295,-79.4815302,2,Trillium Drive (101),a,Trillium Drive,34,5377369,92755101,Aurora,37870
 43.9870296,-79.4644298,2,Yonge Street (572),a,Yonge Street,267,5377116,91404572,Aurora,37870
-43.9870346,-79.4914312,2,Corner Ridge Road (278),a,Corner Ridge Road,45,5377352,92637278,Aurora,37870
 43.9870429,-79.4628693,2,Edward Street (129),a,Edward Street,56,5377247,91888129,Aurora,37870
-43.9870459,-79.4807317,2,Cranberry Lane (061),a,Cranberry Lane,59,5377407,92978061,Aurora,37870
 43.987059,-79.4742578,2,Glenview Drive (278),a,Glenview Drive,24,5377287,579512278,Aurora,37870
-43.9870678,-79.4837364,2,Greenlefe Court (927),a,Greenlefe Court,7,5377472,93332927,Aurora,37870
-43.987068,-79.4851081,2,Timberline Trail (597),a,Timberline Trail,40,5377293,92245597,Aurora,37870
-43.987068,-79.4851081,2,Timberline Trail (599),a,Timberline Trail,40,5377293,92245599,Aurora,37870
-43.987068,-79.4851081,2,Owls Foot Crescent (167),a,Owls Foot Crescent,20,5377435,93131167,Aurora,37870
 43.9870698,-79.4136052,2,Leslie Street (513),a,Leslie Street,225,5377572,93977513,Aurora,37870
-43.9870711,-79.4914677,2,Corner Ridge Road (280),a,Corner Ridge Road,45,5377352,92637280,Aurora,37870
 43.9870788,-79.469034,2,Sandusky Crescent (516),a,Sandusky Crescent,27,5377375,92799516,Aurora,37870
 43.9870815,-79.4700632,2,Nisbet Drive (694),a,Nisbet Drive,28,5377327,420128694,Aurora,37870
 43.9870871,-79.4777378,2,Devlin Place (608),a,Devlin Place,25,5377339,92544608,Aurora,37870
-43.9870916,-79.4807804,2,Cranberry Lane (062),a,Cranberry Lane,59,5377407,92978062,Aurora,37870
 43.9870955,-79.4759916,2,Murray Drive (595),a,Murray Drive,111,5377469,93311595,Aurora,37870
 43.987116,-79.4746709,2,Glenview Drive (281),a,Glenview Drive,24,5377287,579512281,Aurora,37870
 43.9871169,-79.4712028,2,Stoddart Drive (407),a,Stoddart Drive,43,5377303,92328407,Aurora,37870
-43.9871236,-79.4816154,2,Timberline Trail (641),a,Timberline Trail,40,5377293,92245641,Aurora,37870
 43.9871313,-79.4368944,2,Carisbrooke Circle (163),a,Carisbrooke Circle,34,5377210,328455163,Aurora,37870
 43.9871334,-79.4369762,2,Carisbrooke Circle (069),a,Carisbrooke Circle,34,5377210,440559069,Aurora,37870
 43.9871367,-79.4596937,2,Allaura Boulevard (527),a,Allaura Boulevard,33,5377193,91661527,Aurora,37870
@@ -3675,18 +3424,14 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.987161,-79.4699013,2,Sandusky Crescent (530),a,Sandusky Crescent,27,5377375,92799530,Aurora,37870
 43.9871671,-79.4369915,2,Carisbrooke Circle (101),a,Carisbrooke Circle,34,5377210,411694101,Aurora,37870
 43.9871686,-79.4690192,2,Sandusky Crescent (517),a,Sandusky Crescent,27,5377375,92799517,Aurora,37870
-43.9871737,-79.4808656,2,Cranberry Lane (063),a,Cranberry Lane,59,5377407,92978063,Aurora,37870
 43.9871739,-79.4372756,2,Vandorf Sideroad (509),a,Vandorf Sideroad,75,5377191,490766509,Aurora,37870
-43.9871784,-79.4812146,2,Trillium Drive (104),a,Trillium Drive,34,5377369,92755104,Aurora,37870
 43.9871871,-79.4778101,2,Devlin Place (610),a,Devlin Place,25,5377339,92544610,Aurora,37870
 43.9871873,-79.469742,2,Sandusky Crescent (528),a,Sandusky Crescent,27,5377375,92799528,Aurora,37870
 43.9871904,-79.4864611,2,Klees Crescent (473),a,Klees Crescent,36,15729491,579512473,Aurora,37870
 43.9871927,-79.4369278,2,Carisbrooke Circle (092),a,Carisbrooke Circle,34,5377210,411694092,Aurora,37870
 43.987194,-79.4646307,2,Yonge Street (542),a,Yonge Street,267,5377116,91404542,Aurora,37870
-43.9871947,-79.4837955,2,Greenlefe Court (929),a,Greenlefe Court,7,5377472,93332929,Aurora,37870
 43.9871953,-79.4690277,2,Sandusky Crescent (518),a,Sandusky Crescent,27,5377375,92799518,Aurora,37870
 43.9871978,-79.4746484,2,Glenview Drive (282),a,Glenview Drive,24,5377287,579512282,Aurora,37870
-43.9872051,-79.4808969,2,Cranberry Lane (195),a,Cranberry Lane,59,5377407,334957195,Aurora,37870
 43.9872057,-79.4778595,2,Devlin Place (611),a,Devlin Place,25,5377339,92544611,Aurora,37870
 43.9872072,-79.4712254,2,Stoddart Drive (408),a,Stoddart Drive,43,5377303,92328408,Aurora,37870
 43.9872087,-79.4780839,2,Devlin Place (614),a,Devlin Place,25,5377339,92544614,Aurora,37870
@@ -3701,16 +3446,12 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9872452,-79.4370268,2,Carisbrooke Circle (364),a,Carisbrooke Circle,34,5377210,91720364,Aurora,37870
 43.9872463,-79.4694412,2,Sandusky Crescent (525),a,Sandusky Crescent,27,5377375,92799525,Aurora,37870
 43.9872512,-79.4501597,2,Englehard Drive (153),a,Englehard Drive,50,5377212,389655153,Aurora,37870
-43.9872573,-79.4817364,2,Timberline Trail (642),a,Timberline Trail,40,5377293,92245642,Aurora,37870
 43.9872638,-79.4700767,2,Nisbet Drive (238),a,Nisbet Drive,28,5377327,92478238,Aurora,37870
 43.9872672,-79.4369684,2,Vandorf Sideroad (510),a,Vandorf Sideroad,75,5377191,490766510,Aurora,37870
 43.9872672,-79.4369684,2,Carisbrooke Circle (347),a,Carisbrooke Circle,34,5377210,91720347,Aurora,37870
 43.9872707,-79.4746281,2,Glenview Drive (873),a,Glenview Drive,24,5377287,92217873,Aurora,37870
 43.9872723,-79.4693657,2,Sandusky Crescent (524),a,Sandusky Crescent,27,5377375,92799524,Aurora,37870
 43.9872778,-79.4691037,2,Sandusky Crescent (520),a,Sandusky Crescent,27,5377375,92799520,Aurora,37870
-43.9872832,-79.480975,2,Trillium Drive (106),a,Trillium Drive,34,5377369,92755106,Aurora,37870
-43.9872832,-79.480975,2,Trillium Drive (107),a,Trillium Drive,34,5377369,92755107,Aurora,37870
-43.9872832,-79.480975,2,Cranberry Lane (064),a,Cranberry Lane,59,5377407,92978064,Aurora,37870
 43.9872842,-79.4616623,2,Edward Street (130),a,Edward Street,56,5377247,91888130,Aurora,37870
 43.9872879,-79.4732186,2,Glenview Drive (859),a,Glenview Drive,24,5377287,92217859,Aurora,37870
 43.9872893,-79.4645893,2,Yonge Street (541),a,Yonge Street,267,5377116,91404541,Aurora,37870
@@ -3718,7 +3459,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9872893,-79.4645893,2,Yonge Street (763),a,Yonge Street,267,5377116,91404763,Aurora,37870
 43.9872897,-79.4861371,2,Klees Crescent (472),a,Klees Crescent,36,15729491,579512472,Aurora,37870
 43.9872897,-79.4693154,2,Sandusky Crescent (523),a,Sandusky Crescent,27,5377375,92799523,Aurora,37870
-43.987294,-79.4817853,2,Timberline Trail (643),a,Timberline Trail,40,5377293,92245643,Aurora,37870
 43.9872967,-79.4691656,2,Sandusky Crescent (521),a,Sandusky Crescent,27,5377375,92799521,Aurora,37870
 43.9872977,-79.4692404,2,Sandusky Crescent (522),a,Sandusky Crescent,27,5377375,92799522,Aurora,37870
 43.9873026,-79.4538181,2,Industrial Parkway South (597),a,Industrial Parkway South,129,5377248,328455597,Aurora,37870
@@ -3726,46 +3466,24 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9873137,-79.413661,2,Leslie Street (514),a,Leslie Street,225,5377572,93977514,Aurora,37870
 43.9873157,-79.47126,2,Stoddart Drive (410),a,Stoddart Drive,43,5377303,92328410,Aurora,37870
 43.9873189,-79.459766,2,Allaura Boulevard (530),a,Allaura Boulevard,33,5377193,91661530,Aurora,37870
-43.9873308,-79.4818467,2,Timberline Trail (644),a,Timberline Trail,40,5377293,92245644,Aurora,37870
 43.9873308,-79.4646011,2,Yonge Street (762),a,Yonge Street,267,5377116,91404762,Aurora,37870
-43.9873539,-79.4842653,2,Timberline Trail (600),a,Timberline Trail,40,5377293,92245600,Aurora,37870
 43.9873559,-79.4729175,2,Glenview Drive (858),a,Glenview Drive,24,5377287,92217858,Aurora,37870
-43.9873593,-79.4819582,2,Timberline Trail (645),a,Timberline Trail,40,5377293,92245645,Aurora,37870
 43.9873605,-79.4746133,2,Glenview Drive (874),a,Glenview Drive,24,5377287,92217874,Aurora,37870
 43.987363,-79.4700866,2,Nisbet Drive (239),a,Nisbet Drive,28,5377327,92478239,Aurora,37870
-43.9873783,-79.4820326,2,Timberline Trail (646),a,Timberline Trail,40,5377293,92245646,Aurora,37870
-43.9873818,-79.4839145,2,Greenlefe Court (930),a,Greenlefe Court,7,5377472,93332930,Aurora,37870
-43.9873885,-79.4821196,2,Timberline Trail (647),a,Timberline Trail,40,5377293,92245647,Aurora,37870
 43.9873934,-79.485818,2,Klees Crescent (471),a,Klees Crescent,36,15729491,579512471,Aurora,37870
 43.9874005,-79.4537775,2,Industrial Parkway South (169),a,Industrial Parkway South,129,5377248,389655169,Aurora,37870
 43.9874034,-79.4611087,2,Edward Street (131),a,Edward Street,56,5377247,91888131,Aurora,37870
-43.9874207,-79.4825653,2,Timberline Trail (772),a,Timberline Trail,40,5377293,579512772,Aurora,37870
-43.9874207,-79.4825653,2,Klees Crescent (458),a,Klees Crescent,36,15729491,579512458,Aurora,37870
-43.9874257,-79.4826488,2,Timberline Trail (893),a,Timberline Trail,40,5377293,438001893,Aurora,37870
-43.9874312,-79.4827397,2,Timberline Trail (656),a,Timberline Trail,40,5377293,503121656,Aurora,37870
 43.9874333,-79.4361937,2,Vandorf Sideroad (508),a,Vandorf Sideroad,75,5377191,490766508,Aurora,37870
 43.9874334,-79.4713069,2,Stoddart Drive (412),a,Stoddart Drive,43,5377303,92328412,Aurora,37870
-43.9874398,-79.4839514,2,Timberline Trail (601),a,Timberline Trail,40,5377293,92245601,Aurora,37870
-43.9874398,-79.4839514,2,Timberline Trail (656),a,Timberline Trail,40,5377293,92245656,Aurora,37870
-43.9874398,-79.4839514,2,Greenlefe Court (931),a,Greenlefe Court,7,5377472,93332931,Aurora,37870
 43.9874407,-79.4725288,2,Glenview Drive (857),a,Glenview Drive,24,5377287,92217857,Aurora,37870
 43.9874415,-79.4759035,2,Murray Drive (596),a,Murray Drive,111,5377469,93311596,Aurora,37870
 43.9874474,-79.4361269,2,Vandorf Sideroad (685),a,Vandorf Sideroad,75,5377191,486769685,Aurora,37870
 43.9874474,-79.4361269,2,Vandorf Sideroad (780),a,Vandorf Sideroad,75,5377191,579512780,Aurora,37870
-43.9874562,-79.4831529,2,Timberline Trail (649),a,Timberline Trail,40,5377293,92245649,Aurora,37870
 43.9874567,-79.4724594,2,Glenview Drive (690),a,Glenview Drive,24,5377287,420128690,Aurora,37870
-43.9874591,-79.4806588,2,Trillium Drive (109),a,Trillium Drive,34,5377369,92755109,Aurora,37870
-43.9874591,-79.4806588,2,Trillium Drive (111),a,Trillium Drive,34,5377369,92755111,Aurora,37870
-43.9874591,-79.4806588,2,Ironshore Court (975),a,Ironshore Court,3,5377401,92942975,Aurora,37870
 43.9874687,-79.474623,2,Glenview Drive (875),a,Glenview Drive,24,5377287,92217875,Aurora,37870
-43.9874907,-79.4837132,2,Timberline Trail (654),a,Timberline Trail,40,5377293,92245654,Aurora,37870
-43.9874974,-79.4835384,2,Timberline Trail (651),a,Timberline Trail,40,5377293,92245651,Aurora,37870
 43.9875079,-79.4701453,2,Nisbet Drive (240),a,Nisbet Drive,28,5377327,92478240,Aurora,37870
 43.9875084,-79.460638,2,Edward Street (132),a,Edward Street,56,5377247,91888132,Aurora,37870
-43.987523,-79.4915934,2,Corner Ridge Road (282),a,Corner Ridge Road,45,5377352,92637282,Aurora,37870
 43.9875428,-79.449837,2,Englehard Drive (465),a,Englehard Drive,50,5377212,91733465,Aurora,37870
-43.9875487,-79.4887745,2,Corner Ridge Road (268),a,Corner Ridge Road,45,5377352,92637268,Aurora,37870
-43.9875494,-79.4807424,2,Ironshore Court (979),a,Ironshore Court,3,5377401,92942979,Aurora,37870
 43.9875589,-79.4746332,2,Glenview Drive (876),a,Glenview Drive,24,5377287,92217876,Aurora,37870
 43.9875872,-79.4713653,2,Stoddart Drive (415),a,Stoddart Drive,43,5377303,92328415,Aurora,37870
 43.9875925,-79.4598549,2,Allaura Boulevard (531),a,Allaura Boulevard,33,5377193,91661531,Aurora,37870
@@ -3800,7 +3518,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9877734,-79.4751889,2,Fairway Drive (399),a,Fairway Drive,20,5377390,92885399,Aurora,37870
 43.9877796,-79.4747327,2,Glenview Drive (879),a,Glenview Drive,24,5377287,92217879,Aurora,37870
 43.9877843,-79.45726,2,Vata Court (455),a,Vata Court,6,5377218,91764455,Aurora,37870
-43.987785,-79.4916616,2,Corner Ridge Road (284),a,Corner Ridge Road,45,5377352,92637284,Aurora,37870
 43.9877928,-79.4846105,2,Klees Crescent (468),a,Klees Crescent,36,15729491,579512468,Aurora,37870
 43.9877936,-79.4747375,2,Glenview Drive (691),a,Glenview Drive,24,5377287,420128691,Aurora,37870
 43.9878049,-79.4398721,2,Bayview Avenue (920),a,Bayview Avenue,270,5377249,653915920,Aurora,37870
@@ -3808,26 +3525,14 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.987819,-79.4592664,2,Edward Street (148),a,Edward Street,56,5377247,91888148,Aurora,37870
 43.987824,-79.4749382,2,Fairway Drive (400),a,Fairway Drive,20,5377390,92885400,Aurora,37870
 43.987831,-79.4536066,2,Industrial Parkway South (168),a,Industrial Parkway South,129,5377248,389655168,Aurora,37870
-43.9878571,-79.4916722,2,Corner Ridge Road (285),a,Corner Ridge Road,45,5377352,92637285,Aurora,37870
 43.9878667,-79.4747625,2,Glenview Drive (880),a,Glenview Drive,24,5377287,92217880,Aurora,37870
 43.9878667,-79.4747625,2,Fairway Drive (386),a,Fairway Drive,20,5377390,92885386,Aurora,37870
 43.9878667,-79.4747625,2,Fairway Drive (402),a,Fairway Drive,20,5377390,92885402,Aurora,37870
-43.9878784,-79.4810471,2,Ironshore Court (982),a,Ironshore Court,3,5377401,92942982,Aurora,37870
 43.9878919,-79.4746247,2,Fairway Drive (387),a,Fairway Drive,20,5377390,92885387,Aurora,37870
-43.9879018,-79.4916462,2,Corner Ridge Road (286),a,Corner Ridge Road,45,5377352,92637286,Aurora,37870
-43.9879283,-79.4916081,2,Corner Ridge Road (287),a,Corner Ridge Road,45,5377352,92637287,Aurora,37870
-43.9879322,-79.479674,2,Trillium Drive (094),a,Trillium Drive,34,5377369,92755094,Aurora,37870
-43.9879322,-79.479674,2,Trillium Drive (113),a,Trillium Drive,34,5377369,92755113,Aurora,37870
-43.9879322,-79.479674,2,Greenbriar Court (639),a,Greenbriar Court,3,5377462,93283639,Aurora,37870
 43.987939,-79.4758331,2,Murray Drive (598),a,Murray Drive,111,5377469,93311598,Aurora,37870
-43.9879395,-79.4870063,2,Little Erika Way (952),a,Little Erika Way,14,5377332,92502952,Aurora,37870
-43.9879395,-79.4870063,2,Corner Ridge Road (236),a,Corner Ridge Road,45,5377352,92637236,Aurora,37870
-43.9879395,-79.4870063,2,Corner Ridge Road (266),a,Corner Ridge Road,45,5377352,92637266,Aurora,37870
 43.9879463,-79.4589256,2,Edward Street (149),a,Edward Street,56,5377247,91888149,Aurora,37870
 43.9879491,-79.4714932,2,Stoddart Drive (363),a,Stoddart Drive,43,5377303,92328363,Aurora,37870
-43.9879557,-79.4825516,2,Klees Crescent (459),a,Klees Crescent,36,15729491,579512459,Aurora,37870
 43.9879623,-79.4574176,2,Vata Court (454),a,Vata Court,6,5377218,91764454,Aurora,37870
-43.9879632,-79.4915199,2,Corner Ridge Road (288),a,Corner Ridge Road,45,5377352,92637288,Aurora,37870
 43.9879733,-79.4497165,2,Englehard Drive (467),a,Englehard Drive,50,5377212,91733467,Aurora,37870
 43.9879769,-79.4647843,2,Yonge Street (760),a,Yonge Street,267,5377116,91404760,Aurora,37870
 43.9879824,-79.4335889,2,Vandorf Sideroad (320),a,Vandorf Sideroad,75,5377191,514312320,Aurora,37870
@@ -3835,25 +3540,17 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9879902,-79.4382819,2,Vines Place (127),a,Vines Place,14,5377601,94117127,Aurora,37870
 43.9879937,-79.4741607,2,Fairway Drive (388),a,Fairway Drive,20,5377390,92885388,Aurora,37870
 43.9880025,-79.4840559,2,Klees Crescent (467),a,Klees Crescent,36,15729491,579512467,Aurora,37870
-43.9880059,-79.4913443,2,Corner Ridge Road (289),a,Corner Ridge Road,45,5377352,92637289,Aurora,37870
 43.9880101,-79.4399238,2,Bayview Avenue (704),a,Bayview Avenue,270,5377249,514852704,Aurora,37870
-43.9880169,-79.4870427,2,Little Erika Way (695),a,Little Erika Way,14,5377332,420128695,Aurora,37870
-43.988026,-79.4797654,2,Greenbriar Court (641),a,Greenbriar Court,3,5377462,93283641,Aurora,37870
-43.9880315,-79.4825627,2,Klees Crescent (460),a,Klees Crescent,36,15729491,579512460,Aurora,37870
 43.9880373,-79.4839491,2,Klees Crescent (466),a,Klees Crescent,36,15729491,579512466,Aurora,37870
-43.9880434,-79.4870551,2,Little Erika Way (954),a,Little Erika Way,14,5377332,92502954,Aurora,37870
 43.9880457,-79.43844,2,Vines Place (126),a,Vines Place,14,5377601,94117126,Aurora,37870
 43.9880561,-79.4838315,2,Klees Crescent (465),a,Klees Crescent,36,15729491,579512465,Aurora,37870
 43.9880678,-79.4837101,2,Klees Crescent (464),a,Klees Crescent,36,15729491,579512464,Aurora,37870
 43.9880695,-79.4835324,2,Klees Crescent (463),a,Klees Crescent,36,15729491,579512463,Aurora,37870
 43.9880706,-79.4648163,2,Yonge Street (759),a,Yonge Street,267,5377116,91404759,Aurora,37870
-43.9880728,-79.482608,2,Klees Crescent (461),a,Klees Crescent,36,15729491,579512461,Aurora,37870
 43.9880757,-79.4715398,2,Stoddart Drive (365),a,Stoddart Drive,43,5377303,92328365,Aurora,37870
 43.9880784,-79.4703925,2,Nisbet Drive (242),a,Nisbet Drive,28,5377327,92478242,Aurora,37870
 43.9880899,-79.4576163,2,Vata Court (170),a,Vata Court,6,5377218,328455170,Aurora,37870
-43.9880903,-79.4826801,2,Klees Crescent (462),a,Klees Crescent,36,15729491,579512462,Aurora,37870
 43.988118,-79.4497406,2,Englehard Drive (766),a,Englehard Drive,50,5377212,392304766,Aurora,37870
-43.9881207,-79.487089,2,Little Erika Way (955),a,Little Erika Way,14,5377332,92502955,Aurora,37870
 43.9881347,-79.4375571,2,Vines Place (105),a,Vines Place,14,5377601,411694105,Aurora,37870
 43.9881355,-79.4585672,2,Edward Street (150),a,Edward Street,56,5377247,91888150,Aurora,37870
 43.9881371,-79.4534917,2,Industrial Parkway South (948),a,Industrial Parkway South,129,5377248,91900948,Aurora,37870
@@ -3866,20 +3563,14 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.98817,-79.453485,2,Industrial Parkway South (167),a,Industrial Parkway South,129,5377248,389655167,Aurora,37870
 43.9881762,-79.4689559,2,Brookland Avenue (636),a,Brookland Avenue,50,5377265,92049636,Aurora,37870
 43.9881768,-79.4690058,2,Brookland Avenue (637),a,Brookland Avenue,50,5377265,92049637,Aurora,37870
-43.9881777,-79.4791814,2,Trillium Drive (097),a,Trillium Drive,34,5377369,92755097,Aurora,37870
 43.9881869,-79.4690803,2,Brookland Avenue (638),a,Brookland Avenue,50,5377265,92049638,Aurora,37870
 43.9881933,-79.4688931,2,Brookland Avenue (635),a,Brookland Avenue,50,5377265,92049635,Aurora,37870
 43.9882001,-79.4364895,2,Vines Place (106),a,Vines Place,14,5377601,411694106,Aurora,37870
 43.9882057,-79.4691422,2,Brookland Avenue (639),a,Brookland Avenue,50,5377265,92049639,Aurora,37870
-43.9882064,-79.4858739,2,Corner Ridge Road (698),a,Corner Ridge Road,45,5377352,420128698,Aurora,37870
 43.9882164,-79.4758682,2,Murray Drive (599),a,Murray Drive,111,5377469,93311599,Aurora,37870
 43.9882188,-79.4687802,2,Brookland Avenue (634),a,Brookland Avenue,50,5377265,92049634,Aurora,37870
-43.9882202,-79.4871239,2,Little Erika Way (956),a,Little Erika Way,14,5377332,92502956,Aurora,37870
 43.9882251,-79.4138113,2,Leslie Street (515),a,Leslie Street,225,5377572,93977515,Aurora,37870
 43.9882288,-79.453473,2,Industrial Parkway South (166),a,Industrial Parkway South,129,5377248,389655166,Aurora,37870
-43.9882293,-79.4857769,2,Corner Ridge Road (237),a,Corner Ridge Road,45,5377352,92637237,Aurora,37870
-43.9882293,-79.4857769,2,Corner Ridge Road (239),a,Corner Ridge Road,45,5377352,92637239,Aurora,37870
-43.9882293,-79.4857769,2,Knole Haven Drive (958),a,Knole Haven Drive,5,5377456,93247958,Aurora,37870
 43.9882414,-79.4734154,2,Eldon Crescent (456),a,Eldon Crescent,3,5377419,93043456,Aurora,37870
 43.9882422,-79.4691787,2,Brookland Avenue (640),a,Brookland Avenue,50,5377265,92049640,Aurora,37870
 43.988244,-79.4686424,2,Brookland Avenue (633),a,Brookland Avenue,50,5377265,92049633,Aurora,37870
@@ -3889,14 +3580,10 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9882785,-79.4692027,2,Brookland Avenue (641),a,Brookland Avenue,50,5377265,92049641,Aurora,37870
 43.9882947,-79.4683917,2,Brookland Avenue (631),a,Brookland Avenue,50,5377265,92049631,Aurora,37870
 43.9883022,-79.4580181,2,Vata Court (169),a,Vata Court,6,5377218,328455169,Aurora,37870
-43.9883037,-79.4858087,2,Knole Haven Drive (708),a,Knole Haven Drive,5,5377456,420128708,Aurora,37870
-43.9883062,-79.4800386,2,Greenbriar Court (643),a,Greenbriar Court,3,5377462,93283643,Aurora,37870
-43.9883107,-79.487159,2,Little Erika Way (957),a,Little Erika Way,14,5377332,92502957,Aurora,37870
 43.9883147,-79.4692142,2,Brookland Avenue (642),a,Brookland Avenue,50,5377265,92049642,Aurora,37870
 43.988315,-79.4399997,2,Bayview Avenue (508),a,Bayview Avenue,270,5377249,91922508,Aurora,37870
 43.988315,-79.4399997,2,Bayview Avenue (664),a,Bayview Avenue,270,5377249,91922664,Aurora,37870
 43.9883257,-79.4319601,2,Vandorf Sideroad (321),a,Vandorf Sideroad,75,5377191,514312321,Aurora,37870
-43.988346,-79.4858268,2,Knole Haven Drive (960),a,Knole Haven Drive,5,5377456,93247960,Aurora,37870
 43.9883524,-79.458309,2,Edward Street (151),a,Edward Street,56,5377247,91888151,Aurora,37870
 43.9883545,-79.4759261,2,Murray Drive (600),a,Murray Drive,111,5377469,93311600,Aurora,37870
 43.9883547,-79.4681657,2,Brookland Avenue (597),a,Brookland Avenue,50,5377265,92049597,Aurora,37870
@@ -3904,103 +3591,63 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9883547,-79.4681657,2,Banbury Court (944),a,Banbury Court,8,5377430,93111944,Aurora,37870
 43.9883561,-79.4581494,2,Vata Court (451),a,Vata Court,6,5377218,91764451,Aurora,37870
 43.988369,-79.4692378,2,Brookland Avenue (643),a,Brookland Avenue,50,5377265,92049643,Aurora,37870
-43.9883738,-79.4871699,2,Little Erika Way (960),a,Little Erika Way,14,5377332,92502960,Aurora,37870
-43.9883741,-79.4851497,2,Corner Ridge Road (240),a,Corner Ridge Road,45,5377352,92637240,Aurora,37870
 43.9883967,-79.4679401,2,Brookland Avenue (598),a,Brookland Avenue,50,5377265,92049598,Aurora,37870
 43.9884032,-79.458256,2,Vata Court (450),a,Vata Court,6,5377218,91764450,Aurora,37870
 43.9884032,-79.458256,2,Edward Street (152),a,Edward Street,56,5377247,91888152,Aurora,37870
-43.9884058,-79.4787267,2,Trillium Drive (075),a,Trillium Drive,34,5377369,92755075,Aurora,37870
-43.9884058,-79.4787267,2,Trillium Drive (099),a,Trillium Drive,34,5377369,92755099,Aurora,37870
-43.9884058,-79.4787267,2,Spyglass Court (405),a,Spyglass Court,4,5377374,92794405,Aurora,37870
-43.9884163,-79.4849366,2,Corner Ridge Road (243),a,Corner Ridge Road,45,5377352,92637243,Aurora,37870
-43.9884283,-79.4872059,2,Little Erika Way (961),a,Little Erika Way,14,5377332,92502961,Aurora,37870
 43.9884314,-79.4649211,2,Yonge Street (758),a,Yonge Street,267,5377116,91404758,Aurora,37870
 43.9884374,-79.4534306,2,Industrial Parkway South (945),a,Industrial Parkway South,129,5377248,91900945,Aurora,37870
-43.9884414,-79.4847988,2,Corner Ridge Road (245),a,Corner Ridge Road,45,5377352,92637245,Aurora,37870
 43.9884433,-79.4716695,2,Stoddart Drive (366),a,Stoddart Drive,43,5377303,92328366,Aurora,37870
 43.9884478,-79.4682028,2,Banbury Court (949),a,Banbury Court,8,5377430,93111949,Aurora,37870
 43.9884565,-79.4677017,2,Brookland Avenue (599),a,Brookland Avenue,50,5377265,92049599,Aurora,37870
-43.9884584,-79.4847235,2,Corner Ridge Road (246),a,Corner Ridge Road,45,5377352,92637246,Aurora,37870
 43.9884633,-79.4716766,2,Stoddart Drive (692),a,Stoddart Drive,43,5377303,420128692,Aurora,37870
 43.9884689,-79.4719911,2,Fairway Drive (393),a,Fairway Drive,20,5377390,92885393,Aurora,37870
-43.9884758,-79.4846732,2,Corner Ridge Road (248),a,Corner Ridge Road,45,5377352,92637248,Aurora,37870
 43.9884777,-79.4692848,2,Brookland Avenue (644),a,Brookland Avenue,50,5377265,92049644,Aurora,37870
 43.9884803,-79.4675965,2,Brookland Avenue (600),a,Brookland Avenue,50,5377265,92049600,Aurora,37870
-43.988492,-79.4872542,2,Little Erika Way (964),a,Little Erika Way,14,5377332,92502964,Aurora,37870
-43.9884997,-79.4788142,2,Spyglass Court (406),a,Spyglass Court,4,5377374,92794406,Aurora,37870
 43.9885085,-79.4760253,2,Murray Drive (602),a,Murray Drive,111,5377469,93311602,Aurora,37870
-43.9885113,-79.4846349,2,Corner Ridge Road (249),a,Corner Ridge Road,45,5377352,92637249,Aurora,37870
 43.9885249,-79.4673988,2,Brookland Avenue (600),a,Brookland Avenue,50,5377265,477977600,Aurora,37870
 43.9885371,-79.4717026,2,Stoddart Drive (367),a,Stoddart Drive,43,5377303,92328367,Aurora,37870
 43.9885371,-79.4717026,2,Fairway Drive (390),a,Fairway Drive,20,5377390,92885390,Aurora,37870
 43.9885371,-79.4717026,2,Fairway Drive (394),a,Fairway Drive,20,5377390,92885394,Aurora,37870
 43.9885415,-79.4673254,2,Brookland Avenue (601),a,Brookland Avenue,50,5377265,92049601,Aurora,37870
-43.9885471,-79.4846215,2,Corner Ridge Road (251),a,Corner Ridge Road,45,5377352,92637251,Aurora,37870
 43.9885493,-79.4760624,2,Murray Drive (681),a,Murray Drive,111,5377469,328455681,Aurora,37870
-43.9885648,-79.4873147,2,Little Erika Way (966),a,Little Erika Way,14,5377332,92502966,Aurora,37870
-43.9885717,-79.4930413,2,Bathurst Street (699),a,Bathurst Street,106,5377589,328455699,Aurora,37870
-43.9885717,-79.4930413,2,Bathurst Street (431),a,Bathurst Street,106,5377589,328456431,Aurora,37870
-43.9885717,-79.4930413,2,Bathurst Street (836),a,Bathurst Street,106,5377589,630408836,Aurora,37870
 43.9885747,-79.4499245,2,Englehard Drive (469),a,Englehard Drive,50,5377212,91733469,Aurora,37870
 43.9885747,-79.4499245,2,Furbacher Lane (818),a,Furbacher Lane,11,5377213,91736818,Aurora,37870
 43.9885851,-79.4672245,2,Brookland Avenue (602),a,Brookland Avenue,50,5377265,92049602,Aurora,37870
 43.9885868,-79.4649525,2,Yonge Street (637),a,Yonge Street,267,5377116,357817637,Aurora,37870
-43.9885881,-79.4788966,2,Spyglass Court (407),a,Spyglass Court,4,5377374,92794407,Aurora,37870
 43.98859,-79.4682594,2,Banbury Court (953),a,Banbury Court,8,5377430,93111953,Aurora,37870
 43.9885978,-79.4735466,2,Eldon Crescent (457),a,Eldon Crescent,3,5377419,93043457,Aurora,37870
 43.9886132,-79.4693188,2,Brookland Avenue (645),a,Brookland Avenue,50,5377265,92049645,Aurora,37870
 43.9886161,-79.4761233,2,Golf Links Drive (962),a,Golf Links Drive,51,5377404,92956962,Aurora,37870
 43.9886161,-79.4761233,2,Murray Drive (604),a,Murray Drive,111,5377469,93311604,Aurora,37870
-43.9886196,-79.4846571,2,Corner Ridge Road (253),a,Corner Ridge Road,45,5377352,92637253,Aurora,37870
-43.9886288,-79.4873879,2,Little Erika Way (967),a,Little Erika Way,14,5377332,92502967,Aurora,37870
 43.9886291,-79.4496924,2,Furbacher Lane (770),a,Furbacher Lane,11,5377213,392304770,Aurora,37870
 43.988647,-79.4671356,2,Brookland Avenue (603),a,Brookland Avenue,50,5377265,92049603,Aurora,37870
-43.9886588,-79.4882974,2,Corner Ridge Road (290),a,Corner Ridge Road,45,5377352,92637290,Aurora,37870
 43.9886647,-79.4706358,2,Nisbet Drive (243),a,Nisbet Drive,28,5377327,92478243,Aurora,37870
-43.9886674,-79.4929874,2,Bathurst Street (432),a,Bathurst Street,106,5377589,328456432,Aurora,37870
 43.9886674,-79.4760293,2,Golf Links Drive (327),a,Golf Links Drive,51,5377404,328455327,Aurora,37870
-43.988675,-79.4881598,2,Corner Ridge Road (291),a,Corner Ridge Road,45,5377352,92637291,Aurora,37870
 43.9886752,-79.4649704,2,Yonge Street (982),a,Yonge Street,267,5377116,630408982,Aurora,37870
 43.9886831,-79.4494618,2,Furbacher Lane (823),a,Furbacher Lane,11,5377213,91736823,Aurora,37870
-43.9886871,-79.478118,2,Trillium Drive (077),a,Trillium Drive,34,5377369,92755077,Aurora,37870
 43.9886873,-79.4706452,2,Nisbet Drive (702),a,Nisbet Drive,28,5377327,420128702,Aurora,37870
 43.9886886,-79.4759905,2,Golf Links Drive (963),a,Golf Links Drive,51,5377404,92956963,Aurora,37870
-43.9886909,-79.4879973,2,Corner Ridge Road (292),a,Corner Ridge Road,45,5377352,92637292,Aurora,37870
-43.9887064,-79.4789934,2,Spyglass Court (409),a,Spyglass Court,4,5377374,92794409,Aurora,37870
 43.9887117,-79.4763404,2,Murray Drive (605),a,Murray Drive,111,5377469,93311605,Aurora,37870
 43.988718,-79.467059,2,Brookland Avenue (605),a,Brookland Avenue,50,5377265,92049605,Aurora,37870
-43.9887213,-79.4875726,2,Little Erika Way (970),a,Little Erika Way,14,5377332,92502970,Aurora,37870
-43.988728,-79.4846793,2,Corner Ridge Road (255),a,Corner Ridge Road,45,5377352,92637255,Aurora,37870
 43.988731,-79.4693781,2,Brookland Avenue (646),a,Brookland Avenue,50,5377265,92049646,Aurora,37870
-43.9887339,-79.4878466,2,Corner Ridge Road (293),a,Corner Ridge Road,45,5377352,92637293,Aurora,37870
 43.9887367,-79.4492332,2,Furbacher Lane (771),a,Furbacher Lane,11,5377213,392304771,Aurora,37870
 43.9887432,-79.4386939,2,Vines Place (103),a,Vines Place,14,5377601,411694103,Aurora,37870
 43.9887574,-79.4706743,2,Nisbet Drive (244),a,Nisbet Drive,28,5377327,92478244,Aurora,37870
 43.9887574,-79.4706743,2,Fairway Drive (382),a,Fairway Drive,20,5377390,92885382,Aurora,37870
 43.9887574,-79.4706743,2,Fairway Drive (391),a,Fairway Drive,20,5377390,92885391,Aurora,37870
-43.9887605,-79.4876509,2,Little Erika Way (696),a,Little Erika Way,14,5377332,420128696,Aurora,37870
 43.988771,-79.4533999,2,Industrial Parkway South (943),a,Industrial Parkway South,129,5377248,91900943,Aurora,37870
 43.9887713,-79.4670077,2,Brookland Avenue (606),a,Brookland Avenue,50,5377265,92049606,Aurora,37870
 43.98878,-79.4683293,2,Banbury Court (957),a,Banbury Court,8,5377430,93111957,Aurora,37870
 43.9887809,-79.4490444,2,Furbacher Lane (827),a,Furbacher Lane,11,5377213,91736827,Aurora,37870
-43.9887944,-79.4779112,2,Trillium Drive (082),a,Trillium Drive,34,5377369,92755082,Aurora,37870
-43.9887953,-79.4877203,2,Little Erika Way (972),a,Little Erika Way,14,5377332,92502972,Aurora,37870
-43.9887953,-79.4877203,2,Corner Ridge Road (294),a,Corner Ridge Road,45,5377352,92637294,Aurora,37870
-43.9887953,-79.4877203,2,Corner Ridge Road (295),a,Corner Ridge Road,45,5377352,92637295,Aurora,37870
 43.9887969,-79.4758428,2,Golf Links Drive (964),a,Golf Links Drive,51,5377404,92956964,Aurora,37870
 43.9888026,-79.4765891,2,Murray Drive (606),a,Murray Drive,111,5377469,93311606,Aurora,37870
-43.9888098,-79.4834382,2,Deerhorn Crescent (839),a,Deerhorn Crescent,12,5377466,93291839,Aurora,37870
 43.9888124,-79.4694009,2,Brookland Avenue (647),a,Brookland Avenue,50,5377265,92049647,Aurora,37870
-43.9888171,-79.4832809,2,Deerhorn Crescent (840),a,Deerhorn Crescent,12,5377466,93291840,Aurora,37870
 43.9888423,-79.4669311,2,Brookland Avenue (608),a,Brookland Avenue,50,5377265,92049608,Aurora,37870
 43.9888522,-79.4487402,2,Furbacher Lane (772),a,Furbacher Lane,11,5377213,392304772,Aurora,37870
-43.9888624,-79.477831,2,Trillium Drive (084),a,Trillium Drive,34,5377369,92755084,Aurora,37870
 43.9888665,-79.4579758,2,Edward Street (153),a,Edward Street,56,5377247,91888153,Aurora,37870
 43.9888704,-79.4757593,2,Golf Links Drive (965),a,Golf Links Drive,51,5377404,92956965,Aurora,37870
-43.9888719,-79.4835296,2,Deerhorn Crescent (838),a,Deerhorn Crescent,12,5377466,93291838,Aurora,37870
 43.9888776,-79.4486318,2,Furbacher Lane (831),a,Furbacher Lane,11,5377213,91736831,Aurora,37870
 43.9888849,-79.4694365,2,Brookland Avenue (648),a,Brookland Avenue,50,5377265,92049648,Aurora,37870
-43.9888931,-79.4876305,2,Corner Ridge Road (296),a,Corner Ridge Road,45,5377352,92637296,Aurora,37870
 43.9889069,-79.4683884,2,Banbury Court (959),a,Banbury Court,8,5377430,93111959,Aurora,37870
 43.9889099,-79.4699596,2,Fairway Drive (383),a,Fairway Drive,20,5377390,92885383,Aurora,37870
 43.9889304,-79.4387336,2,Vines Place (125),a,Vines Place,14,5377601,94117125,Aurora,37870
@@ -4012,229 +3659,128 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9889676,-79.4696964,2,Fairway Drive (384),a,Fairway Drive,20,5377390,92885384,Aurora,37870
 43.9889767,-79.4668112,2,Brookland Avenue (612),a,Brookland Avenue,50,5377265,92049612,Aurora,37870
 43.9889803,-79.4579311,2,Edward Street (154),a,Edward Street,56,5377247,91888154,Aurora,37870
-43.9889909,-79.4777101,2,Trillium Drive (086),a,Trillium Drive,34,5377369,92755086,Aurora,37870
 43.9889922,-79.4481428,2,Furbacher Lane (773),a,Furbacher Lane,11,5377213,392304773,Aurora,37870
-43.9890107,-79.4824689,2,Deerhorn Crescent (841),a,Deerhorn Crescent,12,5377466,93291841,Aurora,37870
 43.9890117,-79.4694956,2,Brookland Avenue (649),a,Brookland Avenue,50,5377265,92049649,Aurora,37870
 43.9890117,-79.4694956,2,Brookland Avenue (650),a,Brookland Avenue,50,5377265,92049650,Aurora,37870
 43.9890117,-79.4694956,2,Fairway Drive (385),a,Fairway Drive,20,5377390,92885385,Aurora,37870
 43.9890146,-79.4480474,2,Furbacher Lane (839),a,Furbacher Lane,11,5377213,91736839,Aurora,37870
 43.9890197,-79.4139772,2,Leslie Street (516),a,Leslie Street,225,5377572,93977516,Aurora,37870
 43.9890201,-79.4667644,2,Brookland Avenue (614),a,Brookland Avenue,50,5377265,92049614,Aurora,37870
-43.9890263,-79.4776891,2,Trillium Drive (285),a,Trillium Drive,34,5377369,328455285,Aurora,37870
-43.9890275,-79.4875773,2,Corner Ridge Road (298),a,Corner Ridge Road,45,5377352,92637298,Aurora,37870
 43.9890411,-79.453401,2,Industrial Parkway South (941),a,Industrial Parkway South,129,5377248,91900941,Aurora,37870
 43.989045,-79.4667404,2,Brookland Avenue (601),a,Brookland Avenue,50,5377265,477977601,Aurora,37870
 43.9890507,-79.4683723,2,Banbury Court (961),a,Banbury Court,8,5377430,93111961,Aurora,37870
 43.9890749,-79.44779,2,Furbacher Lane (843),a,Furbacher Lane,11,5377213,91736843,Aurora,37870
 43.9890796,-79.4752427,2,Golf Links Drive (967),a,Golf Links Drive,51,5377404,92956967,Aurora,37870
 43.9890813,-79.4650525,2,Yonge Street (981),a,Yonge Street,267,5377116,630408981,Aurora,37870
-43.9890845,-79.4930809,2,Kennedy Street West (102),a,Kennedy Street West,66,5377284,334957102,Aurora,37870
-43.9890845,-79.4930809,2,Kennedy Street West (835),a,Kennedy Street West,66,5377284,630408835,Aurora,37870
-43.9890845,-79.4930809,2,Bathurst Street (433),a,Bathurst Street,106,5377589,328456433,Aurora,37870
-43.9890845,-79.4930809,2,Bathurst Street (434),a,Bathurst Street,106,5377589,328456434,Aurora,37870
 43.9890848,-79.4283588,2,Vandorf Sideroad (322),a,Vandorf Sideroad,75,5377191,514312322,Aurora,37870
-43.9891044,-79.4929591,2,Kennedy Street West (328),a,Kennedy Street West,66,5377284,328455328,Aurora,37870
 43.9891105,-79.4578795,2,Edward Street (181),a,Edward Street,56,5377247,389655181,Aurora,37870
-43.9891175,-79.487575,2,Corner Ridge Road (300),a,Corner Ridge Road,45,5377352,92637300,Aurora,37870
 43.9891268,-79.4666618,2,Brookland Avenue (616),a,Brookland Avenue,50,5377265,92049616,Aurora,37870
-43.989127,-79.4776184,2,Trillium Drive (090),a,Trillium Drive,34,5377369,92755090,Aurora,37870
-43.989127,-79.4776184,2,Murray Drive (608),a,Murray Drive,111,5377469,93311608,Aurora,37870
-43.9891443,-79.4911592,2,Kennedy Street West (107),a,Kennedy Street West,66,5377284,334957107,Aurora,37870
-43.9891576,-79.4912901,2,Kennedy Street West (106),a,Kennedy Street West,66,5377284,334957106,Aurora,37870
-43.9891625,-79.4909783,2,Kennedy Street West (108),a,Kennedy Street West,66,5377284,334957108,Aurora,37870
 43.9891632,-79.4279869,2,Vandorf Sideroad (323),a,Vandorf Sideroad,75,5377191,514312323,Aurora,37870
 43.9891818,-79.4501859,2,Englehard Drive (470),a,Englehard Drive,50,5377212,91733470,Aurora,37870
-43.9891823,-79.4822152,2,Deerhorn Crescent (842),a,Deerhorn Crescent,12,5377466,93291842,Aurora,37870
 43.9891883,-79.4578488,2,Edward Street (155),a,Edward Street,56,5377247,91888155,Aurora,37870
-43.9891895,-79.4875731,2,Corner Ridge Road (303),a,Corner Ridge Road,45,5377352,92637303,Aurora,37870
-43.9891899,-79.491558,2,Kennedy Street West (105),a,Kennedy Street West,66,5377284,334957105,Aurora,37870
-43.9892025,-79.4931102,2,Bathurst Street (435),a,Bathurst Street,106,5377589,328456435,Aurora,37870
 43.9892154,-79.4665598,2,Brookland Avenue (618),a,Brookland Avenue,50,5377265,92049618,Aurora,37870
-43.989228,-79.4918495,2,Kennedy Street West (104),a,Kennedy Street West,66,5377284,334957104,Aurora,37870
-43.9892308,-79.4920614,2,Kennedy Street West (103),a,Kennedy Street West,66,5377284,334957103,Aurora,37870
-43.9892336,-79.4847911,2,Corner Ridge Road (257),a,Corner Ridge Road,45,5377352,92637257,Aurora,37870
-43.9892435,-79.4875718,2,Corner Ridge Road (305),a,Corner Ridge Road,45,5377352,92637305,Aurora,37870
 43.9892615,-79.4534379,2,Industrial Parkway South (165),a,Industrial Parkway South,129,5377248,389655165,Aurora,37870
-43.9892735,-79.4780884,2,Murray Drive (609),a,Murray Drive,111,5377469,93311609,Aurora,37870
 43.9892935,-79.4683535,2,Banbury Court (962),a,Banbury Court,8,5377430,93111962,Aurora,37870
-43.9893054,-79.4875702,2,Corner Ridge Road (307),a,Corner Ridge Road,45,5377352,92637307,Aurora,37870
-43.9893174,-79.4931387,2,Bathurst Street (117),a,Bathurst Street,106,5377589,411694117,Aurora,37870
-43.9893177,-79.4836666,2,Deerhorn Crescent (837),a,Deerhorn Crescent,12,5377466,93291837,Aurora,37870
 43.9893299,-79.4663698,2,Brookland Avenue (620),a,Brookland Avenue,50,5377265,92049620,Aurora,37870
 43.9893353,-79.466351,2,Brookland Avenue (213),a,Brookland Avenue,50,5377265,328455213,Aurora,37870
 43.9893418,-79.4534514,2,Industrial Parkway South (923),a,Industrial Parkway South,129,5377248,91900923,Aurora,37870
 43.9893418,-79.4534514,2,Industrial Parkway South (939),a,Industrial Parkway South,129,5377248,91900939,Aurora,37870
 43.9893729,-79.466219,2,Brookland Avenue (622),a,Brookland Avenue,50,5377265,92049622,Aurora,37870
-43.9893748,-79.4900126,2,Kennedy Street West (674),a,Kennedy Street West,66,5377284,92189674,Aurora,37870
-43.9893748,-79.4900126,2,Windham Trail (872),a,Windham Trail,46,5377330,92492872,Aurora,37870
 43.9893852,-79.4661645,2,Brookland Avenue (602),a,Brookland Avenue,50,5377265,477977602,Aurora,37870
 43.9893867,-79.4504219,2,Englehard Drive (767),a,Englehard Drive,50,5377212,392304767,Aurora,37870
-43.989387,-79.4874877,2,Kennedy Street West (112),a,Kennedy Street West,66,5377284,334957112,Aurora,37870
-43.9893876,-79.4875806,2,Kennedy Street West (111),a,Kennedy Street West,66,5377284,334957111,Aurora,37870
-43.9893876,-79.4875806,2,McGee Crescent (031),a,McGee Crescent,21,5377310,92375031,Aurora,37870
-43.9893876,-79.4875806,2,Corner Ridge Road (309),a,Corner Ridge Road,45,5377352,92637309,Aurora,37870
-43.9893916,-79.487701,2,Kennedy Street West (329),a,Kennedy Street West,66,5377284,328455329,Aurora,37870
-43.9894023,-79.4873308,2,Kennedy Street West (113),a,Kennedy Street West,66,5377284,334957113,Aurora,37870
 43.9894026,-79.4880291,2,Kennedy Street West (110),a,Kennedy Street West,66,5377284,334957110,Aurora,37870
 43.9894032,-79.4578135,2,Edward Street (156),a,Edward Street,56,5377247,91888156,Aurora,37870
 43.9894069,-79.4660685,2,Brookland Avenue (624),a,Brookland Avenue,50,5377265,92049624,Aurora,37870
 43.9894165,-79.4534744,2,Industrial Parkway South (335),a,Industrial Parkway South,129,5377248,497559335,Aurora,37870
 43.9894288,-79.4744232,2,Golf Links Drive (968),a,Golf Links Drive,51,5377404,92956968,Aurora,37870
-43.9894356,-79.4786222,2,Murray Drive (610),a,Murray Drive,111,5377469,93311610,Aurora,37870
 43.9894359,-79.4504786,2,Englehard Drive (471),a,Englehard Drive,50,5377212,91733471,Aurora,37870
 43.9894367,-79.4600712,2,Wenderly Drive (436),a,Wenderly Drive,11,5377233,91829436,Aurora,37870
 43.9894404,-79.4658806,2,Brookland Avenue (626),a,Brookland Avenue,50,5377265,92049626,Aurora,37870
-43.9894406,-79.4900367,2,Windham Trail (255),a,Windham Trail,46,5377330,328455255,Aurora,37870
-43.9894452,-79.4820325,2,Deerhorn Crescent (843),a,Deerhorn Crescent,12,5377466,93291843,Aurora,37870
-43.9894479,-79.4875906,2,McGee Crescent (236),a,McGee Crescent,21,5377310,328455236,Aurora,37870
 43.9894616,-79.4651294,2,Yonge Street (757),a,Yonge Street,267,5377116,91404757,Aurora,37870
 43.9894627,-79.488489,2,Kennedy Street West (109),a,Kennedy Street West,66,5377284,334957109,Aurora,37870
 43.9894649,-79.4683741,2,Banbury Court (963),a,Banbury Court,8,5377430,93111963,Aurora,37870
 43.9894733,-79.426516,2,Vandorf Sideroad (779),a,Vandorf Sideroad,75,5377191,579512779,Aurora,37870
 43.9894737,-79.4697082,2,Brookland Avenue (651),a,Brookland Avenue,50,5377265,92049651,Aurora,37870
 43.9894739,-79.4656927,2,Brookland Avenue (628),a,Brookland Avenue,50,5377265,92049628,Aurora,37870
-43.9894775,-79.4848473,2,Corner Ridge Road (258),a,Corner Ridge Road,45,5377352,92637258,Aurora,37870
-43.9894825,-79.490052,2,Windham Trail (873),a,Windham Trail,46,5377330,92492873,Aurora,37870
 43.9894863,-79.4402648,2,Bayview Avenue (509),a,Bayview Avenue,270,5377249,91922509,Aurora,37870
 43.9894863,-79.4402648,2,Bayview Avenue (054),a,Bayview Avenue,270,5377249,579512054,Aurora,37870
 43.9894972,-79.4655481,2,Brookland Avenue (603),a,Brookland Avenue,50,5377265,477977603,Aurora,37870
 43.9894985,-79.4577978,2,Englehard Drive (492),a,Englehard Drive,50,5377212,91733492,Aurora,37870
 43.9894985,-79.4577978,2,Edward Street (144),a,Edward Street,56,5377247,91888144,Aurora,37870
 43.9894985,-79.4577978,2,Edward Street (157),a,Edward Street,56,5377247,91888157,Aurora,37870
-43.9895048,-79.4931852,2,Bathurst Street (436),a,Bathurst Street,106,5377589,328456436,Aurora,37870
-43.9895104,-79.4893732,2,Kennedy Street West (675),a,Kennedy Street West,66,5377284,92189675,Aurora,37870
 43.9895238,-79.4574568,2,Englehard Drive (491),a,Englehard Drive,50,5377212,91733491,Aurora,37870
 43.9895238,-79.4574568,2,Englehard Drive (964),a,Englehard Drive,50,5377212,630408964,Aurora,37870
-43.9895248,-79.4890985,2,Kennedy Street West (676),a,Kennedy Street West,66,5377284,92189676,Aurora,37870
 43.9895302,-79.45737,2,Englehard Drive (963),a,Englehard Drive,50,5377212,630408963,Aurora,37870
-43.9895315,-79.4889237,2,Kennedy Street West (677),a,Kennedy Street West,66,5377284,92189677,Aurora,37870
-43.9895315,-79.4889237,2,McGee Crescent (067),a,McGee Crescent,21,5377310,92375067,Aurora,37870
 43.9895408,-79.4652776,2,Brookland Avenue (214),a,Brookland Avenue,50,5377265,328455214,Aurora,37870
-43.9895494,-79.4789899,2,Murray Drive (611),a,Murray Drive,111,5377469,93311611,Aurora,37870
-43.9895498,-79.4848704,2,Corner Ridge Road (260),a,Corner Ridge Road,45,5377352,92637260,Aurora,37870
 43.9895551,-79.4571314,2,Englehard Drive (962),a,Englehard Drive,50,5377212,630408962,Aurora,37870
 43.9895551,-79.4571314,2,Englehard Drive (965),a,Englehard Drive,50,5377212,630408965,Aurora,37870
 43.9895618,-79.4651474,2,Yonge Street (756),a,Yonge Street,267,5377116,91404756,Aurora,37870
 43.9895618,-79.4651474,2,Brookland Avenue (629),a,Brookland Avenue,50,5377265,92049629,Aurora,37870
 43.9895653,-79.4570331,2,Englehard Drive (488),a,Englehard Drive,50,5377212,91733488,Aurora,37870
-43.9895683,-79.4932668,2,Bathurst Street (437),a,Bathurst Street,106,5377589,328456437,Aurora,37870
-43.9895683,-79.4932668,2,Bathurst Street (837),a,Bathurst Street,106,5377589,630408837,Aurora,37870
-43.9895683,-79.4932668,2,Bathurst Street (858),a,Bathurst Street,106,5377589,630408858,Aurora,37870
-43.9895732,-79.4863517,2,Knole Haven Drive (962),a,Knole Haven Drive,5,5377456,93247962,Aurora,37870
-43.9895895,-79.4889222,2,McGee Crescent (237),a,McGee Crescent,21,5377310,328455237,Aurora,37870
 43.9895941,-79.4739949,2,Golf Links Drive (969),a,Golf Links Drive,51,5377404,92956969,Aurora,37870
-43.9896106,-79.4864692,2,Kennedy Street West (703),a,Kennedy Street West,66,5377284,420128703,Aurora,37870
-43.9896285,-79.479223,2,Murray Drive (612),a,Murray Drive,111,5377469,93311612,Aurora,37870
 43.9896299,-79.4508448,2,Englehard Drive (472),a,Englehard Drive,50,5377212,91733472,Aurora,37870
-43.9896328,-79.4863772,2,Kennedy Street West (114),a,Kennedy Street West,66,5377284,334957114,Aurora,37870
-43.9896328,-79.4863772,2,Sisman Avenue (382),a,Sisman Avenue,14,5377337,92524382,Aurora,37870
-43.9896328,-79.4863772,2,Knole Haven Drive (963),a,Knole Haven Drive,5,5377456,93247963,Aurora,37870
 43.9896435,-79.456525,2,Englehard Drive (487),a,Englehard Drive,50,5377212,91733487,Aurora,37870
-43.9896442,-79.4889208,2,McGee Crescent (065),a,McGee Crescent,21,5377310,92375065,Aurora,37870
 43.9896485,-79.4651676,2,Yonge Street (753),a,Yonge Street,267,5377116,91404753,Aurora,37870
 43.9896487,-79.4535458,2,Industrial Parkway South (928),a,Industrial Parkway South,129,5377248,91900928,Aurora,37870
-43.9896613,-79.4820351,2,Deerhorn Crescent (844),a,Deerhorn Crescent,12,5377466,93291844,Aurora,37870
 43.9896726,-79.4738059,2,Golf Links Drive (970),a,Golf Links Drive,51,5377404,92956970,Aurora,37870
-43.9896823,-79.4864035,2,Sisman Avenue (276),a,Sisman Avenue,14,5377337,328455276,Aurora,37870
-43.9896941,-79.4793544,2,Murray Drive (613),a,Murray Drive,111,5377469,93311613,Aurora,37870
 43.9897089,-79.4561378,2,Englehard Drive (486),a,Englehard Drive,50,5377212,91733486,Aurora,37870
 43.9897113,-79.4388034,2,Vines Place (124),a,Vines Place,14,5377601,94117124,Aurora,37870
-43.9897125,-79.4876347,2,McGee Crescent (032),a,McGee Crescent,21,5377310,92375032,Aurora,37870
-43.9897229,-79.4864251,2,Sisman Avenue (383),a,Sisman Avenue,14,5377337,92524383,Aurora,37870
 43.9897321,-79.4578477,2,Edward Street (145),a,Edward Street,56,5377247,91888145,Aurora,37870
 43.9897321,-79.4578477,2,Edward Street (960),a,Edward Street,56,5377247,630408960,Aurora,37870
 43.9897341,-79.4736921,2,Golf Links Drive (971),a,Golf Links Drive,51,5377404,92956971,Aurora,37870
 43.9897483,-79.4858401,2,Kennedy Street West (330),a,Kennedy Street West,66,5377284,328455330,Aurora,37870
-43.9897491,-79.4794231,2,Murray Drive (614),a,Murray Drive,111,5377469,93311614,Aurora,37870
 43.9897721,-79.4557869,2,Englehard Drive (485),a,Englehard Drive,50,5377212,91733485,Aurora,37870
 43.989786,-79.4735286,2,Golf Links Drive (972),a,Golf Links Drive,51,5377404,92956972,Aurora,37870
 43.989796,-79.4141187,2,Leslie Street (517),a,Leslie Street,225,5377572,93977517,Aurora,37870
 43.9898115,-79.4734157,2,Golf Links Drive (973),a,Golf Links Drive,51,5377404,92956973,Aurora,37870
-43.9898195,-79.4889164,2,McGee Crescent (062),a,McGee Crescent,21,5377310,92375062,Aurora,37870
 43.989827,-79.4732283,2,Golf Links Drive (974),a,Golf Links Drive,51,5377404,92956974,Aurora,37870
-43.9898298,-79.4876566,2,McGee Crescent (033),a,McGee Crescent,21,5377310,92375033,Aurora,37870
-43.9898303,-79.4849755,2,Corner Ridge Road (262),a,Corner Ridge Road,45,5377352,92637262,Aurora,37870
 43.9898365,-79.472592,2,Golf Links Drive (975),a,Golf Links Drive,51,5377404,92956975,Aurora,37870
 43.9898398,-79.4721679,2,Golf Links Drive (976),a,Golf Links Drive,51,5377404,92956976,Aurora,37870
 43.9898432,-79.4601474,2,Wenderly Drive (438),a,Wenderly Drive,11,5377233,91829438,Aurora,37870
 43.9898433,-79.4513932,2,Englehard Drive (473),a,Englehard Drive,50,5377212,91733473,Aurora,37870
 43.9898533,-79.4718309,2,Golf Links Drive (977),a,Golf Links Drive,51,5377404,92956977,Aurora,37870
 43.9898603,-79.4716811,2,Golf Links Drive (978),a,Golf Links Drive,51,5377404,92956978,Aurora,37870
-43.9898618,-79.4853114,2,Kennedy Street West (115),a,Kennedy Street West,66,5377284,334957115,Aurora,37870
-43.9898817,-79.4795087,2,Murray Drive (615),a,Murray Drive,111,5377469,93311615,Aurora,37870
 43.9898846,-79.4551611,2,Englehard Drive (484),a,Englehard Drive,50,5377212,91733484,Aurora,37870
 43.9898943,-79.4715305,2,Golf Links Drive (979),a,Golf Links Drive,51,5377404,92956979,Aurora,37870
 43.9898966,-79.4578828,2,Edward Street (952),a,Edward Street,56,5377247,630408952,Aurora,37870
 43.9898966,-79.4578828,2,Edward Street (961),a,Edward Street,56,5377247,630408961,Aurora,37870
-43.9898983,-79.4851154,2,Kennedy Street West (704),a,Kennedy Street West,66,5377284,420128704,Aurora,37870
-43.9899176,-79.4902109,2,Windham Trail (874),a,Windham Trail,46,5377330,92492874,Aurora,37870
-43.9899188,-79.4850053,2,Kennedy Street West (116),a,Kennedy Street West,66,5377284,334957116,Aurora,37870
-43.9899188,-79.4850053,2,Corner Ridge Road (263),a,Corner Ridge Road,45,5377352,92637263,Aurora,37870
 43.9899342,-79.4772161,2,Highland Court (749),a,Highland Court,2,5377295,92258749,Aurora,37870
 43.9899409,-79.4548372,2,Englehard Drive (330),a,Englehard Drive,50,5377212,497559330,Aurora,37870
 43.9899444,-79.4516537,2,Englehard Drive (768),a,Englehard Drive,50,5377212,392304768,Aurora,37870
-43.9899456,-79.4848835,2,Kennedy Street West (331),a,Kennedy Street West,66,5377284,328455331,Aurora,37870
 43.9899521,-79.4547728,2,Englehard Drive (480),a,Englehard Drive,50,5377212,91733480,Aurora,37870
 43.9899521,-79.4547728,2,Englehard Drive (483),a,Englehard Drive,50,5377212,91733483,Aurora,37870
 43.9899639,-79.4652392,2,Yonge Street (541),a,Yonge Street,267,5377116,297028541,Aurora,37870
-43.9899683,-79.4865557,2,Sisman Avenue (384),a,Sisman Avenue,14,5377337,92524384,Aurora,37870
 43.9899725,-79.4546579,2,Englehard Drive (164),a,Englehard Drive,50,5377212,389655164,Aurora,37870
 43.989976,-79.4536468,2,Industrial Parkway South (688),a,Industrial Parkway South,129,5377248,420128688,Aurora,37870
 43.989977,-79.4141887,2,Leslie Street (518),a,Leslie Street,225,5377572,93977518,Aurora,37870
-43.99,-79.4889493,2,McGee Crescent (060),a,McGee Crescent,21,5377310,92375060,Aurora,37870
 43.9900126,-79.460122,2,Wenderly Drive (439),a,Wenderly Drive,11,5377233,91829439,Aurora,37870
-43.9900225,-79.4845341,2,Kennedy Street West (117),a,Kennedy Street West,66,5377284,334957117,Aurora,37870
 43.990024,-79.4652537,2,Yonge Street (599),a,Yonge Street,267,5377116,477977599,Aurora,37870
 43.9900285,-79.4543432,2,Englehard Drive (481),a,Englehard Drive,50,5377212,91733481,Aurora,37870
 43.9900373,-79.4579129,2,Edward Street (515),a,Edward Street,56,5377247,490766515,Aurora,37870
-43.9900404,-79.4912587,2,Ashford Court (853),a,Ashford Court,22,5377438,630408853,Aurora,37870
-43.9900405,-79.4912272,2,Ashford Court (854),a,Ashford Court,22,5377438,630408854,Aurora,37870
-43.9900444,-79.4912897,2,Ashford Court (852),a,Ashford Court,22,5377438,630408852,Aurora,37870
-43.9900509,-79.4911742,2,Ashford Court (855),a,Ashford Court,22,5377438,630408855,Aurora,37870
-43.9900609,-79.4913388,2,Ashford Court (851),a,Ashford Court,22,5377438,630408851,Aurora,37870
-43.9900703,-79.4911328,2,Ashford Court (856),a,Ashford Court,22,5377438,630408856,Aurora,37870
-43.9900712,-79.4839083,2,Deerhorn Crescent (836),a,Deerhorn Crescent,12,5377466,93291836,Aurora,37870
 43.9900734,-79.451986,2,Englehard Drive (474),a,Englehard Drive,50,5377212,91733474,Aurora,37870
-43.9900767,-79.491365,2,Ashford Court (850),a,Ashford Court,22,5377438,630408850,Aurora,37870
 43.9900816,-79.4401937,2,Rickard Street (811),a,Rickard Street,18,5377627,94230811,Aurora,37870
 43.9900842,-79.4401806,2,Rickard Street (740),a,Rickard Street,18,5377627,328455740,Aurora,37870
-43.9900861,-79.4866151,2,Sisman Avenue (385),a,Sisman Avenue,14,5377337,92524385,Aurora,37870
 43.9900933,-79.4709269,2,Golf Links Drive (980),a,Golf Links Drive,51,5377404,92956980,Aurora,37870
-43.9900944,-79.4795871,2,Murray Drive (616),a,Murray Drive,111,5377469,93311616,Aurora,37870
-43.9900961,-79.4913862,2,Ashford Court (849),a,Ashford Court,22,5377438,630408849,Aurora,37870
 43.9900985,-79.457926,2,Edward Street (514),a,Edward Street,56,5377247,490766514,Aurora,37870
 43.9901019,-79.4538817,2,Englehard Drive (726),a,Englehard Drive,50,5377212,420128726,Aurora,37870
 43.990103,-79.4403963,2,Bayview Avenue (706),a,Bayview Avenue,270,5377249,507594706,Aurora,37870
 43.990103,-79.4403963,2,Bayview Avenue (707),a,Bayview Avenue,270,5377249,507594707,Aurora,37870
 43.990103,-79.4403963,2,Rickard Street (810),a,Rickard Street,18,5377627,94230810,Aurora,37870
 43.990103,-79.4403963,2,Rickard Street (818),a,Rickard Street,18,5377627,94230818,Aurora,37870
-43.9901076,-79.4841578,2,Kennedy Street West (118),a,Kennedy Street West,66,5377284,334957118,Aurora,37870
 43.9901141,-79.4521207,2,Englehard Drive (769),a,Englehard Drive,50,5377212,392304769,Aurora,37870
-43.9901213,-79.4914031,2,Ashford Court (848),a,Ashford Court,22,5377438,630408848,Aurora,37870
 43.9901317,-79.4536948,2,Englehard Drive (479),a,Englehard Drive,50,5377212,91733479,Aurora,37870
 43.9901317,-79.4536948,2,Englehard Drive (482),a,Englehard Drive,50,5377212,91733482,Aurora,37870
 43.9901317,-79.4536948,2,Industrial Parkway South (929),a,Industrial Parkway South,129,5377248,91900929,Aurora,37870
 43.9901317,-79.4536948,2,Industrial Parkway South (970),a,Industrial Parkway South,129,5377248,91900970,Aurora,37870
 43.9901402,-79.4142716,2,Leslie Street (519),a,Leslie Street,225,5377572,93977519,Aurora,37870
-43.9901487,-79.4914114,2,Ashford Court (847),a,Ashford Court,22,5377438,630408847,Aurora,37870
-43.9901496,-79.4839323,2,Kennedy Street West (119),a,Kennedy Street West,66,5377284,334957119,Aurora,37870
-43.9901496,-79.4839323,2,Deerhorn Crescent (835),a,Deerhorn Crescent,12,5377466,93291835,Aurora,37870
 43.9901551,-79.4535329,2,Englehard Drive (725),a,Englehard Drive,50,5377212,420128725,Aurora,37870
 43.9901568,-79.4398182,2,Rickard Street (812),a,Rickard Street,18,5377627,94230812,Aurora,37870
 43.9901665,-79.4402232,2,Rickard Street (817),a,Rickard Street,18,5377627,94230817,Aurora,37870
 43.9901669,-79.4600814,2,Wenderly Drive (440),a,Wenderly Drive,11,5377233,91829440,Aurora,37870
 43.9901708,-79.4402014,2,Rickard Street (741),a,Rickard Street,18,5377627,328455741,Aurora,37870
 43.990177,-79.4401699,2,Rickard Street (816),a,Rickard Street,18,5377627,94230816,Aurora,37870
-43.9901773,-79.4838128,2,Kennedy Street West (705),a,Kennedy Street West,66,5377284,420128705,Aurora,37870
-43.990178,-79.4914106,2,Ashford Court (846),a,Ashford Court,22,5377438,630408846,Aurora,37870
-43.9901892,-79.4837618,2,Kennedy Street West (332),a,Kennedy Street West,66,5377284,328455332,Aurora,37870
 43.9901962,-79.4523925,2,Englehard Drive (475),a,Englehard Drive,50,5377212,91733475,Aurora,37870
-43.9902062,-79.4914,2,Ashford Court (845),a,Ashford Court,22,5377438,630408845,Aurora,37870
 43.990213,-79.4579504,2,Edward Street (576),a,Edward Street,56,5377247,473355576,Aurora,37870
-43.9902166,-79.490983,2,Ashford Court (765),a,Ashford Court,22,5377438,630408765,Aurora,37870
-43.9902166,-79.490983,2,Ashford Court (838),a,Ashford Court,22,5377438,630408838,Aurora,37870
-43.9902166,-79.490983,2,Ashford Court (857),a,Ashford Court,22,5377438,630408857,Aurora,37870
 43.9902205,-79.4397243,2,Rickard Street (813),a,Rickard Street,18,5377627,94230813,Aurora,37870
 43.9902205,-79.4397243,2,Rickard Street (814),a,Rickard Street,18,5377627,94230814,Aurora,37870
 43.9902205,-79.4397243,2,Rickard Street (712),a,Rickard Street,18,5377627,579512712,Aurora,37870
@@ -4243,87 +3789,48 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.990228,-79.465303,2,Yonge Street (883),a,Yonge Street,267,5377116,579512883,Aurora,37870
 43.990228,-79.465303,2,Yonge Street (901),a,Yonge Street,267,5377116,579512901,Aurora,37870
 43.9902316,-79.4529098,2,Englehard Drive (595),a,Englehard Drive,50,5377212,328455595,Aurora,37870
-43.9902397,-79.4913715,2,Ashford Court (844),a,Ashford Court,22,5377438,630408844,Aurora,37870
 43.9902398,-79.4398531,2,Rickard Street (815),a,Rickard Street,18,5377627,94230815,Aurora,37870
 43.9902435,-79.4526146,2,Englehard Drive (476),a,Englehard Drive,50,5377212,91733476,Aurora,37870
 43.9902435,-79.4526146,2,Englehard Drive (477),a,Englehard Drive,50,5377212,91733477,Aurora,37870
 43.9902569,-79.4537366,2,Industrial Parkway South (734),a,Industrial Parkway South,129,5377248,420128734,Aurora,37870
-43.9902644,-79.4913308,2,Ashford Court (843),a,Ashford Court,22,5377438,630408843,Aurora,37870
 43.9902646,-79.4390112,2,Vines Place (688),a,Vines Place,14,5377601,482213688,Aurora,37870
-43.9902745,-79.4913014,2,Ashford Court (842),a,Ashford Court,22,5377438,630408842,Aurora,37870
 43.9902757,-79.4404307,2,Bayview Avenue (708),a,Bayview Avenue,270,5377249,507594708,Aurora,37870
 43.9902757,-79.4404307,2,Bayview Avenue (709),a,Bayview Avenue,270,5377249,507594709,Aurora,37870
 43.9902764,-79.4143553,2,Leslie Street (520),a,Leslie Street,225,5377572,93977520,Aurora,37870
-43.9902778,-79.4912022,2,Ashford Court (839),a,Ashford Court,22,5377438,630408839,Aurora,37870
-43.9902803,-79.4912698,2,Ashford Court (841),a,Ashford Court,22,5377438,630408841,Aurora,37870
-43.9902815,-79.4912358,2,Ashford Court (840),a,Ashford Court,22,5377438,630408840,Aurora,37870
-43.9902979,-79.4796699,2,Pinehurst Court (833),a,Pinehurst Court,5,5377460,93270833,Aurora,37870
-43.9902979,-79.4796699,2,Murray Drive (617),a,Murray Drive,111,5377469,93311617,Aurora,37870
-43.9903151,-79.490313,2,Windham Trail (875),a,Windham Trail,46,5377330,92492875,Aurora,37870
-43.9903151,-79.490313,2,Windham Trail (876),a,Windham Trail,46,5377330,92492876,Aurora,37870
-43.9903151,-79.490313,2,Ashford Court (957),a,Ashford Court,22,5377438,93144957,Aurora,37870
 43.9903174,-79.4599442,2,Wenderly Drive (441),a,Wenderly Drive,11,5377233,91829441,Aurora,37870
-43.9903221,-79.4795469,2,Pinehurst Court (814),a,Pinehurst Court,5,5377460,630408814,Aurora,37870
-43.9903298,-79.4795145,2,Pinehurst Court (815),a,Pinehurst Court,5,5377460,630408815,Aurora,37870
 43.9903436,-79.4701223,2,Golf Links Drive (981),a,Golf Links Drive,51,5377404,92956981,Aurora,37870
 43.9903513,-79.4359706,2,Rickard Street (548),a,Rickard Street,18,5377627,424871548,Aurora,37870
 43.9903548,-79.4390451,2,Vines Place (123),a,Vines Place,14,5377601,94117123,Aurora,37870
 43.9903548,-79.4390451,2,Rickard Street (547),a,Rickard Street,18,5377627,424871547,Aurora,37870
 43.9903771,-79.465339,2,Yonge Street (900),a,Yonge Street,267,5377116,579512900,Aurora,37870
-43.9903795,-79.4829412,2,Kennedy Street West (120),a,Kennedy Street West,66,5377284,334957120,Aurora,37870
-43.9903795,-79.4829412,2,Lensmith Drive (004),a,Lensmith Drive,16,5377411,92999004,Aurora,37870
-43.9903886,-79.4890641,2,McGee Crescent (058),a,McGee Crescent,21,5377310,92375058,Aurora,37870
 43.9903991,-79.4388367,2,Rickard Street (549),a,Rickard Street,18,5377627,424871549,Aurora,37870
 43.9904109,-79.4657434,2,Golf Links Drive (007),a,Golf Links Drive,51,5377404,92957007,Aurora,37870
 43.990413,-79.4144639,2,Leslie Street (521),a,Leslie Street,225,5377572,93977521,Aurora,37870
-43.9904143,-79.4787876,2,Pinehurst Court (842),a,Pinehurst Court,5,5377460,93270842,Aurora,37870
-43.9904172,-79.4827595,2,Kennedy Street West (121),a,Kennedy Street West,66,5377284,334957121,Aurora,37870
 43.9904193,-79.4658725,2,Golf Links Drive (606),a,Golf Links Drive,51,5377404,477977606,Aurora,37870
 43.9904213,-79.4698709,2,Golf Links Drive (982),a,Golf Links Drive,51,5377404,92956982,Aurora,37870
 43.9904223,-79.4659177,2,Golf Links Drive (005),a,Golf Links Drive,51,5377404,92957005,Aurora,37870
 43.9904223,-79.4659177,2,Golf Links Drive (006),a,Golf Links Drive,51,5377404,92957006,Aurora,37870
-43.9904253,-79.4823812,2,Deerhorn Crescent (845),a,Deerhorn Crescent,12,5377466,93291845,Aurora,37870
 43.9904358,-79.4655806,2,Golf Links Drive (008),a,Golf Links Drive,51,5377404,92957008,Aurora,37870
 43.9904476,-79.4655077,2,Golf Links Drive (625),a,Golf Links Drive,51,5377404,328455625,Aurora,37870
-43.9904505,-79.4829712,2,Lensmith Drive (353),a,Lensmith Drive,16,5377411,328455353,Aurora,37870
-43.9904505,-79.4789746,2,Pinehurst Court (816),a,Pinehurst Court,5,5377460,630408816,Aurora,37870
-43.9904506,-79.490347,2,Windham Trail (877),a,Windham Trail,46,5377330,92492877,Aurora,37870
 43.9904699,-79.4653702,2,Yonge Street (898),a,Yonge Street,267,5377116,579512898,Aurora,37870
 43.9904699,-79.4653702,2,Yonge Street (899),a,Yonge Street,267,5377116,579512899,Aurora,37870
 43.9904699,-79.4653702,2,Dunning Avenue (091),a,Dunning Avenue,13,5377234,91830091,Aurora,37870
 43.9904699,-79.4653702,2,Golf Links Drive (009),a,Golf Links Drive,51,5377404,92957009,Aurora,37870
 43.9904786,-79.4660908,2,Golf Links Drive (004),a,Golf Links Drive,51,5377404,92957004,Aurora,37870
-43.990479,-79.4890868,2,McGee Crescent (056),a,McGee Crescent,21,5377310,92375056,Aurora,37870
 43.9904819,-79.4696947,2,Golf Links Drive (983),a,Golf Links Drive,51,5377404,92956983,Aurora,37870
-43.9904827,-79.4824816,2,Kennedy Street West (706),a,Kennedy Street West,66,5377284,420128706,Aurora,37870
 43.9904951,-79.4359329,2,Rickard Street (113),a,Rickard Street,18,5377627,411694113,Aurora,37870
 43.9904953,-79.4652257,2,Dunning Avenue (090),a,Dunning Avenue,13,5377234,91830090,Aurora,37870
 43.9904953,-79.4598426,2,Wenderly Drive (442),a,Wenderly Drive,11,5377233,91829442,Aurora,37870
-43.990498,-79.4829913,2,Lensmith Drive (007),a,Lensmith Drive,16,5377411,92999007,Aurora,37870
-43.9904986,-79.4824144,2,Kennedy Street West (122),a,Kennedy Street West,66,5377284,334957122,Aurora,37870
-43.9904986,-79.4824144,2,Deerhorn Crescent (846),a,Deerhorn Crescent,12,5377466,93291846,Aurora,37870
 43.9905031,-79.4383187,2,Rickard Street (819),a,Rickard Street,18,5377627,94230819,Aurora,37870
-43.990513,-79.4797731,2,Murray Drive (618),a,Murray Drive,111,5377469,93311618,Aurora,37870
-43.990542,-79.4890852,2,McGee Crescent (054),a,McGee Crescent,21,5377310,92375054,Aurora,37870
-43.990548,-79.4868153,2,Sisman Avenue (386),a,Sisman Avenue,14,5377337,92524386,Aurora,37870
-43.9905498,-79.490357,2,Windham Trail (878),a,Windham Trail,46,5377330,92492878,Aurora,37870
 43.9905508,-79.466222,2,Golf Links Drive (003),a,Golf Links Drive,51,5377404,92957003,Aurora,37870
 43.9905509,-79.4694685,2,Golf Links Drive (984),a,Golf Links Drive,51,5377404,92956984,Aurora,37870
 43.9905601,-79.4653889,2,Yonge Street (897),a,Yonge Street,267,5377116,579512897,Aurora,37870
 43.9905801,-79.4662752,2,Golf Links Drive (002),a,Golf Links Drive,51,5377404,92957002,Aurora,37870
 43.9905851,-79.4212414,2,Vandorf Sideroad (679),a,Vandorf Sideroad,75,5377191,486769679,Aurora,37870
-43.9905865,-79.4890466,2,McGee Crescent (051),a,McGee Crescent,21,5377310,92375051,Aurora,37870
-43.9905936,-79.4819908,2,Kennedy Street West (333),a,Kennedy Street West,66,5377284,328455333,Aurora,37870
-43.990604,-79.4890088,2,McGee Crescent (049),a,McGee Crescent,21,5377310,92375049,Aurora,37870
 43.9906114,-79.4692799,2,Golf Links Drive (985),a,Golf Links Drive,51,5377404,92956985,Aurora,37870
-43.9906122,-79.4889462,2,McGee Crescent (047),a,McGee Crescent,21,5377310,92375047,Aurora,37870
 43.9906135,-79.4211076,2,Vandorf Sideroad (684),a,Vandorf Sideroad,75,5377191,486769684,Aurora,37870
 43.9906138,-79.4146581,2,Leslie Street (522),a,Leslie Street,225,5377572,93977522,Aurora,37870
-43.9906218,-79.4903551,2,Windham Trail (879),a,Windham Trail,46,5377330,92492879,Aurora,37870
-43.9906536,-79.4879974,2,McGee Crescent (035),a,McGee Crescent,21,5377310,92375035,Aurora,37870
 43.9906537,-79.4663856,2,Golf Links Drive (001),a,Golf Links Drive,51,5377404,92957001,Aurora,37870
-43.990658,-79.4817039,2,Kennedy Street West (123),a,Kennedy Street West,66,5377284,334957123,Aurora,37870
-43.990658,-79.4817039,2,Creeks Meadow Lane (645),a,Creeks Meadow Lane,4,5377577,94009645,Aurora,37870
 43.9906621,-79.4645739,2,Dunning Avenue (185),a,Dunning Avenue,13,5377234,328455185,Aurora,37870
 43.9906718,-79.4690788,2,Golf Links Drive (986),a,Golf Links Drive,51,5377404,92956986,Aurora,37870
 43.9906801,-79.4414043,2,Colyton Crt (339),a,Colyton Crt,7,22095513,514312339,Aurora,37870
@@ -4333,65 +3840,31 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.99069,-79.4597833,2,Iber Court (608),a,Iber Court,3,5377230,91818608,Aurora,37870
 43.99069,-79.4597833,2,Wenderly Drive (443),a,Wenderly Drive,11,5377233,91829443,Aurora,37870
 43.9906966,-79.468916,2,Golf Links Drive (987),a,Golf Links Drive,51,5377404,92956987,Aurora,37870
-43.9907037,-79.4923406,2,Wethersfield Court (701),a,Wethersfield Court,28,5377341,630408701,Aurora,37870
-43.9907069,-79.4922864,2,Wethersfield Court (702),a,Wethersfield Court,28,5377341,630408702,Aurora,37870
 43.9907087,-79.466459,2,Golf Links Drive (000),a,Golf Links Drive,51,5377404,92957000,Aurora,37870
-43.9907116,-79.4903404,2,Windham Trail (880),a,Windham Trail,46,5377330,92492880,Aurora,37870
-43.990713,-79.4923935,2,Wethersfield Court (700),a,Wethersfield Court,28,5377341,630408700,Aurora,37870
-43.9907147,-79.4885321,2,McGee Crescent (045),a,McGee Crescent,21,5377310,92375045,Aurora,37870
 43.9907204,-79.4686785,2,Golf Links Drive (988),a,Golf Links Drive,51,5377404,92956988,Aurora,37870
-43.9907223,-79.4922363,2,Wethersfield Court (703),a,Wethersfield Court,28,5377341,630408703,Aurora,37870
-43.9907263,-79.4880454,2,McGee Crescent (036),a,McGee Crescent,21,5377310,92375036,Aurora,37870
 43.990729,-79.4665061,2,Golf Links Drive (999),a,Golf Links Drive,51,5377404,92956999,Aurora,37870
-43.9907293,-79.4817365,2,Creeks Meadow Lane (540),a,Creeks Meadow Lane,4,5377577,328455540,Aurora,37870
 43.9907308,-79.4415274,2,Colyton Crt (335),a,Colyton Crt,7,22095513,514312335,Aurora,37870
-43.9907338,-79.4924396,2,Wethersfield Court (699),a,Wethersfield Court,28,5377341,630408699,Aurora,37870
 43.9907458,-79.4665453,2,Golf Links Drive (998),a,Golf Links Drive,51,5377404,92956998,Aurora,37870
 43.9907514,-79.4683036,2,Golf Links Drive (989),a,Golf Links Drive,51,5377404,92956989,Aurora,37870
-43.9907546,-79.4922006,2,Wethersfield Court (704),a,Wethersfield Court,28,5377341,630408704,Aurora,37870
-43.9907659,-79.4924759,2,Wethersfield Court (698),a,Wethersfield Court,28,5377341,630408698,Aurora,37870
-43.990772,-79.4880941,2,McGee Crescent (038),a,McGee Crescent,21,5377310,92375038,Aurora,37870
 43.9907819,-79.4678912,2,Golf Links Drive (990),a,Golf Links Drive,51,5377404,92956990,Aurora,37870
-43.990782,-79.4881687,2,McGee Crescent (041),a,McGee Crescent,21,5377310,92375041,Aurora,37870
-43.9907829,-79.4882435,2,McGee Crescent (043),a,McGee Crescent,21,5377310,92375043,Aurora,37870
 43.9907852,-79.4677926,2,Golf Links Drive (991),a,Golf Links Drive,51,5377404,92956991,Aurora,37870
 43.9907864,-79.4666775,2,Golf Links Drive (283),a,Golf Links Drive,51,5377404,579512283,Aurora,37870
-43.9907867,-79.4921813,2,Wethersfield Court (705),a,Wethersfield Court,28,5377341,630408705,Aurora,37870
 43.9907947,-79.4675043,2,Golf Links Drive (992),a,Golf Links Drive,51,5377404,92956992,Aurora,37870
 43.9907988,-79.4580601,2,Edward Street (953),a,Edward Street,56,5377247,630408953,Aurora,37870
-43.9908013,-79.4903132,2,Windham Trail (881),a,Windham Trail,46,5377330,92492881,Aurora,37870
 43.9908037,-79.4668307,2,Golf Links Drive (996),a,Golf Links Drive,51,5377404,92956996,Aurora,37870
-43.9908049,-79.4924951,2,Wethersfield Court (697),a,Wethersfield Court,28,5377341,630408697,Aurora,37870
 43.9908057,-79.4669803,2,Golf Links Drive (995),a,Golf Links Drive,51,5377404,92956995,Aurora,37870
 43.9908062,-79.4672835,2,Golf Links Drive (993),a,Golf Links Drive,51,5377404,92956993,Aurora,37870
-43.9908076,-79.4810283,2,Kennedy Street West (334),a,Kennedy Street West,66,5377284,328455334,Aurora,37870
 43.990809,-79.4672296,2,Golf Links Drive (994),a,Golf Links Drive,51,5377404,92956994,Aurora,37870
-43.9908226,-79.4921694,2,Wethersfield Court (706),a,Wethersfield Court,28,5377341,630408706,Aurora,37870
-43.9908288,-79.4869454,2,Sisman Avenue (387),a,Sisman Avenue,14,5377337,92524387,Aurora,37870
 43.9908323,-79.4148393,2,Leslie Street (523),a,Leslie Street,225,5377572,93977523,Aurora,37870
-43.9908464,-79.4924953,2,Wethersfield Court (696),a,Wethersfield Court,28,5377341,630408696,Aurora,37870
 43.9908543,-79.4416883,2,Colyton Crt (338),a,Colyton Crt,7,22095513,514312338,Aurora,37870
-43.9908599,-79.4921706,2,Wethersfield Court (688),a,Wethersfield Court,28,5377341,630408688,Aurora,37870
-43.9908599,-79.4921706,2,Wethersfield Court (707),a,Wethersfield Court,28,5377341,630408707,Aurora,37870
-43.9908852,-79.4844124,2,Cady Court (840),a,Cady Court,3,5377364,92721840,Aurora,37870
-43.9908854,-79.4924762,2,Wethersfield Court (695),a,Wethersfield Court,28,5377341,630408695,Aurora,37870
 43.9908879,-79.4539475,2,Industrial Parkway South (969),a,Industrial Parkway South,129,5377248,91900969,Aurora,37870
 43.9908879,-79.4539475,2,Industrial Parkway South (032),a,Industrial Parkway South,129,5377248,91901032,Aurora,37870
-43.9908948,-79.4921865,2,Wethersfield Court (689),a,Wethersfield Court,28,5377341,630408689,Aurora,37870
-43.9908948,-79.4921865,2,Wethersfield Court (834),a,Wethersfield Court,28,5377341,630408834,Aurora,37870
-43.990895,-79.4806335,2,Kennedy Street West (124),a,Kennedy Street West,66,5377284,334957124,Aurora,37870
 43.9909073,-79.4361097,2,Rickard Street (820),a,Rickard Street,18,5377627,94230820,Aurora,37870
-43.9909091,-79.490298,2,Windham Trail (882),a,Windham Trail,46,5377330,92492882,Aurora,37870
 43.9909156,-79.474043,2,Dodie Street (217),a,Dodie Street,31,5377413,579512217,Aurora,37870
 43.9909174,-79.4739948,2,Dodie Street (216),a,Dodie Street,31,5377413,579512216,Aurora,37870
-43.9909177,-79.4924401,2,Wethersfield Court (694),a,Wethersfield Court,28,5377341,630408694,Aurora,37870
-43.9909246,-79.4922264,2,Wethersfield Court (690),a,Wethersfield Court,28,5377341,630408690,Aurora,37870
 43.9909254,-79.4740892,2,Dodie Street (218),a,Dodie Street,31,5377413,579512218,Aurora,37870
 43.9909305,-79.4739501,2,Dodie Street (215),a,Dodie Street,31,5377413,579512215,Aurora,37870
-43.9909395,-79.4923912,2,Wethersfield Court (693),a,Wethersfield Court,28,5377341,630408693,Aurora,37870
-43.9909432,-79.4922779,2,Wethersfield Court (691),a,Wethersfield Court,28,5377341,630408691,Aurora,37870
 43.9909457,-79.4741284,2,Dodie Street (219),a,Dodie Street,31,5377413,579512219,Aurora,37870
-43.9909483,-79.492335,2,Wethersfield Court (692),a,Wethersfield Court,28,5377341,630408692,Aurora,37870
 43.9909535,-79.473914,2,Dodie Street (214),a,Dodie Street,31,5377413,579512214,Aurora,37870
 43.9909741,-79.474156,2,Dodie Street (220),a,Dodie Street,31,5377413,579512220,Aurora,37870
 43.990981,-79.4630725,2,Dunning Avenue (088),a,Dunning Avenue,13,5377234,91830088,Aurora,37870
@@ -4400,48 +3873,28 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9909864,-79.4598002,2,Wenderly Drive (444),a,Wenderly Drive,11,5377233,91829444,Aurora,37870
 43.9909963,-79.4149721,2,Leslie Street (524),a,Leslie Street,225,5377572,93977524,Aurora,37870
 43.9910063,-79.4741688,2,Dodie Street (221),a,Dodie Street,31,5377413,579512221,Aurora,37870
-43.9910078,-79.4902705,2,Windham Trail (883),a,Windham Trail,46,5377330,92492883,Aurora,37870
 43.9910174,-79.4581063,2,Edward Street (954),a,Edward Street,56,5377247,630408954,Aurora,37870
-43.9910178,-79.4800912,2,Kennedy Street West (335),a,Kennedy Street West,66,5377284,328455335,Aurora,37870
 43.9910178,-79.453991,2,Industrial Parkway South (705),a,Industrial Parkway South,129,5377248,328455705,Aurora,37870
 43.9910179,-79.4738822,2,Dodie Street (212),a,Dodie Street,31,5377413,579512212,Aurora,37870
-43.9910301,-79.4800114,2,Kennedy Street West (648),a,Kennedy Street West,66,5377284,92189648,Aurora,37870
-43.9910301,-79.4800114,2,Kennedy Street West (443),a,Kennedy Street West,66,5377284,579512443,Aurora,37870
-43.9910301,-79.4800114,2,Murray Drive (619),a,Murray Drive,111,5377469,93311619,Aurora,37870
-43.9910301,-79.4800114,2,Murray Drive (620),a,Murray Drive,111,5377469,93311620,Aurora,37870
 43.9910355,-79.4628118,2,Dunning Avenue (087),a,Dunning Avenue,13,5377234,91830087,Aurora,37870
 43.9910402,-79.4654814,2,Yonge Street (895),a,Yonge Street,267,5377116,579512895,Aurora,37870
 43.991044,-79.4741655,2,Dodie Street (222),a,Dodie Street,31,5377413,579512222,Aurora,37870
 43.9910521,-79.47389,2,Dodie Street (208),a,Dodie Street,31,5377413,579512208,Aurora,37870
 43.9910521,-79.47389,2,Dodie Street (211),a,Dodie Street,31,5377413,579512211,Aurora,37870
-43.9910562,-79.4918905,2,Wethersfield Court (381),a,Wethersfield Court,28,5377341,92556381,Aurora,37870
-43.9910564,-79.4799026,2,Kennedy Street West (246),a,Kennedy Street West,66,5377284,328455246,Aurora,37870
 43.9910705,-79.4417849,2,Colyton Crt (337),a,Colyton Crt,7,22095513,514312337,Aurora,37870
 43.991071,-79.4741499,2,Dodie Street (223),a,Dodie Street,31,5377413,579512223,Aurora,37870
 43.9910816,-79.4739121,2,Dodie Street (210),a,Dodie Street,31,5377413,579512210,Aurora,37870
-43.9910912,-79.4918148,2,Wethersfield Court (384),a,Wethersfield Court,28,5377341,92556384,Aurora,37870
-43.9910913,-79.4870509,2,Sisman Avenue (376),a,Sisman Avenue,14,5377337,92524376,Aurora,37870
-43.9910913,-79.4870509,2,Sisman Avenue (388),a,Sisman Avenue,14,5377337,92524388,Aurora,37870
-43.9910913,-79.4870509,2,Lensmith Drive (971),a,Lensmith Drive,16,5377411,92998971,Aurora,37870
 43.9910967,-79.47412,2,Dodie Street (224),a,Dodie Street,31,5377413,579512224,Aurora,37870
-43.9911006,-79.4833949,2,Cady Court (841),a,Cady Court,3,5377364,92721841,Aurora,37870
 43.9911045,-79.4739462,2,Dodie Street (209),a,Dodie Street,31,5377413,579512209,Aurora,37870
 43.9911045,-79.4739462,2,Dodie Street (228),a,Dodie Street,31,5377413,579512228,Aurora,37870
-43.9911085,-79.4800417,2,Murray Drive (659),a,Murray Drive,111,5377469,579512659,Aurora,37870
 43.9911088,-79.4540215,2,Industrial Parkway South (180),a,Industrial Parkway South,129,5377248,389655180,Aurora,37870
-43.9911124,-79.4869583,2,Lensmith Drive (976),a,Lensmith Drive,16,5377411,92998976,Aurora,37870
 43.9911142,-79.4740803,2,Dodie Street (225),a,Dodie Street,31,5377413,579512225,Aurora,37870
-43.9911169,-79.4917144,2,Wethersfield Court (387),a,Wethersfield Court,28,5377341,92556387,Aurora,37870
 43.9911183,-79.4739886,2,Dodie Street (227),a,Dodie Street,31,5377413,579512227,Aurora,37870
 43.9911188,-79.462436,2,Cameron Avenue (145),a,Cameron Avenue,5,5377221,91780145,Aurora,37870
 43.9911188,-79.462436,2,Dunning Avenue (086),a,Dunning Avenue,13,5377234,91830086,Aurora,37870
 43.9911217,-79.4740349,2,Dodie Street (226),a,Dodie Street,31,5377413,579512226,Aurora,37870
-43.991131,-79.4832588,2,Cady Court (843),a,Cady Court,3,5377364,92721843,Aurora,37870
-43.991131,-79.4832588,2,Lensmith Drive (001),a,Lensmith Drive,16,5377411,92999001,Aurora,37870
-43.991131,-79.4832588,2,Lensmith Drive (010),a,Lensmith Drive,16,5377411,92999010,Aurora,37870
 43.9911328,-79.4150807,2,Leslie Street (525),a,Leslie Street,225,5377572,93977525,Aurora,37870
 43.9911526,-79.4581536,2,Edward Street (955),a,Edward Street,56,5377247,630408955,Aurora,37870
-43.9911605,-79.4902417,2,Windham Trail (884),a,Windham Trail,46,5377330,92492884,Aurora,37870
 43.9911737,-79.4418045,2,Colyton Crt (131),a,Colyton Crt,7,22095513,579512131,Aurora,37870
 43.9911792,-79.4655122,2,Yonge Street (894),a,Yonge Street,267,5377116,579512894,Aurora,37870
 43.9911813,-79.4423901,2,Strawbridge Farm Drive (213),a,Strawbridge Farm Drive,17,5377610,94143213,Aurora,37870
@@ -4455,18 +3908,11 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.991248,-79.4418889,2,Strawbridge Farm Drive (214),a,Strawbridge Farm Drive,17,5377610,94143214,Aurora,37870
 43.991255,-79.44182,2,Strawbridge Farm Drive (215),a,Strawbridge Farm Drive,17,5377610,94143215,Aurora,37870
 43.991255,-79.44182,2,Colyton Crt (336),a,Colyton Crt,7,22095513,514312336,Aurora,37870
-43.9912589,-79.4908752,2,Wethersfield Court (391),a,Wethersfield Court,28,5377341,92556391,Aurora,37870
-43.9912666,-79.4907753,2,Wethersfield Court (394),a,Wethersfield Court,28,5377341,92556394,Aurora,37870
-43.9912746,-79.4907002,2,Wethersfield Court (397),a,Wethersfield Court,28,5377341,92556397,Aurora,37870
-43.9912867,-79.490251,2,Windham Trail (885),a,Windham Trail,46,5377330,92492885,Aurora,37870
-43.9912867,-79.490251,2,Windham Trail (895),a,Windham Trail,46,5377330,92492895,Aurora,37870
-43.9912867,-79.490251,2,Wethersfield Court (400),a,Wethersfield Court,28,5377341,92556400,Aurora,37870
 43.9913028,-79.473178,2,Dodie Street (605),a,Dodie Street,31,5377413,93007605,Aurora,37870
 43.991304,-79.4413368,2,Strawbridge Farm Drive (216),a,Strawbridge Farm Drive,17,5377610,94143216,Aurora,37870
 43.9913372,-79.459914,2,Wenderly Drive (445),a,Wenderly Drive,11,5377233,91829445,Aurora,37870
 43.9913374,-79.4582544,2,Edward Street (956),a,Edward Street,56,5377247,630408956,Aurora,37870
 43.9913381,-79.4614244,2,Dunning Avenue (084),a,Dunning Avenue,13,5377234,91830084,Aurora,37870
-43.9913545,-79.4820223,2,Creeks Meadow Lane (644),a,Creeks Meadow Lane,4,5377577,94009644,Aurora,37870
 43.9913584,-79.4408912,2,Strawbridge Farm Drive (217),a,Strawbridge Farm Drive,17,5377610,94143217,Aurora,37870
 43.9913587,-79.4712934,2,George Street (909),a,George Street,43,5377312,92391909,Aurora,37870
 43.9913712,-79.4729018,2,Dodie Street (606),a,Dodie Street,31,5377413,93007606,Aurora,37870
@@ -4482,113 +3928,63 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9914391,-79.4654632,2,Royal Road (171),a,Royal Road,6,5377220,328455171,Aurora,37870
 43.9914418,-79.4152845,2,Leslie Street (527),a,Leslie Street,225,5377572,93977527,Aurora,37870
 43.9914443,-79.4654196,2,Royal Road (808),a,Royal Road,6,5377220,91775808,Aurora,37870
-43.9914486,-79.485483,2,Lensmith Drive (979),a,Lensmith Drive,16,5377411,92998979,Aurora,37870
 43.9914694,-79.4583524,2,Edward Street (957),a,Edward Street,56,5377247,630408957,Aurora,37870
 43.9914858,-79.4781013,2,Kennedy Street West (650),a,Kennedy Street West,66,5377284,92189650,Aurora,37870
 43.9914904,-79.4723875,2,Dodie Street (608),a,Dodie Street,31,5377413,93007608,Aurora,37870
-43.991496,-79.4820413,2,Creeks Meadow Lane (643),a,Creeks Meadow Lane,4,5377577,94009643,Aurora,37870
 43.9915359,-79.4778624,2,Kennedy Street West (651),a,Kennedy Street West,66,5377284,92189651,Aurora,37870
 43.9915359,-79.4778624,2,Highland Court (754),a,Highland Court,2,5377295,92258754,Aurora,37870
 43.9915414,-79.4721617,2,Dodie Street (609),a,Dodie Street,31,5377413,93007609,Aurora,37870
 43.9915466,-79.464933,2,Royal Road (432),a,Royal Road,6,5377220,509626432,Aurora,37870
 43.9915543,-79.4599791,2,Wenderly Drive (687),a,Wenderly Drive,11,5377233,420128687,Aurora,37870
-43.9915557,-79.48881,2,Langman Place (032),a,Langman Place,14,5377449,93218032,Aurora,37870
-43.9915589,-79.4849689,2,Lensmith Drive (981),a,Lensmith Drive,16,5377411,92998981,Aurora,37870
 43.9915835,-79.4719486,2,Dodie Street (610),a,Dodie Street,31,5377413,93007610,Aurora,37870
 43.9915947,-79.4541843,2,Industrial Parkway South (743),a,Industrial Parkway South,129,5377248,420128743,Aurora,37870
 43.9916018,-79.4584754,2,Edward Street (579),a,Edward Street,56,5377247,473355579,Aurora,37870
-43.9916109,-79.4834586,2,Lensmith Drive (999),a,Lensmith Drive,16,5377411,92998999,Aurora,37870
 43.9916124,-79.480212,2,Murray Drive (661),a,Murray Drive,111,5377469,579512661,Aurora,37870
-43.9916294,-79.4889329,2,Langman Place (033),a,Langman Place,14,5377449,93218033,Aurora,37870
 43.9916323,-79.4153917,2,Leslie Street (528),a,Leslie Street,225,5377572,93977528,Aurora,37870
-43.9916388,-79.4903294,2,Windham Trail (896),a,Windham Trail,46,5377330,92492896,Aurora,37870
 43.9916434,-79.4717101,2,Dodie Street (611),a,Dodie Street,31,5377413,93007611,Aurora,37870
 43.9916443,-79.4600193,2,Wenderly Drive (446),a,Wenderly Drive,11,5377233,91829446,Aurora,37870
 43.9916443,-79.4600193,2,Dunning Avenue (083),a,Dunning Avenue,13,5377234,91830083,Aurora,37870
 43.9916795,-79.4771686,2,Kennedy Street West (429),a,Kennedy Street West,66,5377284,579512429,Aurora,37870
-43.9916937,-79.489031,2,Langman Place (034),a,Langman Place,14,5377449,93218034,Aurora,37870
 43.9917025,-79.4714218,2,Dodie Street (612),a,Dodie Street,31,5377413,93007612,Aurora,37870
-43.9917104,-79.4834935,2,Lensmith Drive (996),a,Lensmith Drive,16,5377411,92998996,Aurora,37870
-43.9917116,-79.4842666,2,Lensmith Drive (983),a,Lensmith Drive,16,5377411,92998983,Aurora,37870
 43.9917132,-79.4770257,2,Kennedy Street West (430),a,Kennedy Street West,66,5377284,579512430,Aurora,37870
 43.9917194,-79.471334,2,George Street (887),a,George Street,43,5377312,92391887,Aurora,37870
 43.9917194,-79.471334,2,George Street (910),a,George Street,43,5377312,92391910,Aurora,37870
 43.9917194,-79.471334,2,Dodie Street (613),a,Dodie Street,31,5377413,93007613,Aurora,37870
-43.9917343,-79.4873339,2,Sisman Avenue (377),a,Sisman Avenue,14,5377337,92524377,Aurora,37870
 43.9917437,-79.4712726,2,George Street (271),a,George Street,43,5377312,579512271,Aurora,37870
 43.991745,-79.4542346,2,Industrial Parkway South (179),a,Industrial Parkway South,129,5377248,389655179,Aurora,37870
-43.9917487,-79.4891044,2,Langman Place (035),a,Langman Place,14,5377449,93218035,Aurora,37870
 43.9917558,-79.4656503,2,Yonge Street (892),a,Yonge Street,267,5377116,579512892,Aurora,37870
 43.9917719,-79.4712205,2,George Street (889),a,George Street,43,5377312,92391889,Aurora,37870
-43.9917744,-79.4835667,2,Lensmith Drive (994),a,Lensmith Drive,16,5377411,92998994,Aurora,37870
 43.9917789,-79.4801831,2,Murray Drive (662),a,Murray Drive,111,5377469,579512662,Aurora,37870
 43.9917847,-79.4155811,2,Vandorf Sideroad (687),a,Vandorf Sideroad,75,5377191,486769687,Aurora,37870
-43.9917859,-79.4925387,2,Whitfield Court (756),a,Whitfield Court,30,5377417,630408756,Aurora,37870
-43.9917872,-79.4925709,2,Whitfield Court (755),a,Whitfield Court,30,5377417,630408755,Aurora,37870
-43.9917878,-79.483903,2,Lensmith Drive (986),a,Lensmith Drive,16,5377411,92998986,Aurora,37870
-43.9917917,-79.4924935,2,Whitfield Court (757),a,Whitfield Court,30,5377417,630408757,Aurora,37870
-43.9917927,-79.4926022,2,Whitfield Court (754),a,Whitfield Court,30,5377417,630408754,Aurora,37870
 43.9917997,-79.4586366,2,Edward Street (958),a,Edward Street,56,5377247,630408958,Aurora,37870
-43.9918023,-79.4836408,2,Lensmith Drive (992),a,Lensmith Drive,16,5377411,92998992,Aurora,37870
-43.9918031,-79.4926331,2,Whitfield Court (753),a,Whitfield Court,30,5377417,630408753,Aurora,37870
-43.9918035,-79.4891654,2,Langman Place (036),a,Langman Place,14,5377449,93218036,Aurora,37870
-43.9918035,-79.483728,2,Lensmith Drive (989),a,Lensmith Drive,16,5377411,92998989,Aurora,37870
 43.9918047,-79.4154869,2,Vandorf Sideroad (648),a,Vandorf Sideroad,75,5377191,91652648,Aurora,37870
 43.9918047,-79.4154869,2,Leslie Street (529),a,Leslie Street,225,5377572,93977529,Aurora,37870
 43.9918047,-79.4154869,2,Leslie Street (560),a,Leslie Street,225,5377572,93977560,Aurora,37870
-43.991806,-79.492452,2,Whitfield Court (758),a,Whitfield Court,30,5377417,630408758,Aurora,37870
-43.9918176,-79.4926605,2,Whitfield Court (752),a,Whitfield Court,30,5377417,630408752,Aurora,37870
-43.9918211,-79.492426,2,Whitfield Court (759),a,Whitfield Court,30,5377417,630408759,Aurora,37870
-43.9918338,-79.4873688,2,Sisman Avenue (378),a,Sisman Avenue,14,5377337,92524378,Aurora,37870
 43.991834,-79.4711565,2,George Street (891),a,George Street,43,5377312,92391891,Aurora,37870
-43.9918386,-79.4926862,2,Whitfield Court (751),a,Whitfield Court,30,5377417,630408751,Aurora,37870
-43.9918396,-79.4924045,2,Whitfield Court (760),a,Whitfield Court,30,5377417,630408760,Aurora,37870
 43.9918441,-79.4764575,2,Kennedy Street West (431),a,Kennedy Street West,66,5377284,579512431,Aurora,37870
-43.9918602,-79.4923888,2,Whitfield Court (761),a,Whitfield Court,30,5377417,630408761,Aurora,37870
-43.9918633,-79.4927047,2,Whitfield Court (750),a,Whitfield Court,30,5377417,630408750,Aurora,37870
 43.991866,-79.4711371,2,George Street (272),a,George Street,43,5377312,579512272,Aurora,37870
 43.9918744,-79.4586867,2,Edward Street (959),a,Edward Street,56,5377247,630408959,Aurora,37870
-43.9918825,-79.4923749,2,Whitfield Court (762),a,Whitfield Court,30,5377417,630408762,Aurora,37870
-43.9918878,-79.4927143,2,Whitfield Court (749),a,Whitfield Court,30,5377417,630408749,Aurora,37870
 43.9918879,-79.4427016,2,Strawbridge Farm Drive (210),a,Strawbridge Farm Drive,17,5377610,94143210,Aurora,37870
 43.9918879,-79.4427016,2,Hackwood Crescent (268),a,Hackwood Crescent,9,5377611,94150268,Aurora,37870
 43.9919041,-79.4801323,2,Murray Drive (663),a,Murray Drive,111,5377469,579512663,Aurora,37870
 43.9919057,-79.4711297,2,George Street (892),a,George Street,43,5377312,92391892,Aurora,37870
-43.9919099,-79.4923638,2,Whitfield Court (763),a,Whitfield Court,30,5377417,630408763,Aurora,37870
 43.9919111,-79.4542903,2,Industrial Parkway South (178),a,Industrial Parkway South,129,5377248,389655178,Aurora,37870
-43.9919133,-79.4927167,2,Whitfield Court (748),a,Whitfield Court,30,5377417,630408748,Aurora,37870
-43.9919303,-79.4892245,2,Langman Place (037),a,Langman Place,14,5377449,93218037,Aurora,37870
 43.9919321,-79.4587125,2,Dunning Avenue (082),a,Dunning Avenue,13,5377234,91830082,Aurora,37870
 43.9919321,-79.4587125,2,Dunning Avenue (233),a,Dunning Avenue,13,5377234,579512233,Aurora,37870
 43.9919321,-79.4587125,2,Edward Street (139),a,Edward Street,56,5377247,91888139,Aurora,37870
 43.9919321,-79.4587125,2,Edward Street (236),a,Edward Street,56,5377247,579512236,Aurora,37870
-43.99194,-79.4927112,2,Whitfield Court (747),a,Whitfield Court,30,5377417,630408747,Aurora,37870
 43.9919434,-79.4760004,2,Kennedy Street West (432),a,Kennedy Street West,66,5377284,579512432,Aurora,37870
 43.9919641,-79.4711347,2,George Street (273),a,George Street,43,5377312,579512273,Aurora,37870
-43.9919652,-79.4926978,2,Whitfield Court (746),a,Whitfield Court,30,5377417,630408746,Aurora,37870
-43.9919873,-79.4874023,2,Sisman Avenue (379),a,Sisman Avenue,14,5377337,92524379,Aurora,37870
 43.9919971,-79.4627903,2,Royal Road (813),a,Royal Road,6,5377220,91775813,Aurora,37870
 43.9919971,-79.4627903,2,Cameron Avenue (141),a,Cameron Avenue,5,5377221,91780141,Aurora,37870
-43.9919976,-79.4926641,2,Whitfield Court (745),a,Whitfield Court,30,5377417,630408745,Aurora,37870
 43.9920052,-79.4418364,2,Hackwood Crescent (272),a,Hackwood Crescent,9,5377611,94150272,Aurora,37870
 43.9920093,-79.4757191,2,Kennedy Street West (433),a,Kennedy Street West,66,5377284,579512433,Aurora,37870
-43.9920166,-79.4926303,2,Whitfield Court (744),a,Whitfield Court,30,5377417,630408744,Aurora,37870
 43.992023,-79.4711517,2,George Street (893),a,George Street,43,5377312,92391893,Aurora,37870
 43.9920273,-79.4657191,2,Yonge Street (891),a,Yonge Street,267,5377116,579512891,Aurora,37870
-43.9920277,-79.49259,2,Whitfield Court (743),a,Whitfield Court,30,5377417,630408743,Aurora,37870
-43.992034,-79.4925539,2,Whitfield Court (742),a,Whitfield Court,30,5377417,630408742,Aurora,37870
-43.9920378,-79.4925137,2,Whitfield Court (741),a,Whitfield Court,30,5377417,630408741,Aurora,37870
-43.9920487,-79.4924124,2,Whitfield Court (740),a,Whitfield Court,30,5377417,630408740,Aurora,37870
-43.9920527,-79.4923092,2,Whitfield Court (710),a,Whitfield Court,30,5377417,630408710,Aurora,37870
-43.9920527,-79.4923092,2,Whitfield Court (739),a,Whitfield Court,30,5377417,630408739,Aurora,37870
-43.9920527,-79.4923092,2,Whitfield Court (764),a,Whitfield Court,30,5377417,630408764,Aurora,37870
 43.9920529,-79.4755364,2,Kennedy Street West (434),a,Kennedy Street West,66,5377284,579512434,Aurora,37870
-43.9920565,-79.4892338,2,Langman Place (038),a,Langman Place,14,5377449,93218038,Aurora,37870
 43.9920583,-79.4416951,2,Hackwood Crescent (274),a,Hackwood Crescent,9,5377611,94150274,Aurora,37870
-43.9920584,-79.4922654,2,Whitfield Court (711),a,Whitfield Court,30,5377417,630408711,Aurora,37870
 43.9920711,-79.4155152,2,Leslie Street (558),a,Leslie Street,225,5377572,93977558,Aurora,37870
 43.9920715,-79.454344,2,Industrial Parkway South (742),a,Industrial Parkway South,129,5377248,420128742,Aurora,37870
-43.9920772,-79.492164,2,Whitfield Court (296),a,Whitfield Court,30,5377417,93034296,Aurora,37870
 43.9920777,-79.4800268,2,Murray Drive (664),a,Murray Drive,111,5377469,579512664,Aurora,37870
 43.9921046,-79.4860649,2,Tannery Creek Crescent (260),a,Tannery Creek Crescent,30,5377283,92184260,Aurora,37870
 43.9921056,-79.4861397,2,Tannery Creek Crescent (263),a,Tannery Creek Crescent,30,5377283,92184263,Aurora,37870
@@ -4596,47 +3992,24 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9921203,-79.4858899,2,Tannery Creek Crescent (257),a,Tannery Creek Crescent,30,5377283,92184257,Aurora,37870
 43.9921405,-79.4711861,2,George Street (894),a,George Street,43,5377312,92391894,Aurora,37870
 43.9921431,-79.486251,2,Tannery Creek Crescent (268),a,Tannery Creek Crescent,30,5377283,92184268,Aurora,37870
-43.9921464,-79.489219,2,Langman Place (041),a,Langman Place,14,5377449,93218041,Aurora,37870
 43.9921542,-79.4657513,2,Yonge Street (890),a,Yonge Street,267,5377116,579512890,Aurora,37870
 43.9921707,-79.4863002,2,Tannery Creek Crescent (270),a,Tannery Creek Crescent,30,5377283,92184270,Aurora,37870
-43.9921858,-79.4874347,2,Sisman Avenue (380),a,Sisman Avenue,14,5377337,92524380,Aurora,37870
 43.9921948,-79.4799675,2,Murray Drive (665),a,Murray Drive,111,5377469,579512665,Aurora,37870
 43.9922012,-79.4416829,2,Hackwood Crescent (277),a,Hackwood Crescent,9,5377611,94150277,Aurora,37870
-43.9922177,-79.4891673,2,Langman Place (043),a,Langman Place,14,5377449,93218043,Aurora,37870
 43.9922191,-79.4543935,2,Industrial Parkway South (177),a,Industrial Parkway South,129,5377248,389655177,Aurora,37870
-43.9922252,-79.4863362,2,Tannery Creek Crescent (272),a,Tannery Creek Crescent,30,5377283,92184272,Aurora,37870
 43.9922678,-79.4544098,2,Industrial Parkway South (704),a,Industrial Parkway South,129,5377248,328455704,Aurora,37870
 43.9922742,-79.4746528,2,Kennedy Street West (656),a,Kennedy Street West,66,5377284,92189656,Aurora,37870
-43.9922773,-79.4875446,2,Timpson Drive (431),a,Timpson Drive,84,5377275,92121431,Aurora,37870
 43.9922778,-79.4572555,2,Dunning Avenue (573),a,Dunning Avenue,13,5377234,473355573,Aurora,37870
-43.9922881,-79.4876815,2,Timpson Drive (433),a,Timpson Drive,84,5377275,92121433,Aurora,37870
-43.9922941,-79.4874569,2,Timpson Drive (410),a,Timpson Drive,84,5377275,92121410,Aurora,37870
-43.9922941,-79.4874569,2,Timpson Drive (429),a,Timpson Drive,84,5377275,92121429,Aurora,37870
-43.9922941,-79.4874569,2,Sisman Avenue (381),a,Sisman Avenue,14,5377337,92524381,Aurora,37870
 43.9922956,-79.4712405,2,George Street (274),a,George Street,43,5377312,579512274,Aurora,37870
-43.992298,-79.4891154,2,Langman Place (046),a,Langman Place,14,5377449,93218046,Aurora,37870
-43.9922981,-79.4863967,2,Tannery Creek Crescent (274),a,Tannery Creek Crescent,30,5377283,92184274,Aurora,37870
-43.9922999,-79.4878932,2,Timpson Drive (436),a,Timpson Drive,84,5377275,92121436,Aurora,37870
 43.9923033,-79.4677586,2,Ransom Court (704),a,Ransom Court,4,5377409,579512704,Aurora,37870
-43.9923273,-79.487244,2,Timpson Drive (413),a,Timpson Drive,84,5377275,92121413,Aurora,37870
-43.992329,-79.4880546,2,Timpson Drive (438),a,Timpson Drive,84,5377275,92121438,Aurora,37870
-43.9923347,-79.4905237,2,Windham Trail (897),a,Windham Trail,46,5377330,92492897,Aurora,37870
-43.9923347,-79.4905237,2,Windham Trail (898),a,Windham Trail,46,5377330,92492898,Aurora,37870
-43.9923347,-79.4905237,2,Whitfield Court (297),a,Whitfield Court,30,5377417,93034297,Aurora,37870
 43.9923368,-79.415512,2,Leslie Street (556),a,Leslie Street,225,5377572,93977556,Aurora,37870
 43.9923412,-79.4848991,2,Tannery Creek Crescent (254),a,Tannery Creek Crescent,30,5377283,92184254,Aurora,37870
 43.9923412,-79.4848991,2,Tannery Creek Crescent (279),a,Tannery Creek Crescent,30,5377283,92184279,Aurora,37870
 43.9923412,-79.4848991,2,Lougheed Court (656),a,Lougheed Court,3,5377433,93125656,Aurora,37870
-43.9923526,-79.4871187,2,Timpson Drive (415),a,Timpson Drive,84,5377275,92121415,Aurora,37870
 43.9923584,-79.4544401,2,Industrial Parkway South (031),a,Industrial Parkway South,129,5377248,91901031,Aurora,37870
-43.9923604,-79.489064,2,Langman Place (048),a,Langman Place,14,5377449,93218048,Aurora,37870
-43.9923707,-79.4864448,2,Tannery Creek Crescent (275),a,Tannery Creek Crescent,30,5377283,92184275,Aurora,37870
 43.9923759,-79.4658161,2,Yonge Street (765),a,Yonge Street,267,5377116,91404765,Aurora,37870
 43.9923759,-79.4658161,2,Yonge Street (889),a,Yonge Street,267,5377116,579512889,Aurora,37870
 43.9923759,-79.4658161,2,Cousins Drive (689),a,Cousins Drive,11,5377219,91772689,Aurora,37870
-43.9923777,-79.4869684,2,Timpson Drive (417),a,Timpson Drive,84,5377275,92121417,Aurora,37870
-43.9923865,-79.488315,2,Timpson Drive (441),a,Timpson Drive,84,5377275,92121441,Aurora,37870
-43.9923947,-79.4868931,2,Timpson Drive (420),a,Timpson Drive,84,5377275,92121420,Aurora,37870
 43.9923951,-79.4656997,2,Cousins Drive (465),a,Cousins Drive,11,5377219,328455465,Aurora,37870
 43.9924003,-79.4845983,2,Tannery Creek Crescent (280),a,Tannery Creek Crescent,30,5377283,92184280,Aurora,37870
 43.9924028,-79.4656522,2,Cousins Drive (690),a,Cousins Drive,11,5377219,91772690,Aurora,37870
@@ -4644,27 +4017,17 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9924207,-79.4712866,2,George Street (275),a,George Street,43,5377312,579512275,Aurora,37870
 43.9924252,-79.4849322,2,Lougheed Court (657),a,Lougheed Court,3,5377433,93125657,Aurora,37870
 43.9924253,-79.484448,2,Tannery Creek Crescent (281),a,Tannery Creek Crescent,30,5377283,92184281,Aurora,37870
-43.9924292,-79.48678,2,Timpson Drive (422),a,Timpson Drive,84,5377275,92121422,Aurora,37870
-43.9924344,-79.486493,2,Tannery Creek Crescent (276),a,Tannery Creek Crescent,30,5377283,92184276,Aurora,37870
-43.9924404,-79.4889871,2,Langman Place (051),a,Langman Place,14,5377449,93218051,Aurora,37870
 43.9924436,-79.440891,2,Bayview Avenue (613),a,Bayview Avenue,270,5377249,91922613,Aurora,37870
 43.9924436,-79.440891,2,Bayview Avenue (614),a,Bayview Avenue,270,5377249,91922614,Aurora,37870
 43.9924505,-79.4843102,2,Tannery Creek Crescent (282),a,Tannery Creek Crescent,30,5377283,92184282,Aurora,37870
 43.9924524,-79.4674677,2,Ransom Court (706),a,Ransom Court,4,5377409,579512706,Aurora,37870
-43.9924639,-79.4866793,2,Timpson Drive (424),a,Timpson Drive,84,5377275,92121424,Aurora,37870
-43.9924664,-79.4865262,2,Tannery Creek Crescent (277),a,Tannery Creek Crescent,30,5377283,92184277,Aurora,37870
-43.992471,-79.4885748,2,Timpson Drive (443),a,Timpson Drive,84,5377275,92121443,Aurora,37870
 43.9924752,-79.4798143,2,Murray Drive (666),a,Murray Drive,111,5377469,579512666,Aurora,37870
 43.9924826,-79.4673038,2,Temperance Street (765),a,Temperance Street,39,5377307,579512765,Aurora,37870
 43.9924826,-79.4673038,2,Ransom Street (708),a,Ransom Street,11,5377345,579512708,Aurora,37870
 43.9924826,-79.4673038,2,Ransom Court (707),a,Ransom Court,4,5377409,579512707,Aurora,37870
 43.9924926,-79.4672066,2,Ransom Street (709),a,Ransom Street,11,5377345,579512709,Aurora,37870
-43.9924939,-79.4889483,2,Langman Place (054),a,Langman Place,14,5377449,93218054,Aurora,37870
 43.992494,-79.4841968,2,Tannery Creek Crescent (283),a,Tannery Creek Crescent,30,5377283,92184283,Aurora,37870
 43.9925089,-79.4670985,2,Ransom Street (400),a,Ransom Street,11,5377345,92592400,Aurora,37870
-43.9925166,-79.4865782,2,Timpson Drive (427),a,Timpson Drive,84,5377275,92121427,Aurora,37870
-43.9925166,-79.4865782,2,Timpson Drive (480),a,Timpson Drive,84,5377275,92121480,Aurora,37870
-43.9925166,-79.4865782,2,Tannery Creek Crescent (278),a,Tannery Creek Crescent,30,5377283,92184278,Aurora,37870
 43.9925176,-79.4589323,2,Edward Street (140),a,Edward Street,56,5377247,91888140,Aurora,37870
 43.9925317,-79.4669836,2,Ransom Street (710),a,Ransom Street,11,5377345,579512710,Aurora,37870
 43.9925325,-79.4807224,2,Anderson Place (541),a,Anderson Place,11,5377302,92325541,Aurora,37870
@@ -4676,9 +4039,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9925928,-79.4489103,2,Deerglen Terrace (701),a,Deerglen Terrace,24,5377242,91862701,Aurora,37870
 43.9925933,-79.4646645,2,Cousins Drive (691),a,Cousins Drive,11,5377219,91772691,Aurora,37870
 43.9925934,-79.4666848,2,Ransom Street (405),a,Ransom Street,11,5377345,92592405,Aurora,37870
-43.9926004,-79.4888334,2,Timpson Drive (445),a,Timpson Drive,84,5377275,92121445,Aurora,37870
-43.9926004,-79.4888334,2,Timpson Drive (447),a,Timpson Drive,84,5377275,92121447,Aurora,37870
-43.9926004,-79.4888334,2,Langman Place (056),a,Langman Place,14,5377449,93218056,Aurora,37870
 43.9926051,-79.4658717,2,Yonge Street (542),a,Yonge Street,267,5377116,297028542,Aurora,37870
 43.9926088,-79.4840318,2,Tannery Creek Crescent (285),a,Tannery Creek Crescent,30,5377283,92184285,Aurora,37870
 43.9926113,-79.4673453,2,Temperance Street (802),a,Temperance Street,39,5377307,92352802,Aurora,37870
@@ -4686,9 +4046,7 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9926201,-79.4713608,2,George Street (897),a,George Street,43,5377312,92391897,Aurora,37870
 43.9926263,-79.4665332,2,Ransom Street (259),a,Ransom Street,11,5377345,328455259,Aurora,37870
 43.9926328,-79.4546934,2,Industrial Parkway South (176),a,Industrial Parkway South,129,5377248,389655176,Aurora,37870
-43.9926584,-79.4864125,2,Timpson Drive (481),a,Timpson Drive,84,5377275,92121481,Aurora,37870
 43.9926697,-79.4663337,2,Ransom Street (408),a,Ransom Street,11,5377345,92592408,Aurora,37870
-43.9926746,-79.4889936,2,Timpson Drive (449),a,Timpson Drive,84,5377275,92121449,Aurora,37870
 43.9926797,-79.4839427,2,Tannery Creek Crescent (287),a,Tannery Creek Crescent,30,5377283,92184287,Aurora,37870
 43.9926908,-79.4547765,2,Industrial Parkway South (703),a,Industrial Parkway South,129,5377248,328455703,Aurora,37870
 43.9927127,-79.464175,2,Cousins Drive (692),a,Cousins Drive,11,5377219,91772692,Aurora,37870
@@ -4710,13 +4068,9 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9927661,-79.4658885,2,Ransom Street (413),a,Ransom Street,11,5377345,92592413,Aurora,37870
 43.9927676,-79.4548866,2,Industrial Parkway South (029),a,Industrial Parkway South,129,5377248,91901029,Aurora,37870
 43.992775,-79.4487714,2,Deerglen Terrace (700),a,Deerglen Terrace,24,5377242,91862700,Aurora,37870
-43.992777,-79.4906123,2,Timpson Drive (460),a,Timpson Drive,84,5377275,92121460,Aurora,37870
-43.992777,-79.4906123,2,Windham Trail (886),a,Windham Trail,46,5377330,92492886,Aurora,37870
-43.992777,-79.4906123,2,Windham Trail (899),a,Windham Trail,46,5377330,92492899,Aurora,37870
 43.9927833,-79.486322,2,Timpson Drive (482),a,Timpson Drive,84,5377275,92121482,Aurora,37870
 43.9927865,-79.4429233,2,Strawbridge Farm Drive (209),a,Strawbridge Farm Drive,17,5377610,94143209,Aurora,37870
 43.992796,-79.4804977,2,Anderson Place (544),a,Anderson Place,11,5377302,92325544,Aurora,37870
-43.9928045,-79.4892896,2,Timpson Drive (450),a,Timpson Drive,84,5377275,92121450,Aurora,37870
 43.9928115,-79.4590449,2,Royal Road (817),a,Royal Road,6,5377220,91775817,Aurora,37870
 43.9928115,-79.4590449,2,Edward Street (141),a,Edward Street,56,5377247,91888141,Aurora,37870
 43.992813,-79.4721396,2,Kennedy Street West (435),a,Kennedy Street West,66,5377284,579512435,Aurora,37870
@@ -4725,7 +4079,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9928566,-79.4927295,2,Windham Trail (870),a,Windham Trail,46,5377330,630408870,Aurora,37870
 43.9928578,-79.4926736,2,Windham Trail (871),a,Windham Trail,46,5377330,630408871,Aurora,37870
 43.9928581,-79.4631547,2,Cameron Avenue (172),a,Cameron Avenue,5,5377221,328455172,Aurora,37870
-43.99286,-79.4894005,2,Timpson Drive (453),a,Timpson Drive,84,5377275,92121453,Aurora,37870
 43.9928602,-79.4795933,2,Anderson Place (000),a,Anderson Place,11,5377302,579512000,Aurora,37870
 43.9928602,-79.4795933,2,Murray Drive (668),a,Murray Drive,111,5377469,579512668,Aurora,37870
 43.9928602,-79.4552042,2,Industrial Parkway South (028),a,Industrial Parkway South,129,5377248,91901028,Aurora,37870
@@ -4735,16 +4088,13 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9928717,-79.4926211,2,Windham Trail (872),a,Windham Trail,46,5377330,630408872,Aurora,37870
 43.9928724,-79.4862574,2,Timpson Drive (483),a,Timpson Drive,84,5377275,92121483,Aurora,37870
 43.9928754,-79.442986,2,Strawbridge Farm Drive (208),a,Strawbridge Farm Drive,17,5377610,94143208,Aurora,37870
-43.9928789,-79.4894623,2,Timpson Drive (455),a,Timpson Drive,84,5377275,92121455,Aurora,37870
 43.9928847,-79.4837878,2,Tannery Creek Crescent (291),a,Tannery Creek Crescent,30,5377283,92184291,Aurora,37870
 43.9928893,-79.4559379,2,Industrial Parkway South (026),a,Industrial Parkway South,129,5377248,91901026,Aurora,37870
 43.9928894,-79.4563208,2,Industrial Parkway South (025),a,Industrial Parkway South,129,5377248,91901025,Aurora,37870
-43.9928915,-79.4897364,2,Timpson Drive (458),a,Timpson Drive,84,5377275,92121458,Aurora,37870
 43.9928929,-79.492831,2,Windham Trail (868),a,Windham Trail,46,5377330,630408868,Aurora,37870
 43.9928969,-79.4925774,2,Windham Trail (873),a,Windham Trail,46,5377330,630408873,Aurora,37870
 43.9928972,-79.4553946,2,Industrial Parkway South (702),a,Industrial Parkway South,129,5377248,328455702,Aurora,37870
 43.9929055,-79.4488758,2,Deerglen Terrace (699),a,Deerglen Terrace,24,5377242,91862699,Aurora,37870
-43.9929073,-79.4895739,2,Timpson Drive (457),a,Timpson Drive,84,5377275,92121457,Aurora,37870
 43.9929121,-79.4128883,2,Vandorf Sideroad (657),a,Vandorf Sideroad,75,5377191,91652657,Aurora,37870
 43.9929125,-79.4797838,2,Anderson Place (548),a,Anderson Place,11,5377302,92325548,Aurora,37870
 43.9929151,-79.4129692,2,Vandorf Sideroad (506),a,Vandorf Sideroad,75,5377191,490766506,Aurora,37870

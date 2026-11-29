@@ -2,10 +2,10 @@
   "city": "aurora",
   "city_id": "37870",
   "download_strategy": "adaptive_quadtree",
-  "generated_at": "2026-11-28T04:57:47.130721+00:00",
-  "node_count": 13518,
+  "generated_at": "2026-11-29T00:10:09.956883+00:00",
+  "node_count": 12868,
   "schema_version": 1,
-  "sha256": "cf13eaa0c1ed6807be7fb9244bb3e538b4a5b92f34be200cf1b06062255a2ed6",
+  "sha256": "39a610d8a6747eab028913f78973daec2f69fb7b54e45f4cce40f6409c4b7a5c",
   "source_city": "Aurora",
-  "street_count": 558
+  "street_count": 530
 }

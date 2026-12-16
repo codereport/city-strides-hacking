@@ -2,10 +2,10 @@
   "city": "markham",
   "city_id": "37680",
   "download_strategy": "adaptive_quadtree",
-  "generated_at": "2026-12-15T01:22:05.489654+00:00",
-  "node_count": 46998,
+  "generated_at": "2026-12-15T23:54:49.013436+00:00",
+  "node_count": 46376,
   "schema_version": 1,
-  "sha256": "cf4b1bfc01a7611060a47a1c388364c044d0376fe4378abdecb3eefc3a459ce0",
+  "sha256": "6c6255f0326ca3a9bcb582e9a290d2e84ae601f316d0be615f112b4c84b0152d",
   "source_city": "Markham",
-  "street_count": 1947
+  "street_count": 1939
 }

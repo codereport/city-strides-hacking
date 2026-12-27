@@ -4069,7 +4069,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9927661,-79.4658885,2,Ransom Street (413),a,Ransom Street,11,5377345,92592413,Aurora,37870
 43.9927676,-79.4548866,2,Industrial Parkway South (029),a,Industrial Parkway South,129,5377248,91901029,Aurora,37870
 43.992775,-79.4487714,2,Deerglen Terrace (700),a,Deerglen Terrace,24,5377242,91862700,Aurora,37870
-43.9927833,-79.486322,2,Timpson Drive (482),a,Timpson Drive,84,5377275,92121482,Aurora,37870
 43.9927865,-79.4429233,2,Strawbridge Farm Drive (209),a,Strawbridge Farm Drive,17,5377610,94143209,Aurora,37870
 43.992796,-79.4804977,2,Anderson Place (544),a,Anderson Place,11,5377302,92325544,Aurora,37870
 43.9928115,-79.4590449,2,Royal Road (817),a,Royal Road,6,5377220,91775817,Aurora,37870
@@ -4077,23 +4076,16 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.992813,-79.4721396,2,Kennedy Street West (435),a,Kennedy Street West,66,5377284,579512435,Aurora,37870
 43.992822,-79.4838143,2,Tannery Creek Crescent (290),a,Tannery Creek Crescent,30,5377283,92184290,Aurora,37870
 43.992839,-79.4803469,2,Anderson Place (545),a,Anderson Place,11,5377302,92325545,Aurora,37870
-43.9928566,-79.4927295,2,Windham Trail (870),a,Windham Trail,46,5377330,630408870,Aurora,37870
-43.9928578,-79.4926736,2,Windham Trail (871),a,Windham Trail,46,5377330,630408871,Aurora,37870
 43.9928581,-79.4631547,2,Cameron Avenue (172),a,Cameron Avenue,5,5377221,328455172,Aurora,37870
 43.9928602,-79.4795933,2,Anderson Place (000),a,Anderson Place,11,5377302,579512000,Aurora,37870
 43.9928602,-79.4795933,2,Murray Drive (668),a,Murray Drive,111,5377469,579512668,Aurora,37870
 43.9928602,-79.4552042,2,Industrial Parkway South (028),a,Industrial Parkway South,129,5377248,91901028,Aurora,37870
 43.9928629,-79.4714688,2,George Street (276),a,George Street,43,5377312,579512276,Aurora,37870
 43.9928649,-79.4150903,2,Leslie Street (551),a,Leslie Street,225,5377572,93977551,Aurora,37870
-43.9928681,-79.4927831,2,Windham Trail (869),a,Windham Trail,46,5377330,630408869,Aurora,37870
-43.9928717,-79.4926211,2,Windham Trail (872),a,Windham Trail,46,5377330,630408872,Aurora,37870
-43.9928724,-79.4862574,2,Timpson Drive (483),a,Timpson Drive,84,5377275,92121483,Aurora,37870
 43.9928754,-79.442986,2,Strawbridge Farm Drive (208),a,Strawbridge Farm Drive,17,5377610,94143208,Aurora,37870
 43.9928847,-79.4837878,2,Tannery Creek Crescent (291),a,Tannery Creek Crescent,30,5377283,92184291,Aurora,37870
 43.9928893,-79.4559379,2,Industrial Parkway South (026),a,Industrial Parkway South,129,5377248,91901026,Aurora,37870
 43.9928894,-79.4563208,2,Industrial Parkway South (025),a,Industrial Parkway South,129,5377248,91901025,Aurora,37870
-43.9928929,-79.492831,2,Windham Trail (868),a,Windham Trail,46,5377330,630408868,Aurora,37870
-43.9928969,-79.4925774,2,Windham Trail (873),a,Windham Trail,46,5377330,630408873,Aurora,37870
 43.9928972,-79.4553946,2,Industrial Parkway South (702),a,Industrial Parkway South,129,5377248,328455702,Aurora,37870
 43.9929055,-79.4488758,2,Deerglen Terrace (699),a,Deerglen Terrace,24,5377242,91862699,Aurora,37870
 43.9929121,-79.4128883,2,Vandorf Sideroad (657),a,Vandorf Sideroad,75,5377191,91652657,Aurora,37870
@@ -4108,70 +4100,43 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9929239,-79.4631825,2,Cousins Drive (694),a,Cousins Drive,11,5377219,91772694,Aurora,37870
 43.9929239,-79.4631825,2,Cameron Avenue (140),a,Cameron Avenue,5,5377221,91780140,Aurora,37870
 43.9929261,-79.4138981,2,Vandorf Sideroad (655),a,Vandorf Sideroad,75,5377191,91652655,Aurora,37870
-43.9929278,-79.4928648,2,Windham Trail (867),a,Windham Trail,46,5377330,630408867,Aurora,37870
 43.9929279,-79.4555527,2,Industrial Parkway South (027),a,Industrial Parkway South,129,5377248,91901027,Aurora,37870
 43.9929288,-79.4121521,2,Vandorf Sideroad (658),a,Vandorf Sideroad,75,5377191,91652658,Aurora,37870
-43.9929307,-79.4925471,2,Windham Trail (874),a,Windham Trail,46,5377330,630408874,Aurora,37870
 43.9929317,-79.4798706,2,Anderson Place (547),a,Anderson Place,11,5377302,92325547,Aurora,37870
 43.9929318,-79.4147355,2,Vandorf Sideroad (688),a,Vandorf Sideroad,75,5377191,486769688,Aurora,37870
 43.9929365,-79.4146461,2,Vandorf Sideroad (654),a,Vandorf Sideroad,75,5377191,91652654,Aurora,37870
 43.9929475,-79.4837737,2,Tannery Creek Crescent (293),a,Tannery Creek Crescent,30,5377283,92184293,Aurora,37870
 43.9929512,-79.4118148,2,Vandorf Sideroad (659),a,Vandorf Sideroad,75,5377191,91652659,Aurora,37870
-43.9929526,-79.486193,2,Timpson Drive (484),a,Timpson Drive,84,5377275,92121484,Aurora,37870
 43.9929589,-79.4715038,2,Kennedy Street West (436),a,Kennedy Street West,66,5377284,579512436,Aurora,37870
 43.9929589,-79.4715038,2,George Street (277),a,George Street,43,5377312,579512277,Aurora,37870
-43.9929687,-79.4928804,2,Windham Trail (866),a,Windham Trail,46,5377330,630408866,Aurora,37870
 43.9929775,-79.456689,2,Industrial Parkway South (023),a,Industrial Parkway South,129,5377248,91901023,Aurora,37870
 43.9929839,-79.4115769,2,Vandorf Sideroad (660),a,Vandorf Sideroad,75,5377191,91652660,Aurora,37870
 43.9930007,-79.4713177,2,Kennedy Street West (437),a,Kennedy Street West,66,5377284,579512437,Aurora,37870
 43.9930007,-79.4713177,2,George Street (270),a,George Street,43,5377312,579512270,Aurora,37870
-43.9930111,-79.4928761,2,Windham Trail (865),a,Windham Trail,46,5377330,630408865,Aurora,37870
 43.9930194,-79.4837594,2,Tannery Creek Crescent (295),a,Tannery Creek Crescent,30,5377283,92184295,Aurora,37870
 43.9930198,-79.449179,2,Deerglen Terrace (698),a,Deerglen Terrace,24,5377242,91862698,Aurora,37870
-43.993024,-79.4861413,2,Timpson Drive (485),a,Timpson Drive,84,5377275,92121485,Aurora,37870
 43.9930277,-79.4149533,2,Leslie Street (705),a,Leslie Street,225,5377572,486769705,Aurora,37870
 43.9930434,-79.4431403,2,Strawbridge Farm Drive (207),a,Strawbridge Farm Drive,17,5377610,94143207,Aurora,37870
 43.9930434,-79.4431403,2,Hackwood Crescent (292),a,Hackwood Crescent,9,5377611,94150292,Aurora,37870
-43.99305,-79.4928525,2,Windham Trail (864),a,Windham Trail,46,5377330,630408864,Aurora,37870
 43.993051,-79.4112259,2,Vandorf Sideroad (661),a,Vandorf Sideroad,75,5377191,91652661,Aurora,37870
 43.9930527,-79.4794851,2,Murray Drive (669),a,Murray Drive,111,5377469,579512669,Aurora,37870
-43.9930554,-79.4924479,2,Windham Trail (712),a,Windham Trail,46,5377330,630408712,Aurora,37870
-43.9930554,-79.4924479,2,Windham Trail (859),a,Windham Trail,46,5377330,630408859,Aurora,37870
-43.9930554,-79.4924479,2,Windham Trail (875),a,Windham Trail,46,5377330,630408875,Aurora,37870
-43.993081,-79.4928121,2,Windham Trail (863),a,Windham Trail,46,5377330,630408863,Aurora,37870
-43.9930824,-79.4837578,2,Tannery Creek Crescent (296),a,Tannery Creek Crescent,30,5377283,92184296,Aurora,37870
 43.9930966,-79.4430427,2,Hackwood Crescent (289),a,Hackwood Crescent,9,5377611,94150289,Aurora,37870
-43.9930978,-79.4926434,2,Windham Trail (860),a,Windham Trail,46,5377330,630408860,Aurora,37870
-43.9931005,-79.4927597,2,Windham Trail (862),a,Windham Trail,46,5377330,630408862,Aurora,37870
-43.9931064,-79.4927013,2,Windham Trail (861),a,Windham Trail,46,5377330,630408861,Aurora,37870
 43.993113,-79.4495177,2,Deerglen Terrace (697),a,Deerglen Terrace,24,5377242,91862697,Aurora,37870
-43.9931131,-79.4860767,2,Timpson Drive (486),a,Timpson Drive,84,5377275,92121486,Aurora,37870
 43.9931522,-79.4107369,2,Vandorf Sideroad (662),a,Vandorf Sideroad,75,5377191,91652662,Aurora,37870
-43.9931612,-79.4917499,2,Windham Trail (893),a,Windham Trail,46,5377330,92492893,Aurora,37870
 43.9931617,-79.4706114,2,Kennedy Street West (438),a,Kennedy Street West,66,5377284,579512438,Aurora,37870
 43.99317,-79.4659892,2,Yonge Street (779),a,Yonge Street,267,5377116,91404779,Aurora,37870
-43.9931814,-79.4837553,2,Tannery Creek Crescent (298),a,Tannery Creek Crescent,30,5377283,92184298,Aurora,37870
-43.9931838,-79.4907391,2,Windham Trail (887),a,Windham Trail,46,5377330,92492887,Aurora,37870
 43.9931882,-79.4427348,2,Hackwood Crescent (286),a,Hackwood Crescent,9,5377611,94150286,Aurora,37870
-43.9932022,-79.4859996,2,Timpson Drive (487),a,Timpson Drive,84,5377275,92121487,Aurora,37870
 43.9932033,-79.4105235,2,Vandorf Sideroad (663),a,Vandorf Sideroad,75,5377191,91652663,Aurora,37870
 43.9932092,-79.4433127,2,Strawbridge Farm Drive (206),a,Strawbridge Farm Drive,17,5377610,94143206,Aurora,37870
-43.9932109,-79.4914244,2,Windham Trail (892),a,Windham Trail,46,5377330,92492892,Aurora,37870
 43.9932144,-79.4794127,2,Murray Drive (670),a,Murray Drive,111,5377469,579512670,Aurora,37870
 43.9932247,-79.4703362,2,Kennedy Street West (439),a,Kennedy Street West,66,5377284,579512439,Aurora,37870
 43.9932315,-79.4419986,2,Hackwood Crescent (280),a,Hackwood Crescent,9,5377611,94150280,Aurora,37870
 43.9932339,-79.457016,2,Industrial Parkway South (022),a,Industrial Parkway South,129,5377248,91901022,Aurora,37870
-43.9932531,-79.4912113,2,Windham Trail (891),a,Windham Trail,46,5377330,92492891,Aurora,37870
-43.9932657,-79.4907994,2,Windham Trail (888),a,Windham Trail,46,5377330,92492888,Aurora,37870
 43.9932686,-79.461659,2,Cousins Drive (687),a,Cousins Drive,11,5377219,91772687,Aurora,37870
 43.9932686,-79.461659,2,Cousins Drive (693),a,Cousins Drive,11,5377219,91772693,Aurora,37870
 43.9932686,-79.461659,2,Wells Street (136),a,Wells Street,16,5377229,91807136,Aurora,37870
-43.9932714,-79.483753,2,Tannery Creek Crescent (299),a,Tannery Creek Crescent,30,5377283,92184299,Aurora,37870
-43.9932775,-79.4910111,2,Windham Trail (890),a,Windham Trail,46,5377330,92492890,Aurora,37870
 43.993279,-79.4675294,2,Temperance Street (767),a,Temperance Street,39,5377307,579512767,Aurora,37870
 43.9932798,-79.4101972,2,Vandorf Sideroad (664),a,Vandorf Sideroad,75,5377191,91652664,Aurora,37870
-43.9932825,-79.4859477,2,Timpson Drive (488),a,Timpson Drive,84,5377275,92121488,Aurora,37870
-43.9932843,-79.4908488,2,Windham Trail (889),a,Windham Trail,46,5377330,92492889,Aurora,37870
 43.9932877,-79.4421142,2,Hackwood Crescent (283),a,Hackwood Crescent,9,5377611,94150283,Aurora,37870
 43.9932908,-79.4499411,2,Deerglen Terrace (696),a,Deerglen Terrace,24,5377242,91862696,Aurora,37870
 43.9932929,-79.4466844,2,Stone Road (282),a,Stone Road,37,5377238,91850282,Aurora,37870
@@ -4180,66 +4145,35 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9933389,-79.479407,2,Murray Drive (671),a,Murray Drive,111,5377469,579512671,Aurora,37870
 43.9933421,-79.4099226,2,Vandorf Sideroad (665),a,Vandorf Sideroad,75,5377191,91652665,Aurora,37870
 43.993348,-79.4616893,2,Wells Street (180),a,Wells Street,16,5377229,328455180,Aurora,37870
-43.9933524,-79.4837509,2,Timpson Drive (312),a,Timpson Drive,84,5377275,92121312,Aurora,37870
-43.9933524,-79.4837509,2,Timpson Drive (506),a,Timpson Drive,84,5377275,92121506,Aurora,37870
-43.9933524,-79.4837509,2,Tannery Creek Crescent (301),a,Tannery Creek Crescent,30,5377283,92184301,Aurora,37870
-43.9933623,-79.4858583,2,Timpson Drive (489),a,Timpson Drive,84,5377275,92121489,Aurora,37870
-43.9933627,-79.4838505,2,Timpson Drive (505),a,Timpson Drive,84,5377275,92121505,Aurora,37870
 43.9933627,-79.4697323,2,Kennedy Street West (440),a,Kennedy Street West,66,5377284,579512440,Aurora,37870
-43.9933639,-79.4839377,2,Timpson Drive (504),a,Timpson Drive,84,5377275,92121504,Aurora,37870
-43.9933676,-79.4835385,2,Timpson Drive (319),a,Timpson Drive,84,5377275,92121319,Aurora,37870
 43.9933906,-79.4457771,2,Stone Road (284),a,Stone Road,37,5377238,91850284,Aurora,37870
-43.993393,-79.4840991,2,Timpson Drive (503),a,Timpson Drive,84,5377275,92121503,Aurora,37870
-43.9933933,-79.4834381,2,Timpson Drive (323),a,Timpson Drive,84,5377275,92121323,Aurora,37870
-43.9934222,-79.4842605,2,Timpson Drive (502),a,Timpson Drive,84,5377275,92121502,Aurora,37870
 43.9934228,-79.44563,2,Stone Road (192),a,Stone Road,37,5377238,328455192,Aurora,37870
-43.993433,-79.4857568,2,Timpson Drive (490),a,Timpson Drive,84,5377275,92121490,Aurora,37870
 43.9934411,-79.4472245,2,Stone Road (281),a,Stone Road,37,5377238,91850281,Aurora,37870
-43.9934441,-79.4831999,2,Timpson Drive (327),a,Timpson Drive,84,5377275,92121327,Aurora,37870
-43.9934507,-79.484372,2,Timpson Drive (501),a,Timpson Drive,84,5377275,92121501,Aurora,37870
 43.993451,-79.4501829,2,Deerglen Terrace (695),a,Deerglen Terrace,24,5377242,91862695,Aurora,37870
 43.9934524,-79.4660551,2,Yonge Street (777),a,Yonge Street,267,5377116,91404777,Aurora,37870
 43.9934673,-79.4714264,2,George Street (881),a,George Street,43,5377312,92391881,Aurora,37870
 43.993476,-79.4571329,2,Industrial Parkway South (021),a,Industrial Parkway South,129,5377248,91901021,Aurora,37870
-43.9934788,-79.4830992,2,Timpson Drive (331),a,Timpson Drive,84,5377275,92121331,Aurora,37870
-43.9934793,-79.484496,2,Timpson Drive (500),a,Timpson Drive,84,5377275,92121500,Aurora,37870
-43.9934857,-79.4856557,2,Timpson Drive (491),a,Timpson Drive,84,5377275,92121491,Aurora,37870
 43.9935,-79.4794296,2,Murray Drive (672),a,Murray Drive,111,5377469,579512672,Aurora,37870
 43.9935057,-79.4474408,2,Stone Road (280),a,Stone Road,37,5377238,91850280,Aurora,37870
-43.9935136,-79.483011,2,Timpson Drive (361),a,Timpson Drive,84,5377275,92121361,Aurora,37870
 43.9935217,-79.4690207,2,Kennedy Street West (441),a,Kennedy Street West,66,5377284,579512441,Aurora,37870
-43.9935261,-79.484632,2,Timpson Drive (499),a,Timpson Drive,84,5377275,92121499,Aurora,37870
-43.9935466,-79.485492,2,Timpson Drive (492),a,Timpson Drive,84,5377275,92121492,Aurora,37870
 43.9935536,-79.4688595,2,Kennedy Street West (442),a,Kennedy Street West,66,5377284,579512442,Aurora,37870
-43.9935548,-79.484756,2,Timpson Drive (498),a,Timpson Drive,84,5377275,92121498,Aurora,37870
 43.9935549,-79.4435028,2,Strawbridge Farm Drive (205),a,Strawbridge Farm Drive,17,5377610,94143205,Aurora,37870
 43.9935631,-79.4752277,2,Hawthorne Lane (664),a,Hawthorne Lane,20,5377455,93242664,Aurora,37870
-43.9935646,-79.4848181,2,Timpson Drive (497),a,Timpson Drive,84,5377275,92121497,Aurora,37870
-43.9935665,-79.4829224,2,Timpson Drive (364),a,Timpson Drive,84,5377275,92121364,Aurora,37870
-43.9935751,-79.4849301,2,Timpson Drive (496),a,Timpson Drive,84,5377275,92121496,Aurora,37870
-43.9935806,-79.4853415,2,Timpson Drive (493),a,Timpson Drive,84,5377275,92121493,Aurora,37870
-43.9935943,-79.4850169,2,Timpson Drive (495),a,Timpson Drive,84,5377275,92121495,Aurora,37870
-43.9935963,-79.4851665,2,Timpson Drive (494),a,Timpson Drive,84,5377275,92121494,Aurora,37870
 43.9936238,-79.4503938,2,Deerglen Terrace (694),a,Deerglen Terrace,24,5377242,91862694,Aurora,37870
 43.9936238,-79.4503938,2,Crows Nest Gate (331),a,Crows Nest Gate,5,22095512,514312331,Aurora,37870
-43.9936282,-79.4941165,2,Bathurst Street (036),a,Bathurst Street,106,5377589,328456036,Aurora,37870
-43.9936283,-79.4828335,2,Timpson Drive (366),a,Timpson Drive,84,5377275,92121366,Aurora,37870
 43.9936389,-79.4748391,2,Hawthorne Lane (668),a,Hawthorne Lane,20,5377455,93242668,Aurora,37870
 43.9936705,-79.4503082,2,Crows Nest Gate (334),a,Crows Nest Gate,5,22095512,514312334,Aurora,37870
 43.9936822,-79.4502868,2,Crows Nest Gate (332),a,Crows Nest Gate,5,22095512,514312332,Aurora,37870
 43.9936983,-79.4745632,2,Hawthorne Lane (670),a,Hawthorne Lane,20,5377455,93242670,Aurora,37870
-43.993699,-79.4827319,2,Timpson Drive (369),a,Timpson Drive,84,5377275,92121369,Aurora,37870
 43.9937064,-79.4661169,2,Yonge Street (775),a,Yonge Street,267,5377116,91404775,Aurora,37870
 43.9937251,-79.4572532,2,Industrial Parkway South (020),a,Industrial Parkway South,129,5377248,91901020,Aurora,37870
 43.9937294,-79.4082147,2,Vandorf Sideroad (683),a,Vandorf Sideroad,75,5377191,91652683,Aurora,37870
 43.9937373,-79.4435904,2,Strawbridge Farm Drive (315),a,Strawbridge Farm Drive,17,5377610,429947315,Aurora,37870
 43.9937558,-79.4435993,2,Strawbridge Farm Drive (721),a,Strawbridge Farm Drive,17,5377610,328455721,Aurora,37870
-43.993761,-79.4826555,2,Timpson Drive (372),a,Timpson Drive,84,5377275,92121372,Aurora,37870
 43.993767,-79.4794924,2,Murray Drive (673),a,Murray Drive,111,5377469,579512673,Aurora,37870
 43.993771,-79.4593979,2,Cousins Drive (686),a,Cousins Drive,11,5377219,91772686,Aurora,37870
 43.993771,-79.4593979,2,Edward Street (142),a,Edward Street,56,5377247,91888142,Aurora,37870
 43.9937916,-79.4741368,2,Hawthorne Lane (672),a,Hawthorne Lane,20,5377455,93242672,Aurora,37870
-43.9938234,-79.4826041,2,Timpson Drive (374),a,Timpson Drive,84,5377275,92121374,Aurora,37870
 43.9938258,-79.4739987,2,Hawthorne Lane (674),a,Hawthorne Lane,20,5377455,93242674,Aurora,37870
 43.9938307,-79.4486219,2,Stone Road (278),a,Stone Road,37,5377238,91850278,Aurora,37870
 43.9938351,-79.4676669,2,Kennedy Street West (665),a,Kennedy Street West,66,5377284,92189665,Aurora,37870
@@ -4251,9 +4185,7 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9938575,-79.4436482,2,Primeau Drive (640),a,Primeau Drive,17,5377246,91882640,Aurora,37870
 43.9938575,-79.4436482,2,Strawbridge Farm Drive (204),a,Strawbridge Farm Drive,17,5377610,94143204,Aurora,37870
 43.9938598,-79.4738482,2,Hawthorne Lane (676),a,Hawthorne Lane,20,5377455,93242676,Aurora,37870
-43.9938736,-79.4941695,2,Bathurst Street (366),a,Bathurst Street,106,5377589,661630366,Aurora,37870
 43.9939021,-79.4736476,2,Hawthorne Lane (677),a,Hawthorne Lane,20,5377455,93242677,Aurora,37870
-43.9939127,-79.4825519,2,Timpson Drive (376),a,Timpson Drive,84,5377275,92121376,Aurora,37870
 43.9939264,-79.4645049,2,Gurnett Street (278),a,Gurnett Street,9,5377224,91789278,Aurora,37870
 43.9939291,-79.4436692,2,Primeau Drive (201),a,Primeau Drive,17,5377246,328455201,Aurora,37870
 43.9939368,-79.4715478,2,George Street (883),a,George Street,43,5377312,92391883,Aurora,37870
@@ -4261,30 +4193,18 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9939518,-79.4436759,2,Primeau Drive (639),a,Primeau Drive,17,5377246,91882639,Aurora,37870
 43.9939606,-79.4506924,2,Deerglen Terrace (693),a,Deerglen Terrace,24,5377242,91862693,Aurora,37870
 43.9939722,-79.4489246,2,Stone Road (275),a,Stone Road,37,5377238,91850275,Aurora,37870
-43.993993,-79.4825,2,Timpson Drive (378),a,Timpson Drive,84,5377275,92121378,Aurora,37870
 43.9939938,-79.4795496,2,Milestone Crescent (629),a,Milestone Crescent,19,5377292,579512629,Aurora,37870
 43.9939938,-79.4795496,2,Murray Drive (674),a,Murray Drive,111,5377469,579512674,Aurora,37870
 43.9939956,-79.4732336,2,Hawthorne Lane (679),a,Hawthorne Lane,20,5377455,93242679,Aurora,37870
-43.9940065,-79.4941986,2,Wellington Street West (363),a,Wellington Street West,79,5377250,328456363,Aurora,37870
-43.9940065,-79.4941986,2,Wellington Street West (708),a,Wellington Street West,79,5377250,630408708,Aurora,37870
-43.9940065,-79.4941986,2,Bathurst Street (038),a,Bathurst Street,106,5377589,328456038,Aurora,37870
-43.9940065,-79.4941986,2,Bathurst Street (040),a,Bathurst Street,106,5377589,328456040,Aurora,37870
 43.9940209,-79.4731083,2,Hawthorne Lane (680),a,Hawthorne Lane,20,5377455,93242680,Aurora,37870
 43.9940272,-79.4573619,2,Industrial Parkway South (701),a,Industrial Parkway South,129,5377248,328455701,Aurora,37870
-43.9940289,-79.4940755,2,Wellington Street West (319),a,Wellington Street West,79,5377250,661630319,Aurora,37870
-43.9940647,-79.4824732,2,Timpson Drive (380),a,Timpson Drive,84,5377275,92121380,Aurora,37870
 43.9940748,-79.4662049,2,Yonge Street (773),a,Yonge Street,267,5377116,91404773,Aurora,37870
 43.9940805,-79.4789184,2,Milestone Crescent (120),a,Milestone Crescent,19,5377292,92238120,Aurora,37870
 43.9940805,-79.4789184,2,Milestone Crescent (121),a,Milestone Crescent,19,5377292,92238121,Aurora,37870
 43.9940805,-79.4789184,2,Springfair Avenue (874),a,Springfair Avenue,3,5377454,93239874,Aurora,37870
 43.9940957,-79.4580562,2,Cousins Drive (683),a,Cousins Drive,11,5377219,91772683,Aurora,37870
 43.9940979,-79.472807,2,Hawthorne Lane (681),a,Hawthorne Lane,20,5377455,93242681,Aurora,37870
-43.9941067,-79.4942215,2,Wellington Street West (799),a,Wellington Street West,79,5377250,579512799,Aurora,37870
-43.9941067,-79.4942215,2,Wellington Street West (709),a,Wellington Street West,79,5377250,630408709,Aurora,37870
-43.9941067,-79.4942215,2,Bathurst Street (042),a,Bathurst Street,106,5377589,328456042,Aurora,37870
-43.9941284,-79.4940995,2,Wellington Street West (318),a,Wellington Street West,79,5377250,661630318,Aurora,37870
 43.9941338,-79.4663256,2,Kennedy Street West (689),a,Kennedy Street West,66,5377284,92189689,Aurora,37870
-43.9941362,-79.482434,2,Timpson Drive (381),a,Timpson Drive,84,5377275,92121381,Aurora,37870
 43.9941411,-79.4507859,2,Deerglen Terrace (692),a,Deerglen Terrace,24,5377242,91862692,Aurora,37870
 43.9941474,-79.4662234,2,Yonge Street (772),a,Yonge Street,267,5377116,91404772,Aurora,37870
 43.9941474,-79.4662234,2,Kennedy Street East (608),a,Kennedy Street East,10,5377225,91791608,Aurora,37870
@@ -4298,15 +4218,11 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9941833,-79.4724556,2,Hawthorne Lane (682),a,Hawthorne Lane,20,5377455,93242682,Aurora,37870
 43.9941844,-79.4493659,2,Crows Nest Gate (333),a,Crows Nest Gate,5,22095512,514312333,Aurora,37870
 43.9942033,-79.4662388,2,Yonge Street (771),a,Yonge Street,267,5377116,91404771,Aurora,37870
-43.9942175,-79.4942461,2,Bathurst Street (320),a,Bathurst Street,106,5377589,661630320,Aurora,37870
 43.9942209,-79.4417988,2,Stone Road (288),a,Stone Road,37,5377238,91850288,Aurora,37870
 43.9942209,-79.4417988,2,Stone Road (289),a,Stone Road,37,5377238,91850289,Aurora,37870
-43.994226,-79.4824192,2,Timpson Drive (383),a,Timpson Drive,84,5377275,92121383,Aurora,37870
 43.9942268,-79.4723422,2,Hawthorne Lane (683),a,Hawthorne Lane,20,5377455,93242683,Aurora,37870
 43.9942377,-79.4492683,2,Stone Road (273),a,Stone Road,37,5377238,91850273,Aurora,37870
 43.9942377,-79.4492683,2,Crows Nest Gate (330),a,Crows Nest Gate,5,22095512,514312330,Aurora,37870
-43.9942386,-79.4935147,2,Wellington Street West (969),a,Wellington Street West,79,5377250,504601969,Aurora,37870
-43.9942386,-79.4935147,2,Wellington Street West (971),a,Wellington Street West,79,5377250,504601971,Aurora,37870
 43.9942393,-79.4423417,2,October Lane (198),a,October Lane,15,5377244,328455198,Aurora,37870
 43.994247,-79.4784842,2,Milestone Crescent (123),a,Milestone Crescent,19,5377292,92238123,Aurora,37870
 43.9942528,-79.4722667,2,Hawthorne Lane (684),a,Hawthorne Lane,20,5377455,93242684,Aurora,37870
@@ -4314,7 +4230,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9942581,-79.4635095,2,Kennedy Street East (615),a,Kennedy Street East,10,5377225,91791615,Aurora,37870
 43.9942614,-79.4414697,2,Stone Road (722),a,Stone Road,37,5377238,328455722,Aurora,37870
 43.9942694,-79.4423535,2,October Lane (118),a,October Lane,15,5377244,91872118,Aurora,37870
-43.9942808,-79.4927589,2,Wellington Street West (365),a,Wellington Street West,79,5377250,328456365,Aurora,37870
 43.9942815,-79.4413063,2,Stone Road (291),a,Stone Road,37,5377238,91850291,Aurora,37870
 43.9942815,-79.4413063,2,Bayview Avenue (615),a,Bayview Avenue,270,5377249,91922615,Aurora,37870
 43.9942815,-79.4413063,2,Bayview Avenue (056),a,Bayview Avenue,270,5377249,579512056,Aurora,37870
@@ -4330,33 +4245,24 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9943138,-79.4721155,2,Hawthorne Lane (686),a,Hawthorne Lane,20,5377455,93242686,Aurora,37870
 43.9943218,-79.4720405,2,Hawthorne Lane (687),a,Hawthorne Lane,20,5377455,93242687,Aurora,37870
 43.9943303,-79.4720028,2,Hawthorne Lane (688),a,Hawthorne Lane,20,5377455,93242688,Aurora,37870
-43.9943339,-79.482404,2,Timpson Drive (392),a,Timpson Drive,84,5377275,92121392,Aurora,37870
 43.9943455,-79.4677621,2,Temperance Street (808),a,Temperance Street,39,5377307,92352808,Aurora,37870
-43.9943482,-79.4926329,2,Wellington Street West (377),a,Wellington Street West,79,5377250,91942377,Aurora,37870
-43.9943482,-79.4926329,2,Wellington Street West (796),a,Wellington Street West,79,5377250,579512796,Aurora,37870
-43.9943482,-79.4926329,2,Wellington Street West (797),a,Wellington Street West,79,5377250,579512797,Aurora,37870
 43.9943631,-79.4718429,2,Hawthorne Lane (689),a,Hawthorne Lane,20,5377455,93242689,Aurora,37870
 43.9943662,-79.4693081,2,Reuben Street (134),a,Reuben Street,9,5377402,92946134,Aurora,37870
-43.9943702,-79.4928091,2,Wellington Street West (612),a,Wellington Street West,79,5377250,473355612,Aurora,37870
 43.9943888,-79.4716646,2,George Street (885),a,George Street,43,5377312,92391885,Aurora,37870
 43.9943888,-79.4716646,2,George Street (904),a,George Street,43,5377312,92391904,Aurora,37870
 43.9943888,-79.4716646,2,Hawthorne Lane (690),a,Hawthorne Lane,20,5377455,93242690,Aurora,37870
 43.9943921,-79.4537628,2,Cousins Drive East (163),a,Cousins Drive East,4,5377214,91739163,Aurora,37870
-43.9944057,-79.4823897,2,Timpson Drive (394),a,Timpson Drive,84,5377275,92121394,Aurora,37870
 43.9944075,-79.405191,2,Vandorf Sideroad (685),a,Vandorf Sideroad,75,5377191,91652685,Aurora,37870
 43.9944101,-79.4692196,2,Reuben Street (135),a,Reuben Street,9,5377402,92946135,Aurora,37870
 43.9944354,-79.4690943,2,Reuben Street (136),a,Reuben Street,9,5377402,92946136,Aurora,37870
-43.9944384,-79.4921731,2,Wellington Street West (662),a,Wellington Street West,79,5377250,630408662,Aurora,37870
 43.9944526,-79.4494091,2,Stone Road (189),a,Stone Road,37,5377238,328455189,Aurora,37870
 43.9944613,-79.4646352,2,Gurnett Street (279),a,Gurnett Street,9,5377224,91789279,Aurora,37870
 43.9944613,-79.4646352,2,Gurnett Street (280),a,Gurnett Street,9,5377224,91789280,Aurora,37870
 43.9944613,-79.4646352,2,Kennedy Street East (611),a,Kennedy Street East,10,5377225,91791611,Aurora,37870
-43.9944672,-79.4943,2,Bathurst Street (047),a,Bathurst Street,106,5377589,328456047,Aurora,37870
 43.9944804,-79.4048669,2,Vandorf Sideroad (688),a,Vandorf Sideroad,75,5377191,91652688,Aurora,37870
 43.9944922,-79.4048145,2,Vandorf Sideroad (689),a,Vandorf Sideroad,75,5377191,91652689,Aurora,37870
 43.9944971,-79.4424425,2,October Lane (119),a,October Lane,15,5377244,91872119,Aurora,37870
 43.9945081,-79.4507823,2,Deerglen Terrace (691),a,Deerglen Terrace,24,5377242,91862691,Aurora,37870
-43.9945319,-79.4823989,2,Timpson Drive (396),a,Timpson Drive,84,5377275,92121396,Aurora,37870
 43.9945413,-79.4622164,2,Kennedy Street East (065),a,Kennedy Street East,10,5377225,630409065,Aurora,37870
 43.9945441,-79.4439032,2,Primeau Drive (638),a,Primeau Drive,17,5377246,91882638,Aurora,37870
 43.9945586,-79.4045255,2,Vandorf Sideroad (691),a,Vandorf Sideroad,75,5377191,91652691,Aurora,37870
@@ -4366,10 +4272,8 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9945893,-79.4619845,2,Kennedy Street East (063),a,Kennedy Street East,10,5377225,630409063,Aurora,37870
 43.9946153,-79.4663453,2,Yonge Street (518),a,Yonge Street,267,5377116,490766518,Aurora,37870
 43.9946193,-79.4755463,2,Hillview Road (327),a,Hillview Road,5,5377473,579512327,Aurora,37870
-43.9946222,-79.4824216,2,Timpson Drive (399),a,Timpson Drive,84,5377275,92121399,Aurora,37870
 43.9946236,-79.4756154,2,Hillview Road (326),a,Hillview Road,5,5377473,579512326,Aurora,37870
 43.9946237,-79.4797093,2,Murray Drive (676),a,Murray Drive,111,5377469,579512676,Aurora,37870
-43.9946432,-79.4911292,2,Wellington Street West (374),a,Wellington Street West,79,5377250,91942374,Aurora,37870
 43.9946648,-79.4678531,2,Temperance Street (342),a,Temperance Street,39,5377307,355881342,Aurora,37870
 43.9946697,-79.4756877,2,Hillview Road (325),a,Hillview Road,5,5377473,579512325,Aurora,37870
 43.994707,-79.4678651,2,Temperance Street (809),a,Temperance Street,39,5377307,92352809,Aurora,37870
@@ -4377,25 +4281,17 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.994707,-79.4678651,2,Reuben Street (137),a,Reuben Street,9,5377402,92946137,Aurora,37870
 43.994707,-79.4678651,2,Reuben Street (138),a,Reuben Street,9,5377402,92946138,Aurora,37870
 43.9947143,-79.4781353,2,Milestone Crescent (126),a,Milestone Crescent,19,5377292,92238126,Aurora,37870
-43.9947216,-79.482444,2,Timpson Drive (401),a,Timpson Drive,84,5377275,92121401,Aurora,37870
 43.994748,-79.4548811,2,Cousins Drive East (165),a,Cousins Drive East,4,5377214,91739165,Aurora,37870
 43.9947847,-79.4495668,2,Stone Road (188),a,Stone Road,37,5377238,328455188,Aurora,37870
 43.9947895,-79.4717619,2,George Street (906),a,George Street,43,5377312,92391906,Aurora,37870
 43.9947978,-79.4678891,2,Temperance Street (344),a,Temperance Street,39,5377307,355881344,Aurora,37870
-43.9948029,-79.4824668,2,Timpson Drive (404),a,Timpson Drive,84,5377275,92121404,Aurora,37870
-43.9948119,-79.4902977,2,Wellington Street West (495),a,Wellington Street West,79,5377250,328455495,Aurora,37870
-43.9948393,-79.4831768,2,Dinsmore Terrace (537),a,Dinsmore Terrace,2,5377398,92927537,Aurora,37870
 43.9948432,-79.403288,2,Vandorf Sideroad (693),a,Vandorf Sideroad,75,5377191,91652693,Aurora,37870
 43.9948659,-79.4425906,2,October Lane (120),a,October Lane,15,5377244,91872120,Aurora,37870
-43.9948662,-79.4824902,2,Timpson Drive (406),a,Timpson Drive,84,5377275,92121406,Aurora,37870
 43.9948696,-79.4509414,2,Deerglen Terrace (690),a,Deerglen Terrace,24,5377242,91862690,Aurora,37870
 43.9948835,-79.4743208,2,Hillview Road (112),a,Hillview Road,5,5377473,93340112,Aurora,37870
 43.9948928,-79.4153528,2,Leslie Street (628),a,Leslie Street,225,5377572,93977628,Aurora,37870
 43.9948954,-79.4496194,2,Stone Road (272),a,Stone Road,37,5377238,91850272,Aurora,37870
 43.9949258,-79.4541115,2,Cousins Drive East (164),a,Cousins Drive East,4,5377214,91739164,Aurora,37870
-43.9949294,-79.482501,2,Timpson Drive (408),a,Timpson Drive,84,5377275,92121408,Aurora,37870
-43.9949294,-79.482501,2,Timpson Drive (462),a,Timpson Drive,84,5377275,92121462,Aurora,37870
-43.9949294,-79.482501,2,Dinsmore Terrace (541),a,Dinsmore Terrace,2,5377398,92927541,Aurora,37870
 43.9949761,-79.4666151,2,Reuben Street (343),a,Reuben Street,9,5377402,355881343,Aurora,37870
 43.9949793,-79.4647754,2,Gurnett Street (281),a,Gurnett Street,9,5377224,91789281,Aurora,37870
 43.9949793,-79.4647754,2,Connaught Avenue (640),a,Connaught Avenue,6,5377228,91804640,Aurora,37870
@@ -4415,17 +4311,14 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9951497,-79.4679784,2,Temperance Street (812),a,Temperance Street,39,5377307,92352812,Aurora,37870
 43.995171,-79.4154091,2,Leslie Street (627),a,Leslie Street,225,5377572,93977627,Aurora,37870
 43.9951868,-79.4510789,2,Deerglen Terrace (689),a,Deerglen Terrace,24,5377242,91862689,Aurora,37870
-43.9952099,-79.4826061,2,Timpson Drive (465),a,Timpson Drive,84,5377275,92121465,Aurora,37870
 43.995229,-79.4782502,2,Milestone Crescent (196),a,Milestone Crescent,19,5377292,334957196,Aurora,37870
 43.99523,-79.4443096,2,Primeau Drive (636),a,Primeau Drive,17,5377246,91882636,Aurora,37870
 43.9952327,-79.4015937,2,Vandorf Sideroad (721),a,Vandorf Sideroad,75,5377191,91652721,Aurora,37870
 43.9952416,-79.4798851,2,Milestone Crescent (630),a,Milestone Crescent,19,5377292,579512630,Aurora,37870
 43.9952416,-79.4798851,2,Murray Drive (678),a,Murray Drive,111,5377469,579512678,Aurora,37870
-43.9952552,-79.4826299,2,Timpson Drive (468),a,Timpson Drive,84,5377275,92121468,Aurora,37870
 43.9952797,-79.4497827,2,Stone Road (270),a,Stone Road,37,5377238,91850270,Aurora,37870
 43.9952851,-79.4679999,2,Temperance Street (813),a,Temperance Street,39,5377307,92352813,Aurora,37870
 43.9952854,-79.4795525,2,Milestone Crescent (631),a,Milestone Crescent,19,5377292,579512631,Aurora,37870
-43.9953463,-79.4873479,2,Wellington Street West (305),a,Wellington Street West,79,5377250,91942305,Aurora,37870
 43.9953566,-79.4010548,2,Vandorf Sideroad (722),a,Vandorf Sideroad,75,5377191,91652722,Aurora,37870
 43.9953586,-79.4792177,2,Milestone Crescent (628),a,Milestone Crescent,19,5377292,579512628,Aurora,37870
 43.9953586,-79.4792177,2,Milestone Crescent (632),a,Milestone Crescent,19,5377292,579512632,Aurora,37870
@@ -4434,19 +4327,11 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9953735,-79.4719137,2,George Street (900),a,George Street,43,5377312,92391900,Aurora,37870
 43.9953735,-79.4719137,2,George Street (907),a,George Street,43,5377312,92391907,Aurora,37870
 43.9953735,-79.4719137,2,Hillview Road (114),a,Hillview Road,5,5377473,93340114,Aurora,37870
-43.9953841,-79.4874767,2,Wellington Street West (303),a,Wellington Street West,79,5377250,91942303,Aurora,37870
-43.9953841,-79.4874767,2,Wellington Street West (365),a,Wellington Street West,79,5377250,91942365,Aurora,37870
-43.9953841,-79.4874767,2,Wellington Street West (398),a,Wellington Street West,79,5377250,91942398,Aurora,37870
 43.9953894,-79.4445952,2,Primeau Drive (635),a,Primeau Drive,17,5377246,91882635,Aurora,37870
 43.9954204,-79.4680213,2,Temperance Street (814),a,Temperance Street,39,5377307,92352814,Aurora,37870
-43.9954222,-79.4869869,2,Wellington Street West (491),a,Wellington Street West,79,5377250,328455491,Aurora,37870
 43.9954407,-79.4782975,2,Milestone Crescent (127),a,Milestone Crescent,19,5377292,92238127,Aurora,37870
 43.9954436,-79.4625126,2,Connaught Avenue (980),a,Connaught Avenue,6,5377228,630408980,Aurora,37870
-43.9954557,-79.4868278,2,Wellington Street West (306),a,Wellington Street West,79,5377250,91942306,Aurora,37870
-43.9954557,-79.4868278,2,Wellington Street West (308),a,Wellington Street West,79,5377250,91942308,Aurora,37870
-43.9954557,-79.4868278,2,McLeod Drive (703),a,McLeod Drive,30,5377299,92306703,Aurora,37870
 43.9954559,-79.4431153,2,October Lane (121),a,October Lane,15,5377244,91872121,Aurora,37870
-43.995458,-79.4873939,2,Wellington Street West (396),a,Wellington Street West,79,5377250,91942396,Aurora,37870
 43.995459,-79.4665582,2,Yonge Street (517),a,Yonge Street,267,5377116,490766517,Aurora,37870
 43.9954598,-79.4154686,2,Leslie Street (625),a,Leslie Street,225,5377572,93977625,Aurora,37870
 43.9954648,-79.4624091,2,Connaught Avenue (638),a,Connaught Avenue,6,5377228,91804638,Aurora,37870
@@ -4457,91 +4342,45 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9954695,-79.4578459,2,Industrial Parkway South (016),a,Industrial Parkway South,129,5377248,91901016,Aurora,37870
 43.9954812,-79.4415734,2,Bayview Avenue (705),a,Bayview Avenue,270,5377249,507594705,Aurora,37870
 43.9954812,-79.4415734,2,Bayview Avenue (710),a,Bayview Avenue,270,5377249,507594710,Aurora,37870
-43.9954868,-79.4866559,2,Wellington Street West (493),a,Wellington Street West,79,5377250,328455493,Aurora,37870
 43.9954903,-79.4622911,2,Connaught Avenue (979),a,Connaught Avenue,6,5377228,630408979,Aurora,37870
 43.9955089,-79.4780089,2,Milestone Crescent (118),a,Milestone Crescent,19,5377292,92238118,Aurora,37870
 43.995509,-79.4780214,2,Milestone Crescent (117),a,Milestone Crescent,19,5377292,92238117,Aurora,37870
 43.9955107,-79.4003847,2,Vandorf Sideroad (723),a,Vandorf Sideroad,75,5377191,91652723,Aurora,37870
-43.9955364,-79.4870275,2,Wellington Street West (498),a,Wellington Street West,79,5377250,328455498,Aurora,37870
 43.9955376,-79.4649065,2,Gurnett Street (348),a,Gurnett Street,9,5377224,436125348,Aurora,37870
 43.9955464,-79.4680181,2,Temperance Street (815),a,Temperance Street,39,5377307,92352815,Aurora,37870
-43.9955685,-79.4868637,2,Wellington Street West (391),a,Wellington Street West,79,5377250,91942391,Aurora,37870
-43.9955685,-79.4868637,2,Wellington Street West (394),a,Wellington Street West,79,5377250,91942394,Aurora,37870
-43.9955685,-79.4868637,2,McLeod Drive (699),a,McLeod Drive,30,5377299,92306699,Aurora,37870
-43.9955685,-79.4868637,2,McLeod Drive (704),a,McLeod Drive,30,5377299,92306704,Aurora,37870
-43.9955735,-79.4923872,2,Marksbury Court (629),a,Marksbury Court,12,5377354,92649629,Aurora,37870
-43.9955736,-79.4828712,2,Timpson Drive (469),a,Timpson Drive,84,5377275,92121469,Aurora,37870
-43.995575,-79.4861685,2,Wellington Street West (310),a,Wellington Street West,79,5377250,91942310,Aurora,37870
 43.9955772,-79.4453343,2,Primeau Drive (632),a,Primeau Drive,17,5377246,91882632,Aurora,37870
-43.9955854,-79.4919254,2,Marksbury Court (630),a,Marksbury Court,12,5377354,92649630,Aurora,37870
-43.9956014,-79.4866888,2,Wellington Street West (496),a,Wellington Street West,79,5377250,328455496,Aurora,37870
-43.9956083,-79.4916131,2,Marksbury Court (631),a,Marksbury Court,12,5377354,92649631,Aurora,37870
 43.9956193,-79.4155015,2,Leslie Street (623),a,Leslie Street,225,5377572,93977623,Aurora,37870
-43.9956214,-79.4912386,2,Marksbury Court (633),a,Marksbury Court,12,5377354,92649633,Aurora,37870
-43.9956235,-79.4914007,2,Marksbury Court (632),a,Marksbury Court,12,5377354,92649632,Aurora,37870
 43.9956357,-79.4679659,2,Temperance Street (816),a,Temperance Street,39,5377307,92352816,Aurora,37870
-43.9956384,-79.4911633,2,Marksbury Court (634),a,Marksbury Court,12,5377354,92649634,Aurora,37870
-43.9956393,-79.4868812,2,McLeod Drive (284),a,McLeod Drive,30,5377299,328455284,Aurora,37870
-43.9956467,-79.4911132,2,Marksbury Court (635),a,Marksbury Court,12,5377354,92649635,Aurora,37870
-43.9956509,-79.4860778,2,Wellington Street West (313),a,Wellington Street West,79,5377250,91942313,Aurora,37870
-43.9956509,-79.4860778,2,Wellington Street West (385),a,Wellington Street West,79,5377250,91942385,Aurora,37870
-43.9956509,-79.4860778,2,Wellington Street West (406),a,Wellington Street West,79,5377250,91942406,Aurora,37870
 43.9956717,-79.4719933,2,George Street (901),a,George Street,43,5377312,92391901,Aurora,37870
-43.9956811,-79.4862234,2,Wellington Street West (389),a,Wellington Street West,79,5377250,91942389,Aurora,37870
 43.9956817,-79.4497785,2,Stone Road (268),a,Stone Road,37,5377238,91850268,Aurora,37870
-43.9956822,-79.4910749,2,Marksbury Court (636),a,Marksbury Court,12,5377354,92649636,Aurora,37870
 43.9956958,-79.4509996,2,Deerglen Terrace (687),a,Deerglen Terrace,24,5377242,91862687,Aurora,37870
-43.9956973,-79.4894906,2,Harmon Avenue (733),a,Harmon Avenue,15,5377397,92920733,Aurora,37870
-43.9957028,-79.4892286,2,Harmon Avenue (732),a,Harmon Avenue,15,5377397,92920732,Aurora,37870
-43.9957078,-79.4896026,2,Harmon Avenue (734),a,Harmon Avenue,15,5377397,92920734,Aurora,37870
-43.995709,-79.4890164,2,Harmon Avenue (731),a,Harmon Avenue,15,5377397,92920731,Aurora,37870
 43.9957178,-79.4800403,2,Murray Drive (639),a,Murray Drive,111,5377469,93311639,Aurora,37870
-43.9957244,-79.4888164,2,Harmon Avenue (730),a,Harmon Avenue,15,5377397,92920730,Aurora,37870
 43.9957249,-79.4679012,2,Temperance Street (817),a,Temperance Street,39,5377307,92352817,Aurora,37870
-43.9957279,-79.4897642,2,Harmon Avenue (735),a,Harmon Avenue,15,5377397,92920735,Aurora,37870
-43.9957335,-79.4935929,2,Wellington Heights Court (508),a,Wellington Heights Court,7,5377305,92344508,Aurora,37870
-43.9957361,-79.4910611,2,Marksbury Court (637),a,Marksbury Court,12,5377354,92649637,Aurora,37870
-43.9957554,-79.4830038,2,Timpson Drive (471),a,Timpson Drive,84,5377275,92121471,Aurora,37870
-43.9957836,-79.4898875,2,Harmon Avenue (736),a,Harmon Avenue,15,5377397,92920736,Aurora,37870
 43.9958057,-79.4678867,2,Temperance Street (818),a,Temperance Street,39,5377307,92352818,Aurora,37870
-43.9958532,-79.4910706,2,Marksbury Court (638),a,Marksbury Court,12,5377354,92649638,Aurora,37870
-43.9958569,-79.4899854,2,Harmon Avenue (737),a,Harmon Avenue,15,5377397,92920737,Aurora,37870
-43.9958736,-79.4830881,2,Timpson Drive (476),a,Timpson Drive,84,5377275,92121476,Aurora,37870
-43.9958745,-79.4879147,2,Harmon Avenue (729),a,Harmon Avenue,15,5377397,92920729,Aurora,37870
 43.9958832,-79.4464457,2,Primeau Drive (631),a,Primeau Drive,17,5377246,91882631,Aurora,37870
 43.9958849,-79.4155611,2,Leslie Street (621),a,Leslie Street,225,5377572,93977621,Aurora,37870
 43.9958946,-79.4464873,2,Primeau Drive (628),a,Primeau Drive,17,5377246,91882628,Aurora,37870
 43.9958959,-79.4678968,2,Temperance Street (819),a,Temperance Street,39,5377307,92352819,Aurora,37870
 43.9959231,-79.4602916,2,Connaught Avenue (637),a,Connaught Avenue,6,5377228,91804637,Aurora,37870
 43.9959332,-79.4579229,2,Industrial Parkway South (015),a,Industrial Parkway South,129,5377248,91901015,Aurora,37870
-43.9959389,-79.4900582,2,Harmon Avenue (738),a,Harmon Avenue,15,5377397,92920738,Aurora,37870
 43.9959598,-79.4601455,2,Connaught Avenue (636),a,Connaught Avenue,6,5377228,91804636,Aurora,37870
 43.9959598,-79.4601455,2,Edward Street (118),a,Edward Street,56,5377247,91888118,Aurora,37870
 43.9959922,-79.4468417,2,Primeau Drive (626),a,Primeau Drive,17,5377246,91882626,Aurora,37870
 43.9959952,-79.4679192,2,Temperance Street (820),a,Temperance Street,39,5377307,92352820,Aurora,37870
 43.9959968,-79.4666909,2,Yonge Street (100),a,Yonge Street,267,5377116,478504100,Aurora,37870
-43.9960027,-79.4872132,2,Harmon Avenue (728),a,Harmon Avenue,15,5377397,92920728,Aurora,37870
 43.9960117,-79.4495681,2,Stone Road (267),a,Stone Road,37,5377238,91850267,Aurora,37870
-43.9960167,-79.4843077,2,Wellington Street West (400),a,Wellington Street West,79,5377250,91942400,Aurora,37870
-43.9960167,-79.4843077,2,Wellington Street West (404),a,Wellington Street West,79,5377250,91942404,Aurora,37870
 43.996037,-79.475077,2,Tyler Street (563),a,Tyler Street,20,5377358,92683563,Aurora,37870
 43.996038,-79.4751518,2,Tyler Street (564),a,Tyler Street,20,5377358,92683564,Aurora,37870
-43.9960412,-79.4869849,2,McLeod Drive (700),a,McLeod Drive,30,5377299,92306700,Aurora,37870
-43.9960412,-79.4869849,2,McLeod Drive (701),a,McLeod Drive,30,5377299,92306701,Aurora,37870
-43.9960412,-79.4869849,2,Harmon Avenue (727),a,Harmon Avenue,15,5377397,92920727,Aurora,37870
 43.996045,-79.475002,2,Tyler Street (562),a,Tyler Street,20,5377358,92683562,Aurora,37870
 43.9960488,-79.4639945,2,Harrison Avenue (028),a,Harrison Avenue,14,5377227,91799028,Aurora,37870
 43.9960515,-79.4508896,2,Deerglen Terrace (686),a,Deerglen Terrace,24,5377242,91862686,Aurora,37870
 43.9960547,-79.4641318,2,Harrison Avenue (027),a,Harrison Avenue,14,5377227,91799027,Aurora,37870
 43.9960563,-79.4751763,2,Tyler Street (565),a,Tyler Street,20,5377358,92683565,Aurora,37870
 43.9960636,-79.4471787,2,Primeau Drive (625),a,Primeau Drive,17,5377246,91882625,Aurora,37870
-43.9960654,-79.4900924,2,Harmon Avenue (739),a,Harmon Avenue,15,5377397,92920739,Aurora,37870
-43.9960708,-79.4831968,2,Timpson Drive (477),a,Timpson Drive,84,5377275,92121477,Aurora,37870
 43.9960719,-79.3980249,2,Vandorf Sideroad (726),a,Vandorf Sideroad,75,5377191,91652726,Aurora,37870
 43.9960745,-79.4751883,2,Tyler Street (566),a,Tyler Street,20,5377358,92683566,Aurora,37870
 43.9960961,-79.4751963,2,Tyler Street (567),a,Tyler Street,20,5377358,92683567,Aurora,37870
 43.9960961,-79.4751963,2,Harriman Road (681),a,Harriman Road,22,5377428,93107681,Aurora,37870
-43.9960985,-79.4832148,2,Timpson Drive (478),a,Timpson Drive,84,5377275,92121478,Aurora,37870
 43.9961037,-79.4679538,2,Temperance Street (821),a,Temperance Street,39,5377307,92352821,Aurora,37870
 43.9961094,-79.4650408,2,Gurnett Street (282),a,Gurnett Street,9,5377224,91789282,Aurora,37870
 43.9961308,-79.3977365,2,Vandorf Sideroad (727),a,Vandorf Sideroad,75,5377191,91652727,Aurora,37870
@@ -4555,10 +4394,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9962008,-79.47521,2,Harriman Road (683),a,Harriman Road,22,5377428,93107683,Aurora,37870
 43.9962151,-79.3973204,2,Vandorf Sideroad (728),a,Vandorf Sideroad,75,5377191,91652728,Aurora,37870
 43.9962152,-79.4742618,2,Tyler Street (561),a,Tyler Street,20,5377358,92683561,Aurora,37870
-43.9962275,-79.4833036,2,Wellington Street West (402),a,Wellington Street West,79,5377250,91942402,Aurora,37870
-43.9962275,-79.4833036,2,Wellington Street West (414),a,Wellington Street West,79,5377250,91942414,Aurora,37870
-43.9962275,-79.4833036,2,Timpson Drive (479),a,Timpson Drive,84,5377275,92121479,Aurora,37870
-43.9962275,-79.4833036,2,Hilldale Road (131),a,Hilldale Road,13,5377329,92491131,Aurora,37870
 43.996234,-79.4492869,2,Stone Road (266),a,Stone Road,37,5377238,91850266,Aurora,37870
 43.9962395,-79.3972048,2,Vandorf Sideroad (729),a,Vandorf Sideroad,75,5377191,91652729,Aurora,37870
 43.9962395,-79.3972048,2,Vandorf Sideroad (518),a,Vandorf Sideroad,75,5377191,630408518,Aurora,37870
@@ -4570,40 +4405,24 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9963141,-79.4626928,2,Harrison Avenue (029),a,Harrison Avenue,14,5377227,91799029,Aurora,37870
 43.9963141,-79.4626928,2,Wells Street (154),a,Wells Street,16,5377229,91807154,Aurora,37870
 43.996315,-79.4507276,2,Deerglen Terrace (685),a,Deerglen Terrace,24,5377242,91862685,Aurora,37870
-43.9963249,-79.4912292,2,Marksbury Court (639),a,Marksbury Court,12,5377354,92649639,Aurora,37870
 43.9963429,-79.4648122,2,Harrison Avenue (021),a,Harrison Avenue,14,5377227,91799021,Aurora,37870
 43.9963429,-79.4646549,2,Harrison Avenue (022),a,Harrison Avenue,14,5377227,91799022,Aurora,37870
 43.9963528,-79.4833411,2,Hilldale Road (253),a,Hilldale Road,13,5377329,328455253,Aurora,37870
-43.9963594,-79.490143,2,Harmon Avenue (740),a,Harmon Avenue,15,5377397,92920740,Aurora,37870
 43.9963607,-79.4648622,2,Harrison Avenue (020),a,Harrison Avenue,14,5377227,91799020,Aurora,37870
 43.9963648,-79.4506948,2,Deerglen Terrace (684),a,Deerglen Terrace,24,5377242,91862684,Aurora,37870
 43.996368,-79.4643052,2,Harrison Avenue (024),a,Harrison Avenue,14,5377227,91799024,Aurora,37870
 43.9963708,-79.4751308,2,Harriman Road (686),a,Harriman Road,22,5377428,93107686,Aurora,37870
-43.9963758,-79.4917807,2,Gilbank Drive (562),a,Gilbank Drive,28,5377308,92360562,Aurora,37870
 43.9963807,-79.4644243,2,Harrison Avenue (023),a,Harrison Avenue,14,5377227,91799023,Aurora,37870
 43.9963817,-79.447155,2,Primeau Drive (622),a,Primeau Drive,17,5377246,91882622,Aurora,37870
-43.9963856,-79.4918428,2,Gilbank Drive (563),a,Gilbank Drive,28,5377308,92360563,Aurora,37870
 43.9963863,-79.4649343,2,Victoria Street (572),a,Victoria Street,18,5377223,473355572,Aurora,37870
 43.9963863,-79.4649343,2,Gurnett Street (284),a,Gurnett Street,9,5377224,91789284,Aurora,37870
 43.9963863,-79.4649343,2,Harrison Avenue (019),a,Harrison Avenue,14,5377227,91799019,Aurora,37870
 43.9963969,-79.4833543,2,Hilldale Road (132),a,Hilldale Road,13,5377329,92491132,Aurora,37870
-43.9964049,-79.4912561,2,Gilbank Drive (561),a,Gilbank Drive,28,5377308,92360561,Aurora,37870
-43.9964049,-79.4912561,2,Gilbank Drive (567),a,Gilbank Drive,28,5377308,92360567,Aurora,37870
-43.9964049,-79.4912561,2,Marksbury Court (640),a,Marksbury Court,12,5377354,92649640,Aurora,37870
 43.9964193,-79.4801854,2,Murray Drive (587),a,Murray Drive,111,5377469,93311587,Aurora,37870
-43.9964313,-79.4918915,2,Gilbank Drive (564),a,Gilbank Drive,28,5377308,92360564,Aurora,37870
-43.9964415,-79.4906191,2,Gilbank Drive (569),a,Gilbank Drive,28,5377308,92360569,Aurora,37870
-43.9964428,-79.4907189,2,Gilbank Drive (568),a,Gilbank Drive,28,5377308,92360568,Aurora,37870
-43.9964444,-79.4901576,2,Gilbank Drive (534),a,Gilbank Drive,28,5377308,92360534,Aurora,37870
-43.9964444,-79.4901576,2,Gilbank Drive (570),a,Gilbank Drive,28,5377308,92360570,Aurora,37870
-43.9964444,-79.4901576,2,Harmon Avenue (741),a,Harmon Avenue,15,5377397,92920741,Aurora,37870
-43.9964577,-79.4891221,2,Gilbank Drive (537),a,Gilbank Drive,28,5377308,92360537,Aurora,37870
 43.9964598,-79.4750537,2,Harriman Road (687),a,Harriman Road,22,5377428,93107687,Aurora,37870
 43.9964653,-79.4448843,2,Fife Road (490),a,Fife Road,9,5377245,91875490,Aurora,37870
-43.9964729,-79.4889097,2,Gilbank Drive (540),a,Gilbank Drive,28,5377308,92360540,Aurora,37870
 43.9965006,-79.4445172,2,Fife Road (493),a,Fife Road,9,5377245,91875493,Aurora,37870
 43.9965063,-79.4451524,2,Fife Road (488),a,Fife Road,9,5377245,91875488,Aurora,37870
-43.9965126,-79.4919144,2,Gilbank Drive (565),a,Gilbank Drive,28,5377308,92360565,Aurora,37870
 43.9965368,-79.4818699,2,Wellington Street West (410),a,Wellington Street West,79,5377250,91942410,Aurora,37870
 43.9965368,-79.4818699,2,Senator Court (690),a,Senator Court,14,5377344,92589690,Aurora,37870
 43.9965403,-79.4750142,2,Harriman Road (688),a,Harriman Road,22,5377428,93107688,Aurora,37870
@@ -4624,7 +4443,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9966453,-79.4441544,2,Fife Road (494),a,Fife Road,9,5377245,91875494,Aurora,37870
 43.9966498,-79.4721648,2,Tyler Street (639),a,Tyler Street,20,5377358,630408639,Aurora,37870
 43.9966742,-79.4749235,2,Harriman Road (689),a,Harriman Road,22,5377428,93107689,Aurora,37870
-43.996686,-79.4934566,2,Wellington Heights Court (510),a,Wellington Heights Court,7,5377305,92344510,Aurora,37870
 43.9966922,-79.4819418,2,Senator Court (691),a,Senator Court,14,5377344,92589691,Aurora,37870
 43.996694,-79.4814942,2,Wellington Street West (329),a,Wellington Street West,79,5377250,91942329,Aurora,37870
 43.9967205,-79.4459525,2,Fife Road (485),a,Fife Road,9,5377245,91875485,Aurora,37870
@@ -4638,14 +4456,8 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9967374,-79.4484677,2,Stone Road (265),a,Stone Road,37,5377238,91850265,Aurora,37870
 43.9967374,-79.4484677,2,Clift Road (757),a,Clift Road,4,5377241,91858757,Aurora,37870
 43.996739,-79.4666851,2,Church Street (582),a,Church Street,8,5377232,91828582,Aurora,37870
-43.9967491,-79.4873561,2,Gilbank Drive (542),a,Gilbank Drive,28,5377308,92360542,Aurora,37870
 43.9967527,-79.4680978,2,Temperance Street (942),a,Temperance Street,39,5377307,630408942,Aurora,37870
 43.9967713,-79.4502798,2,Deerglen Terrace (679),a,Deerglen Terrace,24,5377242,91862679,Aurora,37870
-43.9967764,-79.4872028,2,McLeod Drive (675),a,McLeod Drive,30,5377299,92306675,Aurora,37870
-43.9967764,-79.4872028,2,McLeod Drive (702),a,McLeod Drive,30,5377299,92306702,Aurora,37870
-43.9967764,-79.4872028,2,Gilbank Drive (544),a,Gilbank Drive,28,5377308,92360544,Aurora,37870
-43.9967764,-79.4872028,2,Lacey Court (305),a,Lacey Court,9,5377458,93256305,Aurora,37870
-43.996791,-79.4870913,2,Lacey Court (306),a,Lacey Court,9,5377458,93256306,Aurora,37870
 43.9967942,-79.4606044,2,Harrison Avenue (030),a,Harrison Avenue,14,5377227,91799030,Aurora,37870
 43.9967977,-79.4804449,2,Wellington Street West (360),a,Wellington Street West,79,5377250,91942360,Aurora,37870
 43.9967992,-79.4748454,2,Harriman Road (690),a,Harriman Road,22,5377428,93107690,Aurora,37870
@@ -4663,43 +4475,27 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9968774,-79.446772,2,Primeau Drive (096),a,Primeau Drive,17,5377246,478504096,Aurora,37870
 43.9968816,-79.4659925,2,Church Street (183),a,Church Street,8,5377232,328455183,Aurora,37870
 43.9968821,-79.4800877,2,Wellington Street West (340),a,Wellington Street West,79,5377250,91942340,Aurora,37870
-43.9968891,-79.4863424,2,Lacey Court (307),a,Lacey Court,9,5377458,93256307,Aurora,37870
 43.9968935,-79.4802782,2,McDonald Drive (911),a,McDonald Drive,21,5377274,92107911,Aurora,37870
 43.9968935,-79.4802782,2,Murray Drive (585),a,Murray Drive,111,5377469,93311585,Aurora,37870
 43.996897,-79.464947,2,Victoria Street (569),a,Victoria Street,18,5377223,473355569,Aurora,37870
 43.996897,-79.464947,2,Metcalfe Street (270),a,Metcalfe Street,9,5377231,91823270,Aurora,37870
-43.9969061,-79.4862671,2,Lacey Court (308),a,Lacey Court,9,5377458,93256308,Aurora,37870
 43.9969099,-79.4804566,2,Wellington Street West (326),a,Wellington Street West,79,5377250,91942326,Aurora,37870
 43.996916,-79.4582618,2,Industrial Parkway South (012),a,Industrial Parkway South,129,5377248,91901012,Aurora,37870
 43.9969242,-79.4747674,2,Harriman Road (691),a,Harriman Road,22,5377428,93107691,Aurora,37870
 43.9969324,-79.4681394,2,Temperance Street (943),a,Temperance Street,39,5377307,630408943,Aurora,37870
 43.9969334,-79.465741,2,Church Street (182),a,Church Street,8,5377232,328455182,Aurora,37870
 43.9969352,-79.4708758,2,Tyler Street (558),a,Tyler Street,20,5377358,92683558,Aurora,37870
-43.9969355,-79.4925772,2,Bayfair Road (019),a,Bayfair Road,6,5377421,93053019,Aurora,37870
 43.9969407,-79.4467231,2,Fife Road (484),a,Fife Road,9,5377245,91875484,Aurora,37870
 43.9969407,-79.4467231,2,Primeau Drive (619),a,Primeau Drive,17,5377246,91882619,Aurora,37870
 43.9969484,-79.480281,2,Wellington Street West (321),a,Wellington Street West,79,5377250,91942321,Aurora,37870
 43.9969484,-79.480281,2,Wellington Street West (323),a,Wellington Street West,79,5377250,91942323,Aurora,37870
 43.9969484,-79.480281,2,McDonald Drive (912),a,McDonald Drive,21,5377274,92107912,Aurora,37870
 43.9969484,-79.480281,2,McDonald Drive (916),a,McDonald Drive,21,5377274,92107916,Aurora,37870
-43.9969503,-79.4862036,2,Lacey Court (309),a,Lacey Court,9,5377458,93256309,Aurora,37870
-43.9969589,-79.4923022,2,Bayfair Road (018),a,Bayfair Road,6,5377421,93053018,Aurora,37870
-43.9969709,-79.4922265,2,Bayfair Road (017),a,Bayfair Road,6,5377421,93053017,Aurora,37870
-43.9969859,-79.4861778,2,Lacey Court (310),a,Lacey Court,9,5377458,93256310,Aurora,37870
 43.9969901,-79.4801127,2,Wellington Street West (319),a,Wellington Street West,79,5377250,91942319,Aurora,37870
-43.9970004,-79.4920393,2,Gilbank Drive (547),a,Gilbank Drive,28,5377308,92360547,Aurora,37870
-43.9970004,-79.4920393,2,Gilbank Drive (566),a,Gilbank Drive,28,5377308,92360566,Aurora,37870
-43.9970004,-79.4920393,2,Bayfair Road (016),a,Bayfair Road,6,5377421,93053016,Aurora,37870
-43.9970054,-79.4932328,2,Bayfair Road (020),a,Bayfair Road,6,5377421,93053020,Aurora,37870
 43.9970132,-79.4746903,2,Harriman Road (692),a,Harriman Road,22,5377428,93107692,Aurora,37870
-43.9970177,-79.4933484,2,Wellington Heights Court (497),a,Wellington Heights Court,7,5377305,92344497,Aurora,37870
-43.9970177,-79.4933484,2,Wellington Heights Court (511),a,Wellington Heights Court,7,5377305,92344511,Aurora,37870
-43.9970177,-79.4933484,2,Bayfair Road (021),a,Bayfair Road,6,5377421,93053021,Aurora,37870
-43.9970306,-79.4861517,2,Lacey Court (311),a,Lacey Court,9,5377458,93256311,Aurora,37870
 43.9970415,-79.480299,2,McDonald Drive (917),a,McDonald Drive,21,5377274,92107917,Aurora,37870
 43.9970509,-79.4602575,2,Edward Street (121),a,Edward Street,56,5377247,91888121,Aurora,37870
 43.9970594,-79.4651294,2,Church Street (581),a,Church Street,8,5377232,91828581,Aurora,37870
-43.9970663,-79.4861258,2,Lacey Court (312),a,Lacey Court,9,5377458,93256312,Aurora,37870
 43.997068,-79.4650915,2,Church Street (181),a,Church Street,8,5377232,328455181,Aurora,37870
 43.997081,-79.4681738,2,Temperance Street (944),a,Temperance Street,39,5377307,630408944,Aurora,37870
 43.997085,-79.4649969,2,Victoria Street (133),a,Victoria Street,18,5377223,91785133,Aurora,37870
@@ -4718,39 +4514,28 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9971833,-79.4789176,2,Wellington Street West (609),a,Wellington Street West,79,5377250,473355609,Aurora,37870
 43.9971833,-79.4789176,2,Wellington Street West (610),a,Wellington Street West,79,5377250,473355610,Aurora,37870
 43.9971833,-79.4789176,2,Wellington Street West (615),a,Wellington Street West,79,5377250,473355615,Aurora,37870
-43.9971979,-79.4933563,2,Wellington Heights Court (500),a,Wellington Heights Court,7,5377305,92344500,Aurora,37870
-43.9972016,-79.4902257,2,Murdock Avenue (217),a,Murdock Avenue,15,5377406,92966217,Aurora,37870
 43.9972037,-79.4790755,2,Wellington Street West (317),a,Wellington Street West,79,5377250,91942317,Aurora,37870
-43.9972061,-79.4892029,2,Murdock Avenue (216),a,Murdock Avenue,15,5377406,92966216,Aurora,37870
 43.9972151,-79.472377,2,George Street (938),a,George Street,43,5377312,630408938,Aurora,37870
-43.9972209,-79.490325,2,Murdock Avenue (218),a,Murdock Avenue,15,5377406,92966218,Aurora,37870
-43.9972221,-79.4890528,2,Murdock Avenue (215),a,Murdock Avenue,15,5377406,92966215,Aurora,37870
 43.9972228,-79.4699592,2,Mill Street (378),a,Mill Street,17,5377459,328455378,Aurora,37870
 43.9972479,-79.4583032,2,Industrial Parkway South (011),a,Industrial Parkway South,129,5377248,91901011,Aurora,37870
 43.9972544,-79.4745469,2,Harriman Road (694),a,Harriman Road,22,5377428,93107694,Aurora,37870
-43.9972577,-79.4903864,2,Murdock Avenue (219),a,Murdock Avenue,15,5377406,92966219,Aurora,37870
 43.9972695,-79.4822047,2,Senator Court (693),a,Senator Court,14,5377344,92589693,Aurora,37870
 43.997271,-79.4602914,2,Edward Street (122),a,Edward Street,56,5377247,91888122,Aurora,37870
 43.9972742,-79.4825316,2,Senator Court (699),a,Senator Court,14,5377344,92589699,Aurora,37870
 43.9972742,-79.482432,2,Senator Court (701),a,Senator Court,14,5377344,92589701,Aurora,37870
 43.997305,-79.4803701,2,McDonald Drive (918),a,McDonald Drive,21,5377274,92107918,Aurora,37870
-43.997306,-79.4885892,2,Murdock Avenue (214),a,Murdock Avenue,15,5377406,92966214,Aurora,37870
 43.9973066,-79.4723879,2,George Street (864),a,George Street,43,5377312,92391864,Aurora,37870
 43.997307,-79.4823616,2,Senator Court (703),a,Senator Court,14,5377344,92589703,Aurora,37870
-43.997321,-79.4904098,2,Murdock Avenue (220),a,Murdock Avenue,15,5377406,92966220,Aurora,37870
-43.9973227,-79.488489,2,Murdock Avenue (213),a,Murdock Avenue,15,5377406,92966213,Aurora,37870
 43.9973243,-79.4592389,2,Berczy Street (374),a,Berczy Street,10,5377226,661630374,Aurora,37870
 43.9973247,-79.4690324,2,Tyler Street (555),a,Tyler Street,20,5377358,92683555,Aurora,37870
 43.9973279,-79.4447156,2,October Lane (124),a,October Lane,15,5377244,91872124,Aurora,37870
 43.9973303,-79.4630436,2,Wells Street (158),a,Wells Street,16,5377229,91807158,Aurora,37870
 43.9973303,-79.4630436,2,Metcalfe Street (271),a,Metcalfe Street,9,5377231,91823271,Aurora,37870
 43.9973311,-79.484373,2,Kenlea Court (960),a,Kenlea Court,8,5377319,92432960,Aurora,37870
-43.997343,-79.4873036,2,McLeod Drive (676),a,McLeod Drive,30,5377299,92306676,Aurora,37870
 43.9973435,-79.4472017,2,Fife Road (095),a,Fife Road,9,5377245,478504095,Aurora,37870
 43.9973458,-79.482605,2,Senator Court (698),a,Senator Court,14,5377344,92589698,Aurora,37870
 43.9973469,-79.4700172,2,Mill Street (392),a,Mill Street,17,5377459,93260392,Aurora,37870
 43.997347,-79.4842105,2,Kenlea Court (961),a,Kenlea Court,8,5377319,92432961,Aurora,37870
-43.9973492,-79.4884509,2,Murdock Avenue (212),a,Murdock Avenue,15,5377406,92966212,Aurora,37870
 43.9973506,-79.4844847,2,Kenlea Court (959),a,Kenlea Court,8,5377319,92432959,Aurora,37870
 43.9973582,-79.4823393,2,Senator Court (694),a,Senator Court,14,5377344,92589694,Aurora,37870
 43.9973582,-79.4823393,2,Senator Court (717),a,Senator Court,14,5377344,579512717,Aurora,37870
@@ -4762,7 +4547,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9973882,-79.4744562,2,Harriman Road (695),a,Harriman Road,22,5377428,93107695,Aurora,37870
 43.9973914,-79.4809299,2,Bell Drive (250),a,Bell Drive,5,5377389,92880250,Aurora,37870
 43.9973964,-79.48386,2,Kenlea Court (963),a,Kenlea Court,8,5377319,92432963,Aurora,37870
-43.9974023,-79.4883872,2,Murdock Avenue (211),a,Murdock Avenue,15,5377406,92966211,Aurora,37870
 43.9974084,-79.4837347,2,Kenlea Court (661),a,Kenlea Court,8,5377319,630408661,Aurora,37870
 43.9974153,-79.4846078,2,Kenlea Court (958),a,Kenlea Court,8,5377319,92432958,Aurora,37870
 43.99742,-79.4448699,2,October Lane (125),a,October Lane,15,5377244,91872125,Aurora,37870
@@ -4779,14 +4563,11 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9974572,-79.4492806,2,Clift Road (758),a,Clift Road,4,5377241,91858758,Aurora,37870
 43.9974572,-79.4492806,2,Deerglen Terrace (674),a,Deerglen Terrace,24,5377242,91862674,Aurora,37870
 43.9974699,-79.4806014,2,Bell Drive (254),a,Bell Drive,5,5377389,92880254,Aurora,37870
-43.997474,-79.4883605,2,Murdock Avenue (210),a,Murdock Avenue,15,5377406,92966210,Aurora,37870
 43.9974778,-79.4824897,2,Senator Court (696),a,Senator Court,14,5377344,92589696,Aurora,37870
-43.9974813,-79.4861901,2,Lacey Court (313),a,Lacey Court,9,5377458,93256313,Aurora,37870
 43.9974855,-79.4682675,2,Temperance Street (794),a,Temperance Street,39,5377307,92352794,Aurora,37870
 43.9974855,-79.4682675,2,Temperance Street (823),a,Temperance Street,39,5377307,92352823,Aurora,37870
 43.9974855,-79.4682675,2,Tyler Street (551),a,Tyler Street,20,5377358,92683551,Aurora,37870
 43.9974855,-79.4682675,2,Tyler Street (556),a,Tyler Street,20,5377358,92683556,Aurora,37870
-43.997488,-79.4873748,2,McLeod Drive (677),a,McLeod Drive,30,5377299,92306677,Aurora,37870
 43.9974884,-79.4804993,2,Bell Drive (306),a,Bell Drive,5,5377389,328455306,Aurora,37870
 43.9975037,-79.4804149,2,McDonald Drive (919),a,McDonald Drive,21,5377274,92107919,Aurora,37870
 43.9975037,-79.4804149,2,Bell Drive (255),a,Bell Drive,5,5377389,92880255,Aurora,37870
@@ -4797,14 +4578,11 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9975184,-79.4803435,2,James Henry Drive (373),a,James Henry Drive,35,5377395,328455373,Aurora,37870
 43.9975251,-79.480311,2,James Henry Drive (631),a,James Henry Drive,35,5377395,92908631,Aurora,37870
 43.9975311,-79.465108,2,Victoria Street (977),a,Victoria Street,18,5377223,630408977,Aurora,37870
-43.9975424,-79.4921752,2,Gilbank Drive (549),a,Gilbank Drive,28,5377308,92360549,Aurora,37870
 43.9975715,-79.4582484,2,Industrial Parkway South (010),a,Industrial Parkway South,129,5377248,91901010,Aurora,37870
 43.9975932,-79.4677601,2,Tyler Street (889),a,Tyler Street,20,5377358,653915889,Aurora,37870
-43.9976061,-79.4874591,2,McLeod Drive (678),a,McLeod Drive,30,5377299,92306678,Aurora,37870
 43.9976074,-79.478741,2,Egan Crescent (653),a,Egan Crescent,13,5377418,93037653,Aurora,37870
 43.9976136,-79.4724549,2,George Street (865),a,George Street,43,5377312,92391865,Aurora,37870
 43.9976158,-79.4786909,2,Egan Crescent (654),a,Egan Crescent,13,5377418,93037654,Aurora,37870
-43.9976238,-79.4921981,2,Gilbank Drive (551),a,Gilbank Drive,28,5377308,92360551,Aurora,37870
 43.9976264,-79.4788154,2,Egan Crescent (652),a,Egan Crescent,13,5377418,93037652,Aurora,37870
 43.9976381,-79.4742876,2,Harriman Road (697),a,Harriman Road,22,5377428,93107697,Aurora,37870
 43.9976387,-79.479853,2,James Henry Drive (633),a,James Henry Drive,35,5377395,92908633,Aurora,37870
@@ -4815,11 +4593,9 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9976829,-79.4796745,2,James Henry Drive (609),a,James Henry Drive,35,5377395,92908609,Aurora,37870
 43.9976829,-79.4796745,2,James Henry Drive (634),a,James Henry Drive,35,5377395,92908634,Aurora,37870
 43.9976848,-79.4613815,2,Metcalfe Street (272),a,Metcalfe Street,9,5377231,91823272,Aurora,37870
-43.9976869,-79.492209,2,Gilbank Drive (554),a,Gilbank Drive,28,5377308,92360554,Aurora,37870
 43.9976905,-79.467302,2,Tyler Street (552),a,Tyler Street,20,5377358,92683552,Aurora,37870
 43.9976992,-79.4701079,2,Mill Street (395),a,Mill Street,17,5377459,93260395,Aurora,37870
 43.9977011,-79.4783395,2,Egan Crescent (655),a,Egan Crescent,13,5377418,93037655,Aurora,37870
-43.9977066,-79.4875688,2,McLeod Drive (679),a,McLeod Drive,30,5377299,92306679,Aurora,37870
 43.9977115,-79.4672029,2,Tyler Street (270),a,Tyler Street,20,5377358,328455270,Aurora,37870
 43.9977151,-79.4612397,2,Metcalfe Street (273),a,Metcalfe Street,9,5377231,91823273,Aurora,37870
 43.9977151,-79.4612397,2,Larmont Street (697),a,Larmont Street,10,5377551,93819697,Aurora,37870
@@ -4829,37 +4605,26 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9977324,-79.4671047,2,Tyler Street (553),a,Tyler Street,20,5377358,92683553,Aurora,37870
 43.9977356,-79.4782264,2,Egan Crescent (656),a,Egan Crescent,13,5377418,93037656,Aurora,37870
 43.9977383,-79.4804588,2,McDonald Drive (264),a,McDonald Drive,21,5377274,334957264,Aurora,37870
-43.9977409,-79.4922076,2,Gilbank Drive (555),a,Gilbank Drive,28,5377308,92360555,Aurora,37870
 43.9977446,-79.4788996,2,Egan Crescent (650),a,Egan Crescent,13,5377418,93037650,Aurora,37870
 43.9977621,-79.4781883,2,Egan Crescent (657),a,Egan Crescent,13,5377418,93037657,Aurora,37870
 43.9977725,-79.4651684,2,Victoria Street (976),a,Victoria Street,18,5377223,630408976,Aurora,37870
-43.9977766,-79.4921817,2,Gilbank Drive (556),a,Gilbank Drive,28,5377308,92360556,Aurora,37870
 43.9977845,-79.4761635,2,Wellington Street West (616),a,Wellington Street West,79,5377250,473355616,Aurora,37870
 43.997789,-79.4781751,2,Egan Crescent (658),a,Egan Crescent,13,5377418,93037658,Aurora,37870
-43.9977896,-79.4877164,2,McLeod Drive (680),a,McLeod Drive,30,5377299,92306680,Aurora,37870
-43.997792,-79.4882466,2,Murdock Avenue (209),a,Murdock Avenue,15,5377406,92966209,Aurora,37870
 43.9978094,-79.4797087,2,James Henry Drive (610),a,James Henry Drive,35,5377395,92908610,Aurora,37870
 43.9978137,-79.4159786,2,Leslie Street (600),a,Leslie Street,225,5377572,93977600,Aurora,37870
 43.9978137,-79.4159786,2,Leslie Street (616),a,Leslie Street,225,5377572,93977616,Aurora,37870
 43.9978144,-79.4760292,2,Wellington Street West (288),a,Wellington Street West,79,5377250,91942288,Aurora,37870
 43.9978144,-79.4760292,2,Wellington Street West (798),a,Wellington Street West,79,5377250,579512798,Aurora,37870
 43.9978144,-79.4760292,2,Haida Drive (494),a,Haida Drive,26,5377311,92383494,Aurora,37870
-43.9978203,-79.4920809,2,Gilbank Drive (557),a,Gilbank Drive,28,5377308,92360557,Aurora,37870
 43.9978258,-79.4604414,2,Edward Street (123),a,Edward Street,56,5377247,91888123,Aurora,37870
 43.9978301,-79.4582824,2,Industrial Parkway South (008),a,Industrial Parkway South,129,5377248,91901008,Aurora,37870
 43.9978302,-79.4724992,2,George Street (867),a,George Street,43,5377312,92391867,Aurora,37870
 43.9978331,-79.4612797,2,Larmont Street (698),a,Larmont Street,10,5377551,93819698,Aurora,37870
 43.9978338,-79.4781615,2,Egan Crescent (659),a,Egan Crescent,13,5377418,93037659,Aurora,37870
 43.9978347,-79.4741828,2,Harriman Road (698),a,Harriman Road,22,5377428,93107698,Aurora,37870
-43.9978373,-79.4920056,2,Gilbank Drive (558),a,Gilbank Drive,28,5377308,92360558,Aurora,37870
 43.9978436,-79.4758989,2,Wellington Street West (286),a,Wellington Street West,79,5377250,91942286,Aurora,37870
 43.997844,-79.470147,2,Mill Street (379),a,Mill Street,17,5377459,328455379,Aurora,37870
-43.9978461,-79.487902,2,McLeod Drive (681),a,McLeod Drive,30,5377299,92306681,Aurora,37870
-43.9978806,-79.4881696,2,McLeod Drive (682),a,McLeod Drive,30,5377299,92306682,Aurora,37870
 43.9978847,-79.4797373,2,James Henry Drive (612),a,James Henry Drive,35,5377395,92908612,Aurora,37870
-43.9978862,-79.4882128,2,McLeod Drive (683),a,McLeod Drive,30,5377299,92306683,Aurora,37870
-43.9978862,-79.4882128,2,McLeod Drive (684),a,McLeod Drive,30,5377299,92306684,Aurora,37870
-43.9978862,-79.4882128,2,Murdock Avenue (208),a,Murdock Avenue,15,5377406,92966208,Aurora,37870
 43.9978886,-79.4725035,2,George Street (939),a,George Street,43,5377312,630408939,Aurora,37870
 43.9978939,-79.4462018,2,October Lane (128),a,October Lane,15,5377244,91872128,Aurora,37870
 43.9978977,-79.4604608,2,Metcalfe Street (274),a,Metcalfe Street,9,5377231,91823274,Aurora,37870
@@ -4868,38 +4633,28 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9978991,-79.4837474,2,Hilldale Road (136),a,Hilldale Road,13,5377329,92491136,Aurora,37870
 43.9979052,-79.4760677,2,Haida Drive (495),a,Haida Drive,26,5377311,92383495,Aurora,37870
 43.9979061,-79.4781846,2,Egan Crescent (660),a,Egan Crescent,13,5377418,93037660,Aurora,37870
-43.9979064,-79.4883744,2,McLeod Drive (686),a,McLeod Drive,30,5377299,92306686,Aurora,37870
 43.99791,-79.4805043,2,McDonald Drive (265),a,McDonald Drive,21,5377274,334957265,Aurora,37870
-43.9979365,-79.4886106,2,McLeod Drive (687),a,McLeod Drive,30,5377299,92306687,Aurora,37870
 43.9979372,-79.4683806,2,Temperance Street (795),a,Temperance Street,39,5377307,92352795,Aurora,37870
 43.9979374,-79.4462813,2,October Lane (199),a,October Lane,15,5377244,328455199,Aurora,37870
 43.9979522,-79.4701762,2,Mill Street (398),a,Mill Street,17,5377459,93260398,Aurora,37870
 43.9979564,-79.4725084,2,George Street (868),a,George Street,43,5377312,92391868,Aurora,37870
-43.9979575,-79.4888346,2,McLeod Drive (689),a,McLeod Drive,30,5377299,92306689,Aurora,37870
 43.9979632,-79.4797671,2,James Henry Drive (613),a,James Henry Drive,35,5377395,92908613,Aurora,37870
 43.9979687,-79.4741046,2,Harriman Road (699),a,Harriman Road,22,5377428,93107699,Aurora,37870
 43.9979716,-79.458327,2,Industrial Parkway South (598),a,Industrial Parkway South,129,5377248,477977598,Aurora,37870
-43.9979783,-79.4890461,2,McLeod Drive (692),a,McLeod Drive,30,5377299,92306692,Aurora,37870
-43.9980077,-79.4892324,2,McLeod Drive (693),a,McLeod Drive,30,5377299,92306693,Aurora,37870
 43.9980077,-79.4483575,2,Deerglen Terrace (672),a,Deerglen Terrace,24,5377242,91862672,Aurora,37870
 43.9980082,-79.479766,2,James Henry Drive (615),a,James Henry Drive,35,5377395,92908615,Aurora,37870
 43.9980096,-79.4464132,2,Stone Road (263),a,Stone Road,37,5377238,91850263,Aurora,37870
 43.9980096,-79.4464132,2,October Lane (129),a,October Lane,15,5377244,91872129,Aurora,37870
-43.9980119,-79.4949983,2,Aurora Heights Drive (397),a,Aurora Heights Drive,116,5377273,92100397,Aurora,37870
 43.9980122,-79.4671712,2,Yonge Street (062),a,Yonge Street,267,5377116,328456062,Aurora,37870
 43.9980122,-79.4671712,2,Mosley Street (064),a,Mosley Street,19,5377222,328456064,Aurora,37870
-43.9980233,-79.4910904,2,Gilbank Drive (559),a,Gilbank Drive,28,5377308,92360559,Aurora,37870
 43.9980244,-79.4701868,2,Mill Street (400),a,Mill Street,17,5377459,93260400,Aurora,37870
-43.9980272,-79.4893442,2,McLeod Drive (694),a,McLeod Drive,30,5377299,92306694,Aurora,37870
 43.9980329,-79.4684024,2,Temperance Street (890),a,Temperance Street,39,5377307,653915890,Aurora,37870
 43.9980374,-79.4670573,2,Mosley Street (065),a,Mosley Street,19,5377222,328456065,Aurora,37870
 43.9980416,-79.4670381,2,Mosley Street (066),a,Mosley Street,19,5377222,328456066,Aurora,37870
 43.9980444,-79.4749561,2,Wellington Street West (284),a,Wellington Street West,79,5377250,91942284,Aurora,37870
-43.9980509,-79.4906063,2,Murdock Avenue (221),a,Murdock Avenue,15,5377406,92966221,Aurora,37870
 43.9980527,-79.4797274,2,James Henry Drive (618),a,James Henry Drive,35,5377395,92908618,Aurora,37870
 43.9980553,-79.4724934,2,George Street (870),a,George Street,43,5377312,92391870,Aurora,37870
 43.9980621,-79.4596932,2,Metcalfe Street (334),a,Metcalfe Street,9,5377231,661630334,Aurora,37870
-43.9980647,-79.4894555,2,McLeod Drive (695),a,McLeod Drive,30,5377299,92306695,Aurora,37870
 43.9980722,-79.4805127,2,McDonald Drive (266),a,McDonald Drive,21,5377274,334957266,Aurora,37870
 43.9980725,-79.4556509,2,Industry Street (317),a,Industry Street,14,5377216,91755317,Aurora,37870
 43.9980789,-79.4796644,2,James Henry Drive (620),a,James Henry Drive,35,5377395,92908620,Aurora,37870
@@ -4909,10 +4664,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9980966,-79.4701975,2,Mill Street (402),a,Mill Street,17,5377459,93260402,Aurora,37870
 43.998105,-79.4795488,2,James Henry Drive (622),a,James Henry Drive,35,5377395,92908622,Aurora,37870
 43.9981185,-79.4740505,2,Harriman Road (700),a,Harriman Road,22,5377428,93107700,Aurora,37870
-43.9981204,-79.4895788,2,McLeod Drive (696),a,McLeod Drive,30,5377299,92306696,Aurora,37870
-43.9981252,-79.4906263,2,Gilbank Drive (560),a,Gilbank Drive,28,5377308,92360560,Aurora,37870
-43.9981252,-79.4906263,2,Gilbank Drive (571),a,Gilbank Drive,28,5377308,92360571,Aurora,37870
-43.9981252,-79.4906263,2,Murdock Avenue (222),a,Murdock Avenue,15,5377406,92966222,Aurora,37870
 43.9981255,-79.4595014,2,Berczy Street (700),a,Berczy Street,10,5377226,91793700,Aurora,37870
 43.9981255,-79.4595014,2,Berczy Street (373),a,Berczy Street,10,5377226,661630373,Aurora,37870
 43.9981255,-79.4595014,2,Metcalfe Street (335),a,Metcalfe Street,9,5377231,661630335,Aurora,37870
@@ -4920,21 +4671,17 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9981419,-79.474501,2,Wellington Street West (281),a,Wellington Street West,79,5377250,91942281,Aurora,37870
 43.998142,-79.4462173,2,Stone Road (262),a,Stone Road,37,5377238,91850262,Aurora,37870
 43.9981469,-79.4793633,2,James Henry Drive (624),a,James Henry Drive,35,5377395,92908624,Aurora,37870
-43.9981558,-79.4943049,2,Aurora Heights Drive (399),a,Aurora Heights Drive,116,5377273,92100399,Aurora,37870
-43.9981558,-79.4943049,2,Aurora Heights Drive (037),a,Aurora Heights Drive,116,5377273,579512037,Aurora,37870
 43.9981597,-79.4702083,2,Mill Street (406),a,Mill Street,17,5377459,93260406,Aurora,37870
 43.9981598,-79.4740415,2,Harriman Road (349),a,Harriman Road,22,5377428,328455349,Aurora,37870
 43.9981792,-79.4838276,2,Hilldale Road (137),a,Hilldale Road,13,5377329,92491137,Aurora,37870
 43.9981798,-79.477105,2,James Henry Drive (657),a,James Henry Drive,35,5377395,92908657,Aurora,37870
 43.9981802,-79.4805099,2,McDonald Drive (267),a,McDonald Drive,21,5377274,334957267,Aurora,37870
-43.9981887,-79.4937048,2,Wellington Heights Court (504),a,Wellington Heights Court,7,5377305,92344504,Aurora,37870
 43.9981897,-79.4771671,2,James Henry Drive (655),a,James Henry Drive,35,5377395,92908655,Aurora,37870
 43.9981903,-79.47249,2,George Street (872),a,George Street,43,5377312,92391872,Aurora,37870
 43.9981969,-79.4770297,2,James Henry Drive (660),a,James Henry Drive,35,5377395,92908660,Aurora,37870
 43.9981973,-79.4790876,2,James Henry Drive (627),a,James Henry Drive,35,5377395,92908627,Aurora,37870
 43.9981973,-79.4790876,2,James Henry Drive (635),a,James Henry Drive,35,5377395,92908635,Aurora,37870
 43.9981973,-79.4790876,2,Egan Crescent (649),a,Egan Crescent,13,5377418,93037649,Aurora,37870
-43.9982032,-79.4897139,2,McLeod Drive (697),a,McLeod Drive,30,5377299,92306697,Aurora,37870
 43.9982053,-79.4662959,2,Mosley Street (068),a,Mosley Street,19,5377222,328456068,Aurora,37870
 43.9982087,-79.4772414,2,James Henry Drive (653),a,James Henry Drive,35,5377395,92908653,Aurora,37870
 43.998228,-79.4702237,2,Mill Street (640),a,Mill Street,17,5377459,630408640,Aurora,37870
@@ -4943,25 +4690,17 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9982468,-79.4740226,2,Harriman Road (701),a,Harriman Road,22,5377428,93107701,Aurora,37870
 43.9982484,-79.4632978,2,Wells Street (162),a,Wells Street,16,5377229,91807162,Aurora,37870
 43.9982552,-79.4788163,2,James Henry Drive (637),a,James Henry Drive,35,5377395,92908637,Aurora,37870
-43.9982562,-79.4937286,2,Aurora Heights Drive (216),a,Aurora Heights Drive,116,5377273,92100216,Aurora,37870
-43.9982562,-79.4937286,2,Aurora Heights Drive (038),a,Aurora Heights Drive,116,5377273,579512038,Aurora,37870
-43.9982562,-79.4937286,2,Wellington Heights Court (506),a,Wellington Heights Court,7,5377305,92344506,Aurora,37870
 43.9982591,-79.4702307,2,Mill Street (408),a,Mill Street,17,5377459,93260408,Aurora,37870
 43.9982698,-79.4804827,2,McDonald Drive (268),a,McDonald Drive,21,5377274,334957268,Aurora,37870
 43.9982702,-79.4479341,2,Deerglen Terrace (670),a,Deerglen Terrace,24,5377242,91862670,Aurora,37870
-43.9982753,-79.4900329,2,Gilbank Drive (572),a,Gilbank Drive,28,5377308,92360572,Aurora,37870
 43.9983059,-79.4684647,2,Temperance Street (891),a,Temperance Street,39,5377307,653915891,Aurora,37870
 43.9983073,-79.4768568,2,James Henry Drive (664),a,James Henry Drive,35,5377395,92908664,Aurora,37870
 43.9983091,-79.470244,2,Mill Street (641),a,Mill Street,17,5377459,630408641,Aurora,37870
 43.9983178,-79.4762475,2,Haida Drive (901),a,Haida Drive,26,5377311,520309901,Aurora,37870
-43.998322,-79.4898481,2,McLeod Drive (670),a,McLeod Drive,30,5377299,92306670,Aurora,37870
-43.998322,-79.4898481,2,McLeod Drive (698),a,McLeod Drive,30,5377299,92306698,Aurora,37870
-43.998322,-79.4898481,2,Gilbank Drive (573),a,Gilbank Drive,28,5377308,92360573,Aurora,37870
 43.9983287,-79.4653075,2,Victoria Street (926),a,Victoria Street,18,5377223,328455926,Aurora,37870
 43.9983498,-79.4783728,2,James Henry Drive (639),a,James Henry Drive,35,5377395,92908639,Aurora,37870
 43.9983498,-79.4783728,2,James Henry Drive (642),a,James Henry Drive,35,5377395,92908642,Aurora,37870
 43.9983498,-79.4783728,2,Egan Crescent (661),a,Egan Crescent,13,5377418,93037661,Aurora,37870
-43.9983668,-79.4932394,2,Aurora Heights Drive (219),a,Aurora Heights Drive,116,5377273,92100219,Aurora,37870
 43.9983706,-79.4725103,2,George Street (874),a,George Street,43,5377312,92391874,Aurora,37870
 43.9983718,-79.47752,2,James Henry Drive (651),a,James Henry Drive,35,5377395,92908651,Aurora,37870
 43.9983797,-79.4684815,2,Temperance Street (796),a,Temperance Street,39,5377307,92352796,Aurora,37870
@@ -4987,16 +4726,12 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9984438,-79.4779962,2,James Henry Drive (644),a,James Henry Drive,35,5377395,92908644,Aurora,37870
 43.9984527,-79.4725252,2,George Street (065),a,George Street,43,5377312,384337065,Aurora,37870
 43.99846,-79.4805651,2,Hammond Drive (325),a,Hammond Drive,39,5377415,93019325,Aurora,37870
-43.9984625,-79.4929875,2,Aurora Heights Drive (220),a,Aurora Heights Drive,116,5377273,92100220,Aurora,37870
-43.9984625,-79.4929875,2,Aurora Heights Drive (326),a,Aurora Heights Drive,116,5377273,92100326,Aurora,37870
-43.9984625,-79.4929875,2,Whispering Pine Trail (515),a,Whispering Pine Trail,83,5377367,92744515,Aurora,37870
 43.9984767,-79.4777584,2,James Henry Drive (649),a,James Henry Drive,35,5377395,92908649,Aurora,37870
 43.998482,-79.4763357,2,Haida Drive (500),a,Haida Drive,26,5377311,92383500,Aurora,37870
 43.9984839,-79.4725309,2,George Street (875),a,George Street,43,5377312,92391875,Aurora,37870
 43.9984865,-79.4778205,2,James Henry Drive (646),a,James Henry Drive,35,5377395,92908646,Aurora,37870
 43.9984886,-79.4653405,2,Victoria Street (174),a,Victoria Street,18,5377223,328455174,Aurora,37870
 43.9984927,-79.4803148,2,McDonald Drive (270),a,McDonald Drive,21,5377274,334957270,Aurora,37870
-43.9984943,-79.4899435,2,McLeod Drive (673),a,McLeod Drive,30,5377299,92306673,Aurora,37870
 43.9985014,-79.4816492,2,Hammond Drive (345),a,Hammond Drive,39,5377415,93019345,Aurora,37870
 43.998507,-79.4807136,2,Hammond Drive (328),a,Hammond Drive,39,5377415,93019328,Aurora,37870
 43.9985073,-79.4430224,2,Milloy Place (328),a,Milloy Place,9,5377239,91851328,Aurora,37870
@@ -5017,7 +4752,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9985554,-79.4725622,2,George Street (876),a,George Street,43,5377312,92391876,Aurora,37870
 43.9985598,-79.4673012,2,Yonge Street (968),a,Yonge Street,267,5377116,504601968,Aurora,37870
 43.9985666,-79.4811361,2,Hammond Drive (341),a,Hammond Drive,39,5377415,93019341,Aurora,37870
-43.998571,-79.4930444,2,Whispering Pine Trail (520),a,Whispering Pine Trail,83,5377367,92744520,Aurora,37870
 43.9985733,-79.4809613,2,Hammond Drive (338),a,Hammond Drive,39,5377415,93019338,Aurora,37870
 43.9985754,-79.4724694,2,Wellington Street West (274),a,Wellington Street West,79,5377250,91942274,Aurora,37870
 43.9985944,-79.4764583,2,Haida Drive (503),a,Haida Drive,26,5377311,92383503,Aurora,37870
@@ -5035,7 +4769,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9987474,-79.4798344,2,McDonald Drive (273),a,McDonald Drive,21,5377274,334957273,Aurora,37870
 43.998753,-79.4918078,2,Aurora Heights Drive (338),a,Aurora Heights Drive,116,5377273,92100338,Aurora,37870
 43.998753,-79.4918078,2,Aurora Heights Drive (415),a,Aurora Heights Drive,116,5377273,92100415,Aurora,37870
-43.998753,-79.4918078,2,Delayne Drive (283),a,Delayne Drive,30,5377333,92505283,Aurora,37870
 43.9987581,-79.4568918,2,Mary Street (331),a,Mary Street,32,5377215,497559331,Aurora,37870
 43.9987636,-79.4673513,2,Yonge Street (519),a,Yonge Street,267,5377116,490766519,Aurora,37870
 43.998768,-79.4685736,2,Temperance Street (521),a,Temperance Street,39,5377307,490766521,Aurora,37870
@@ -5054,7 +4787,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9988433,-79.4634625,2,Wells Street (180),a,Wells Street,16,5377229,91807180,Aurora,37870
 43.9988435,-79.4766722,2,Jasper Drive (266),a,Jasper Drive,40,5377272,328455266,Aurora,37870
 43.9988713,-79.4766386,2,Jasper Drive (566),a,Jasper Drive,40,5377272,92091566,Aurora,37870
-43.9988766,-79.491843,2,Delayne Drive (284),a,Delayne Drive,30,5377333,92505284,Aurora,37870
 43.9988794,-79.4769,2,Haida Drive (249),a,Haida Drive,26,5377311,334957249,Aurora,37870
 43.9988849,-79.4704279,2,Mill Street (412),a,Mill Street,17,5377459,93260412,Aurora,37870
 43.9988998,-79.4631772,2,Mosley Street (975),a,Mosley Street,19,5377222,91782975,Aurora,37870
@@ -5063,7 +4795,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9989374,-79.4704505,2,Mill Street (380),a,Mill Street,17,5377459,328455380,Aurora,37870
 43.9989378,-79.4833218,2,Hillside Drive (472),a,Hillside Drive,11,5377373,92781472,Aurora,37870
 43.9989395,-79.4834465,2,Hillside Drive (474),a,Hillside Drive,11,5377373,92781474,Aurora,37870
-43.9989414,-79.4903936,2,Aurora Heights Drive (418),a,Aurora Heights Drive,116,5377273,92100418,Aurora,37870
 43.9989418,-79.4836211,2,Hillside Drive (475),a,Hillside Drive,11,5377373,92781475,Aurora,37870
 43.9989444,-79.4838205,2,Hillside Drive (476),a,Hillside Drive,11,5377373,92781476,Aurora,37870
 43.9989458,-79.4832468,2,Hillside Drive (471),a,Hillside Drive,11,5377373,92781471,Aurora,37870
@@ -5075,10 +4806,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9989693,-79.4559434,2,Industry Street (316),a,Industry Street,14,5377216,91755316,Aurora,37870
 43.9989739,-79.4840069,2,Hillside Drive (477),a,Hillside Drive,11,5377373,92781477,Aurora,37870
 43.9989812,-79.4771094,2,Haida Drive (250),a,Haida Drive,26,5377311,334957250,Aurora,37870
-43.9989912,-79.4900681,2,Aurora Heights Drive (227),a,Aurora Heights Drive,116,5377273,92100227,Aurora,37870
-43.9989912,-79.4900681,2,Aurora Heights Drive (420),a,Aurora Heights Drive,116,5377273,92100420,Aurora,37870
-43.9989912,-79.4900681,2,McLeod Drive (674),a,McLeod Drive,30,5377299,92306674,Aurora,37870
-43.9989912,-79.4900681,2,Falan Heights Crescent (531),a,Falan Heights Crescent,9,5377385,92858531,Aurora,37870
 43.998993,-79.4786682,2,McDonald Drive (275),a,McDonald Drive,21,5377274,334957275,Aurora,37870
 43.998993,-79.4786682,2,Boulding Drive (973),a,Boulding Drive,25,5377294,92249973,Aurora,37870
 43.9990131,-79.4559525,2,Industry Street (395),a,Industry Street,14,5377216,308159395,Aurora,37870
@@ -5122,10 +4849,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9992662,-79.4775511,2,McDonald Drive (277),a,McDonald Drive,21,5377274,334957277,Aurora,37870
 43.9992662,-79.4775511,2,Haida Drive (478),a,Haida Drive,26,5377311,92383478,Aurora,37870
 43.9992662,-79.4775511,2,Haida Drive (295),a,Haida Drive,26,5377311,579512295,Aurora,37870
-43.9992785,-79.4934159,2,Whispering Pine Trail (523),a,Whispering Pine Trail,83,5377367,92744523,Aurora,37870
-43.9992814,-79.4888633,2,Aurora Heights Drive (229),a,Aurora Heights Drive,116,5377273,92100229,Aurora,37870
-43.9992814,-79.4888633,2,Aurora Heights Drive (281),a,Aurora Heights Drive,116,5377273,92100281,Aurora,37870
-43.9992814,-79.4888633,2,Laurwood Court (414),a,Laurwood Court,3,5377298,92299414,Aurora,37870
 43.9992869,-79.4687221,2,Temperance Street (798),a,Temperance Street,39,5377307,92352798,Aurora,37870
 43.9992894,-79.4761013,2,Collins Crescent (360),a,Collins Crescent,30,5377440,93164360,Aurora,37870
 43.9993187,-79.468732,2,Temperance Street (235),a,Temperance Street,39,5377307,328455235,Aurora,37870
@@ -5134,7 +4857,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9993354,-79.4753168,2,Jasper Drive (545),a,Jasper Drive,40,5377272,92091545,Aurora,37870
 43.9993357,-79.4542365,2,Mary Street (703),a,Mary Street,32,5377215,507594703,Aurora,37870
 43.9993367,-79.4586933,2,Industrial Parkway South (001),a,Industrial Parkway South,129,5377248,91901001,Aurora,37870
-43.9993417,-79.4886623,2,Aurora Heights Drive (284),a,Aurora Heights Drive,116,5377273,92100284,Aurora,37870
 43.999344,-79.4694903,2,Machell Avenue (340),a,Machell Avenue,10,5377328,355881340,Aurora,37870
 43.9993452,-79.4788124,2,Boulding Drive (978),a,Boulding Drive,25,5377294,92249978,Aurora,37870
 43.9993574,-79.4776361,2,Haida Drive (479),a,Haida Drive,26,5377311,92383479,Aurora,37870
@@ -5143,8 +4865,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9993869,-79.4751284,2,Jasper Drive (546),a,Jasper Drive,40,5377272,92091546,Aurora,37870
 43.9993917,-79.4687548,2,Wellington Street West (268),a,Wellington Street West,79,5377250,91942268,Aurora,37870
 43.9993917,-79.4687548,2,Temperance Street (799),a,Temperance Street,39,5377307,92352799,Aurora,37870
-43.999395,-79.4889384,2,Laurwood Court (415),a,Laurwood Court,3,5377298,92299415,Aurora,37870
-43.9993966,-79.4935002,2,Whispering Pine Trail (525),a,Whispering Pine Trail,83,5377367,92744525,Aurora,37870
 43.9994001,-79.4163112,2,Leslie Street (599),a,Leslie Street,225,5377572,93977599,Aurora,37870
 43.9994001,-79.4163112,2,Leslie Street (521),a,Leslie Street,225,5377572,579512521,Aurora,37870
 43.9994007,-79.4539339,2,Mary Street (889),a,Mary Street,32,5377215,91747889,Aurora,37870
@@ -5161,14 +4881,12 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9994642,-79.4432426,2,Milloy Place (330),a,Milloy Place,9,5377239,91851330,Aurora,37870
 43.9994648,-79.4684429,2,Wellington Street West (937),a,Wellington Street West,79,5377250,630408937,Aurora,37870
 43.9994651,-79.4749143,2,Jasper Drive (548),a,Jasper Drive,40,5377272,92091548,Aurora,37870
-43.9994714,-79.4882598,2,Aurora Heights Drive (286),a,Aurora Heights Drive,116,5377273,92100286,Aurora,37870
 43.9994768,-79.4586473,2,Industrial Parkway South (973),a,Industrial Parkway South,129,5377248,560834973,Aurora,37870
 43.9994768,-79.4586473,2,Industrial Parkway South (974),a,Industrial Parkway South,129,5377248,560834974,Aurora,37870
 43.9994768,-79.446003,2,Hawtin Lane (333),a,Hawtin Lane,8,5377240,91856333,Aurora,37870
 43.9994779,-79.4806015,2,Navan Crescent (301),a,Navan Crescent,12,5377471,93324301,Aurora,37870
 43.9994827,-79.4809631,2,Navan Crescent (293),a,Navan Crescent,12,5377471,93324293,Aurora,37870
 43.9994842,-79.4776952,2,Haida Drive (480),a,Haida Drive,26,5377311,92383480,Aurora,37870
-43.9994963,-79.4935476,2,Whispering Pine Trail (527),a,Whispering Pine Trail,83,5377367,92744527,Aurora,37870
 43.9995117,-79.460174,2,Mosley Street (979),a,Mosley Street,19,5377222,91782979,Aurora,37870
 43.9995191,-79.4695248,2,Machell Avenue (206),a,Machell Avenue,10,5377328,92483206,Aurora,37870
 43.9995296,-79.4586204,2,Industrial Parkway South (004),a,Industrial Parkway South,129,5377248,91901004,Aurora,37870
@@ -5179,18 +4897,11 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9995461,-79.4803129,2,Navan Crescent (303),a,Navan Crescent,12,5377471,93324303,Aurora,37870
 43.9995465,-79.4600079,2,Mosley Street (980),a,Mosley Street,19,5377222,91782980,Aurora,37870
 43.9995465,-79.4600079,2,Berczy Street (698),a,Berczy Street,10,5377226,91793698,Aurora,37870
-43.9995488,-79.4879835,2,Aurora Heights Drive (287),a,Aurora Heights Drive,116,5377273,92100287,Aurora,37870
 43.9995511,-79.4560645,2,Industry Street (332),a,Industry Street,14,5377216,497559332,Aurora,37870
-43.9995574,-79.4920369,2,Delayne Drive (285),a,Delayne Drive,30,5377333,92505285,Aurora,37870
 43.9995604,-79.461878,2,Larmont Street (694),a,Larmont Street,10,5377551,93819694,Aurora,37870
 43.9995633,-79.4163542,2,Leslie Street (731),a,Leslie Street,225,5377572,486769731,Aurora,37870
 43.9995737,-79.4675505,2,Yonge Street (290),a,Yonge Street,267,5377116,334957290,Aurora,37870
-43.9995869,-79.4935952,2,Whispering Pine Trail (529),a,Whispering Pine Trail,83,5377367,92744529,Aurora,37870
 43.9995888,-79.4747365,2,Jasper Drive (550),a,Jasper Drive,40,5377272,92091550,Aurora,37870
-43.9995902,-79.4890675,2,Laurwood Court (416),a,Laurwood Court,3,5377298,92299416,Aurora,37870
-43.9996093,-79.4877948,2,Aurora Heights Drive (290),a,Aurora Heights Drive,116,5377273,92100290,Aurora,37870
-43.9996093,-79.4877948,2,Aurora Heights Drive (305),a,Aurora Heights Drive,116,5377273,92100305,Aurora,37870
-43.9996093,-79.4877948,2,Delayne Drive (287),a,Delayne Drive,30,5377333,92505287,Aurora,37870
 43.9996196,-79.4763697,2,Collins Crescent (364),a,Collins Crescent,30,5377440,93164364,Aurora,37870
 43.9996223,-79.4585731,2,Industrial Parkway South (952),a,Industrial Parkway South,129,5377248,560834952,Aurora,37870
 43.9996274,-79.4676749,2,Wellington Street West (203),a,Wellington Street West,79,5377250,328455203,Aurora,37870
@@ -5200,8 +4911,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9996503,-79.4675707,2,Wellington Street West (264),a,Wellington Street West,79,5377250,91942264,Aurora,37870
 43.9996503,-79.4675707,2,Wellington Street East (052),a,Wellington Street East,259,5377571,93964052,Aurora,37870
 43.9996571,-79.479861,2,Navan Crescent (305),a,Navan Crescent,12,5377471,93324305,Aurora,37870
-43.9996596,-79.4936432,2,Whispering Pine Trail (532),a,Whispering Pine Trail,83,5377367,92744532,Aurora,37870
-43.9996597,-79.4902382,2,Falan Heights Crescent (532),a,Falan Heights Crescent,9,5377385,92858532,Aurora,37870
 43.999663,-79.4809834,2,Navan Crescent (289),a,Navan Crescent,12,5377471,93324289,Aurora,37870
 43.9996689,-79.4827793,2,Hammond Drive (369),a,Hammond Drive,39,5377415,93019369,Aurora,37870
 43.9996791,-79.4674449,2,Wellington Street East (049),a,Wellington Street East,259,5377571,93964049,Aurora,37870
@@ -5211,24 +4920,13 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9997019,-79.4764673,2,Collins Crescent (365),a,Collins Crescent,30,5377440,93164365,Aurora,37870
 43.9997038,-79.4820176,2,Hammond Drive (397),a,Hammond Drive,39,5377415,93019397,Aurora,37870
 43.9997225,-79.4746333,2,Jasper Drive (551),a,Jasper Drive,40,5377272,92091551,Aurora,37870
-43.9997233,-79.4902865,2,Falan Heights Crescent (533),a,Falan Heights Crescent,9,5377385,92858533,Aurora,37870
-43.9997285,-79.4878626,2,Delayne Drive (288),a,Delayne Drive,30,5377333,92505288,Aurora,37870
-43.9997326,-79.4937162,2,Whispering Pine Trail (535),a,Whispering Pine Trail,83,5377367,92744535,Aurora,37870
-43.9997389,-79.4921445,2,Delayne Drive (286),a,Delayne Drive,30,5377333,92505286,Aurora,37870
-43.9997389,-79.4921445,2,Delayne Drive (312),a,Delayne Drive,30,5377333,92505312,Aurora,37870
-43.9997389,-79.4921445,2,Falan Heights Crescent (541),a,Falan Heights Crescent,9,5377385,92858541,Aurora,37870
 43.9997415,-79.4814679,2,Hammond Drive (405),a,Hammond Drive,39,5377415,93019405,Aurora,37870
-43.9997422,-79.4903484,2,Falan Heights Crescent (534),a,Falan Heights Crescent,9,5377385,92858534,Aurora,37870
 43.9997469,-79.4778132,2,Haida Drive (481),a,Haida Drive,26,5377311,92383481,Aurora,37870
 43.9997493,-79.4820539,2,Hammond Drive (395),a,Hammond Drive,39,5377415,93019395,Aurora,37870
 43.9997592,-79.482802,2,Hammond Drive (371),a,Hammond Drive,39,5377415,93019371,Aurora,37870
 43.9997655,-79.4670113,2,Wellington Street East (046),a,Wellington Street East,259,5377571,93964046,Aurora,37870
-43.9997667,-79.4920538,2,Falan Heights Crescent (100),a,Falan Heights Crescent,9,5377385,334957100,Aurora,37870
 43.9997736,-79.458382,2,Industrial Parkway South (953),a,Industrial Parkway South,129,5377248,560834953,Aurora,37870
-43.9997782,-79.493765,2,Whispering Pine Trail (538),a,Whispering Pine Trail,83,5377367,92744538,Aurora,37870
 43.9997829,-79.4675964,2,Yonge Street (631),a,Yonge Street,267,5377116,91404631,Aurora,37870
-43.9997984,-79.486952,2,Aurora Heights Drive (308),a,Aurora Heights Drive,116,5377273,92100308,Aurora,37870
-43.999807,-79.486912,2,Aurora Heights Drive (311),a,Aurora Heights Drive,116,5377273,92100311,Aurora,37870
 43.9998114,-79.4765768,2,Collins Crescent (366),a,Collins Crescent,30,5377440,93164366,Aurora,37870
 43.9998128,-79.4820897,2,Hammond Drive (393),a,Hammond Drive,39,5377415,93019393,Aurora,37870
 43.9998131,-79.4791916,2,Navan Crescent (306),a,Navan Crescent,12,5377471,93324306,Aurora,37870
@@ -5236,9 +4934,7 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9998165,-79.4810169,2,Boulding Drive (925),a,Boulding Drive,25,5377294,92249925,Aurora,37870
 43.9998165,-79.4810169,2,Hammond Drive (407),a,Hammond Drive,39,5377415,93019407,Aurora,37870
 43.9998165,-79.4810169,2,Navan Crescent (286),a,Navan Crescent,12,5377471,93324286,Aurora,37870
-43.9998331,-79.4938259,2,Whispering Pine Trail (541),a,Whispering Pine Trail,83,5377367,92744541,Aurora,37870
 43.9998491,-79.4827872,2,Hammond Drive (375),a,Hammond Drive,39,5377415,93019375,Aurora,37870
-43.9998494,-79.4909693,2,Falan Heights Crescent (535),a,Falan Heights Crescent,9,5377385,92858535,Aurora,37870
 43.999853,-79.4790204,2,Boulding Drive (971),a,Boulding Drive,25,5377294,92249971,Aurora,37870
 43.999853,-79.4790204,2,Boulding Drive (980),a,Boulding Drive,25,5377294,92249980,Aurora,37870
 43.999853,-79.4790204,2,Navan Crescent (310),a,Navan Crescent,12,5377471,93324310,Aurora,37870
@@ -5249,23 +4945,18 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9998752,-79.4827242,2,Hammond Drive (377),a,Hammond Drive,39,5377415,93019377,Aurora,37870
 43.9998802,-79.4461856,2,Hawtin Lane (331),a,Hawtin Lane,8,5377240,91856331,Aurora,37870
 43.9998839,-79.4766124,2,Collins Crescent (367),a,Collins Crescent,30,5377440,93164367,Aurora,37870
-43.9998856,-79.4916668,2,Falan Heights Crescent (539),a,Falan Heights Crescent,9,5377385,92858539,Aurora,37870
 43.9998876,-79.4433188,2,Milloy Place (331),a,Milloy Place,9,5377239,91851331,Aurora,37870
-43.9998879,-79.4938869,2,Whispering Pine Trail (545),a,Whispering Pine Trail,83,5377367,92744545,Aurora,37870
 43.9999011,-79.4826362,2,Hammond Drive (379),a,Hammond Drive,39,5377415,93019379,Aurora,37870
 43.9999091,-79.4580726,2,Industrial Parkway South (954),a,Industrial Parkway South,129,5377248,560834954,Aurora,37870
-43.9999098,-79.4914542,2,Falan Heights Crescent (537),a,Falan Heights Crescent,9,5377385,92858537,Aurora,37870
 43.9999219,-79.4821742,2,Hammond Drive (389),a,Hammond Drive,39,5377415,93019389,Aurora,37870
 43.9999251,-79.4561424,2,Industry Street (314),a,Industry Street,14,5377216,91755314,Aurora,37870
 43.9999288,-79.4601391,2,Berczy Street (697),a,Berczy Street,10,5377226,91793697,Aurora,37870
-43.99993,-79.4923018,2,Delayne Drive (311),a,Delayne Drive,30,5377333,92505311,Aurora,37870
 43.9999325,-79.4579712,2,Industrial Parkway South (965),a,Industrial Parkway South,129,5377248,560834965,Aurora,37870
 43.9999441,-79.4824855,2,Hammond Drive (380),a,Hammond Drive,39,5377415,93019380,Aurora,37870
 43.9999496,-79.4822234,2,Hammond Drive (386),a,Hammond Drive,39,5377415,93019386,Aurora,37870
 43.999952,-79.4810509,2,Boulding Drive (928),a,Boulding Drive,25,5377294,92249928,Aurora,37870
 43.9999575,-79.4561691,2,Industry Street (656),a,Industry Street,14,5377216,630408656,Aurora,37870
 43.9999586,-79.4657043,2,Victoria Street (129),a,Victoria Street,18,5377223,91785129,Aurora,37870
-43.9999609,-79.4939599,2,Whispering Pine Trail (550),a,Whispering Pine Trail,83,5377367,92744550,Aurora,37870
 43.9999645,-79.4745523,2,Jasper Drive (553),a,Jasper Drive,40,5377272,92091553,Aurora,37870
 43.9999684,-79.4822853,2,Hammond Drive (383),a,Hammond Drive,39,5377415,93019383,Aurora,37870
 43.9999698,-79.482385,2,Hammond Drive (381),a,Hammond Drive,39,5377415,93019381,Aurora,37870
@@ -5275,12 +4966,8 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.9999919,-79.4527143,2,Mary Street (702),a,Mary Street,32,5377215,507594702,Aurora,37870
 43.9999987,-79.4527004,2,Mary Street (890),a,Mary Street,32,5377215,91747890,Aurora,37870
 44.0000013,-79.460164,2,Berczy Street (900),a,Berczy Street,10,5377226,520309900,Aurora,37870
-44.0000069,-79.4940337,2,Whispering Pine Trail (555),a,Whispering Pine Trail,83,5377367,92744555,Aurora,37870
-44.0000085,-79.4880219,2,Delayne Drive (289),a,Delayne Drive,30,5377333,92505289,Aurora,37870
 44.00001,-79.4460792,2,Hawtin Lane (330),a,Hawtin Lane,8,5377240,91856330,Aurora,37870
-44.0000125,-79.4924122,2,Delayne Drive (310),a,Delayne Drive,30,5377333,92505310,Aurora,37870
 44.0000154,-79.4810744,2,Boulding Drive (930),a,Boulding Drive,25,5377294,92249930,Aurora,37870
-44.0000174,-79.4859761,2,Aurora Heights Drive (314),a,Aurora Heights Drive,116,5377273,92100314,Aurora,37870
 44.0000186,-79.4779312,2,Haida Drive (482),a,Haida Drive,26,5377311,92383482,Aurora,37870
 44.0000189,-79.4574513,2,Industrial Parkway South (966),a,Industrial Parkway South,129,5377248,560834966,Aurora,37870
 44.0000198,-79.4766714,2,Collins Crescent (368),a,Collins Crescent,30,5377440,93164368,Aurora,37870
@@ -5295,15 +4982,12 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0000511,-79.4657229,2,Wellington Street East (790),a,Wellington Street East,259,5377571,579512790,Aurora,37870
 44.0000512,-79.4689875,2,Alex Gardner Circle (977),a,Alex Gardner Circle,20,18714602,392304977,Aurora,37870
 44.0000532,-79.4562482,2,Industry Street (313),a,Industry Street,14,5377216,91755313,Aurora,37870
-44.0000583,-79.4924734,2,Delayne Drive (309),a,Delayne Drive,30,5377333,92505309,Aurora,37870
-44.0000617,-79.4940947,2,Whispering Pine Trail (557),a,Whispering Pine Trail,83,5377367,92744557,Aurora,37870
 44.0000624,-79.4571201,2,Industrial Parkway South (967),a,Industrial Parkway South,129,5377248,560834967,Aurora,37870
 44.0000845,-79.4686314,2,Alex Gardner Circle (979),a,Alex Gardner Circle,20,18714602,392304979,Aurora,37870
 44.0000899,-79.4690339,2,Alex Gardner Circle (976),a,Alex Gardner Circle,20,18714602,392304976,Aurora,37870
 44.0000946,-79.456895,2,Industrial Parkway South (957),a,Industrial Parkway South,129,5377248,560834957,Aurora,37870
 44.0000967,-79.4810973,2,Boulding Drive (932),a,Boulding Drive,25,5377294,92249932,Aurora,37870
 44.0001013,-79.4563043,2,Industry Street (655),a,Industry Street,14,5377216,630408655,Aurora,37870
-44.000111,-79.4855621,2,Aurora Heights Drive (318),a,Aurora Heights Drive,116,5377273,92100318,Aurora,37870
 44.0001287,-79.4563362,2,Industry Street (312),a,Industry Street,14,5377216,91755312,Aurora,37870
 44.0001348,-79.4566391,2,Industrial Parkway South (958),a,Industrial Parkway South,129,5377248,560834958,Aurora,37870
 44.0001479,-79.4683231,2,Alex Gardner Circle (980),a,Alex Gardner Circle,20,18714602,392304980,Aurora,37870
@@ -5311,23 +4995,19 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0001586,-79.4433781,2,Milloy Place (332),a,Milloy Place,9,5377239,91851332,Aurora,37870
 44.0001746,-79.4651763,2,Wellington Street East (535),a,Wellington Street East,259,5377571,424871535,Aurora,37870
 44.0001779,-79.4811077,2,Boulding Drive (935),a,Boulding Drive,25,5377294,92249935,Aurora,37870
-44.0001804,-79.4942164,2,Whispering Pine Trail (560),a,Whispering Pine Trail,83,5377367,92744560,Aurora,37870
 44.0001918,-79.4682645,2,Alex Gardner Circle (981),a,Alex Gardner Circle,20,18714602,392304981,Aurora,37870
 44.000198,-79.4745091,2,Jasper Drive (555),a,Jasper Drive,40,5377272,92091555,Aurora,37870
 44.0002184,-79.4564388,2,Industry Street (311),a,Industry Street,14,5377216,91755311,Aurora,37870
 44.0002184,-79.4564388,2,Industrial Parkway South (959),a,Industrial Parkway South,129,5377248,560834959,Aurora,37870
 44.0002224,-79.4810691,2,Boulding Drive (937),a,Boulding Drive,25,5377294,92249937,Aurora,37870
-44.0002352,-79.4881408,2,Delayne Drive (290),a,Delayne Drive,30,5377333,92505290,Aurora,37870
 44.0002463,-79.4682547,2,Alex Gardner Circle (982),a,Alex Gardner Circle,20,18714602,392304982,Aurora,37870
 44.0002487,-79.4810186,2,Boulding Drive (940),a,Boulding Drive,25,5377294,92249940,Aurora,37870
 44.0002659,-79.4809557,2,Boulding Drive (942),a,Boulding Drive,25,5377294,92249942,Aurora,37870
-44.0002719,-79.4943264,2,Whispering Pine Trail (563),a,Whispering Pine Trail,83,5377367,92744563,Aurora,37870
 44.0002782,-79.4523401,2,Mary Street (674),a,Mary Street,32,5377215,328455674,Aurora,37870
 44.0002993,-79.4807553,2,Boulding Drive (945),a,Boulding Drive,25,5377294,92249945,Aurora,37870
 44.0003054,-79.4677336,2,Yonge Street (630),a,Yonge Street,267,5377116,91404630,Aurora,37870
 44.0003054,-79.4677336,2,Yonge Street (642),a,Yonge Street,267,5377116,91404642,Aurora,37870
 44.0003054,-79.4677336,2,Centre Street (107),a,Centre Street,36,5377493,93464107,Aurora,37870
-44.0003056,-79.4927914,2,Delayne Drive (308),a,Delayne Drive,30,5377333,92505308,Aurora,37870
 44.0003089,-79.4740447,2,Dunham Crescent (659),a,Dunham Crescent,18,5377437,93139659,Aurora,37870
 44.0003157,-79.4738824,2,Dunham Crescent (660),a,Dunham Crescent,18,5377437,93139660,Aurora,37870
 44.0003199,-79.4741941,2,Dunham Crescent (658),a,Dunham Crescent,18,5377437,93139658,Aurora,37870
@@ -5340,7 +5020,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0003327,-79.4744807,2,Jasper Drive (570),a,Jasper Drive,40,5377272,92091570,Aurora,37870
 44.0003327,-79.4744807,2,Sunray Place (255),a,Sunray Place,8,5377436,93135255,Aurora,37870
 44.0003327,-79.4744807,2,Dunham Crescent (656),a,Dunham Crescent,18,5377437,93139656,Aurora,37870
-44.0003355,-79.4882381,2,Delayne Drive (291),a,Delayne Drive,30,5377333,92505291,Aurora,37870
 44.0003356,-79.464463,2,Wellington Street East (102),a,Wellington Street East,259,5377571,384337102,Aurora,37870
 44.0003356,-79.464463,2,Wellington Street East (132),a,Wellington Street East,259,5377571,384337132,Aurora,37870
 44.0003364,-79.443912,2,Milloy Place (333),a,Milloy Place,9,5377239,91851333,Aurora,37870
@@ -5348,50 +5027,36 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0003482,-79.4736197,2,Dunham Crescent (663),a,Dunham Crescent,18,5377437,93139663,Aurora,37870
 44.0003499,-79.4805046,2,Boulding Drive (948),a,Boulding Drive,25,5377294,92249948,Aurora,37870
 44.0003534,-79.463975,2,Wells Street (706),a,Wells Street,16,5377229,328455706,Aurora,37870
-44.000354,-79.4944116,2,Whispering Pine Trail (565),a,Whispering Pine Trail,83,5377367,92744565,Aurora,37870
 44.0003626,-79.4682849,2,Alex Gardner Circle (983),a,Alex Gardner Circle,20,18714602,392304983,Aurora,37870
 44.0003647,-79.4639788,2,Wells Street (707),a,Wells Street,16,5377229,328455707,Aurora,37870
 44.0003732,-79.4734693,2,Dunham Crescent (664),a,Dunham Crescent,18,5377437,93139664,Aurora,37870
 44.000374,-79.4748787,2,Sunray Place (257),a,Sunray Place,8,5377436,93135257,Aurora,37870
-44.0003815,-79.4883117,2,Delayne Drive (292),a,Delayne Drive,30,5377333,92505292,Aurora,37870
 44.0003827,-79.4755271,2,Sunray Place (262),a,Sunray Place,8,5377436,93135262,Aurora,37870
 44.0003907,-79.4562757,2,Industrial Parkway South (960),a,Industrial Parkway South,129,5377248,560834960,Aurora,37870
-44.0003915,-79.4843077,2,Crawford Rose Drive (571),a,Crawford Rose Drive,33,5377267,92061571,Aurora,37870
-44.0003915,-79.4843077,2,Aurora Heights Drive (323),a,Aurora Heights Drive,116,5377273,92100323,Aurora,37870
-44.0003915,-79.4843077,2,Aurora Heights Drive (379),a,Aurora Heights Drive,116,5377273,92100379,Aurora,37870
 44.0003923,-79.4803039,2,Boulding Drive (950),a,Boulding Drive,25,5377294,92249950,Aurora,37870
 44.0003974,-79.4641895,2,Wells Street (172),a,Wells Street,16,5377229,91807172,Aurora,37870
 44.0003974,-79.4641895,2,Wellington Street East (753),a,Wellington Street East,259,5377571,93963753,Aurora,37870
 44.0003987,-79.4733564,2,Dunham Crescent (666),a,Dunham Crescent,18,5377437,93139666,Aurora,37870
-44.000406,-79.4928886,2,Delayne Drive (307),a,Delayne Drive,30,5377333,92505307,Aurora,37870
 44.0004079,-79.4672672,2,Centre Street (109),a,Centre Street,36,5377493,93464109,Aurora,37870
 44.0004094,-79.4691176,2,Alex Gardner Circle (975),a,Alex Gardner Circle,20,18714602,392304975,Aurora,37870
-44.0004097,-79.4883983,2,Delayne Drive (293),a,Delayne Drive,30,5377333,92505293,Aurora,37870
-44.0004103,-79.4842207,2,Aurora Heights Drive (381),a,Aurora Heights Drive,116,5377273,92100381,Aurora,37870
-44.0004115,-79.4885355,2,Delayne Drive (294),a,Delayne Drive,30,5377333,92505294,Aurora,37870
 44.0004135,-79.4751397,2,Sunray Place (258),a,Sunray Place,8,5377436,93135258,Aurora,37870
 44.000416,-79.4733061,2,Dunham Crescent (668),a,Dunham Crescent,18,5377437,93139668,Aurora,37870
 44.000416,-79.4641047,2,Wellington Street East (680),a,Wellington Street East,259,5377571,328455680,Aurora,37870
 44.0004263,-79.4754262,2,Sunray Place (261),a,Sunray Place,8,5377436,93135261,Aurora,37870
-44.0004268,-79.4944721,2,Whispering Pine Trail (568),a,Whispering Pine Trail,83,5377367,92744568,Aurora,37870
 44.0004372,-79.4640034,2,Wells Street (183),a,Wells Street,16,5377229,91807183,Aurora,37870
 44.0004372,-79.4640034,2,Wellington Street East (749),a,Wellington Street East,259,5377571,93963749,Aurora,37870
 44.0004418,-79.4752387,2,Sunray Place (259),a,Sunray Place,8,5377436,93135259,Aurora,37870
 44.0004425,-79.473268,2,Dunham Crescent (671),a,Dunham Crescent,18,5377437,93139671,Aurora,37870
 44.000452,-79.4753258,2,Sunray Place (260),a,Sunray Place,8,5377436,93135260,Aurora,37870
 44.0004521,-79.4800654,2,Boulding Drive (953),a,Boulding Drive,25,5377294,92249953,Aurora,37870
-44.0004543,-79.4897318,2,Delayne Drive (295),a,Delayne Drive,30,5377333,92505295,Aurora,37870
 44.0004576,-79.4792884,2,Boulding Drive (969),a,Boulding Drive,25,5377294,92249969,Aurora,37870
 44.0004692,-79.4732424,2,Dunham Crescent (672),a,Dunham Crescent,18,5377437,93139672,Aurora,37870
 44.0004751,-79.464218,2,Wells Street (418),a,Wells Street,16,5377229,328455418,Aurora,37870
-44.0004859,-79.4899928,2,Delayne Drive (296),a,Delayne Drive,30,5377333,92505296,Aurora,37870
 44.0004862,-79.4799149,2,Boulding Drive (955),a,Boulding Drive,25,5377294,92249955,Aurora,37870
 44.0004944,-79.4442004,2,Milloy Place (193),a,Milloy Place,9,5377239,328455193,Aurora,37870
-44.0004951,-79.4900683,2,Delayne Drive (297),a,Delayne Drive,30,5377333,92505297,Aurora,37870
 44.0005034,-79.4642276,2,Wells Street (419),a,Wells Street,16,5377229,328455419,Aurora,37870
 44.000505,-79.473229,2,Dunham Crescent (675),a,Dunham Crescent,18,5377437,93139675,Aurora,37870
 44.0005057,-79.4520469,2,Mary Street (891),a,Mary Street,32,5377215,91747891,Aurora,37870
-44.0005087,-79.4945324,2,Whispering Pine Trail (571),a,Whispering Pine Trail,83,5377367,92744571,Aurora,37870
 44.0005108,-79.4667971,2,Centre Street (110),a,Centre Street,36,5377493,93464110,Aurora,37870
 44.0005226,-79.4793171,2,Boulding Drive (967),a,Boulding Drive,25,5377294,92249967,Aurora,37870
 44.000526,-79.4667301,2,Centre Street (111),a,Centre Street,36,5377493,93464111,Aurora,37870
@@ -5403,11 +5068,8 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0005467,-79.4691536,2,Alex Gardner Circle (989),a,Alex Gardner Circle,20,18714602,392304989,Aurora,37870
 44.0005467,-79.4691536,2,Alex Gardner Circle (978),a,Alex Gardner Circle,20,18714602,579511978,Aurora,37870
 44.0005527,-79.4781545,2,Haida Drive (483),a,Haida Drive,26,5377311,92383483,Aurora,37870
-44.0005553,-79.4905649,2,Delayne Drive (298),a,Delayne Drive,30,5377333,92505298,Aurora,37870
 44.0005595,-79.4793393,2,Boulding Drive (965),a,Boulding Drive,25,5377294,92249965,Aurora,37870
 44.0005712,-79.4795385,2,Boulding Drive (959),a,Boulding Drive,25,5377294,92249959,Aurora,37870
-44.0005775,-79.4929217,2,Delayne Drive (306),a,Delayne Drive,30,5377333,92505306,Aurora,37870
-44.000581,-79.4945556,2,Whispering Pine Trail (576),a,Whispering Pine Trail,83,5377367,92744576,Aurora,37870
 44.0005821,-79.4443604,2,Millcliff Circle (282),a,Millcliff Circle,20,5377236,91843282,Aurora,37870
 44.0005821,-79.4443604,2,Stone Road (260),a,Stone Road,37,5377238,91850260,Aurora,37870
 44.0005821,-79.4443604,2,Milloy Place (334),a,Milloy Place,9,5377239,91851334,Aurora,37870
@@ -5419,7 +5081,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0006173,-79.4592286,2,Ross Street (206),a,Ross Street,7,5377217,530160206,Aurora,37870
 44.00062,-79.4744234,2,Jasper Drive (571),a,Jasper Drive,40,5377272,92091571,Aurora,37870
 44.0006258,-79.469222,2,Alex Gardner Circle (973),a,Alex Gardner Circle,20,18714602,392304973,Aurora,37870
-44.0006262,-79.4945669,2,Whispering Pine Trail (579),a,Whispering Pine Trail,83,5377367,92744579,Aurora,37870
 44.0006302,-79.4444533,2,Millcliff Circle (187),a,Millcliff Circle,20,5377236,328455187,Aurora,37870
 44.0006307,-79.4687607,2,Alex Gardner Circle (988),a,Alex Gardner Circle,20,18714602,392304988,Aurora,37870
 44.0006311,-79.4683549,2,Alex Gardner Circle (984),a,Alex Gardner Circle,20,18714602,392304984,Aurora,37870
@@ -5435,28 +5096,19 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.000675,-79.4684526,2,Alex Gardner Circle (986),a,Alex Gardner Circle,20,18714602,392304986,Aurora,37870
 44.0006784,-79.416648,2,Leslie Street (730),a,Leslie Street,225,5377572,486769730,Aurora,37870
 44.0006784,-79.416648,2,Leslie Street (733),a,Leslie Street,225,5377572,486769733,Aurora,37870
-44.0006802,-79.4945655,2,Whispering Pine Trail (583),a,Whispering Pine Trail,83,5377367,92744583,Aurora,37870
 44.0006892,-79.4518858,2,Mary Street (675),a,Mary Street,32,5377215,328455675,Aurora,37870
 44.0006962,-79.4440812,2,Stone Road (259),a,Stone Road,37,5377238,91850259,Aurora,37870
-44.000704,-79.4915964,2,Delayne Drive (299),a,Delayne Drive,30,5377333,92505299,Aurora,37870
 44.0007126,-79.4659451,2,Centre Street (658),a,Centre Street,36,5377493,503121658,Aurora,37870
 44.0007132,-79.4732921,2,Dunham Crescent (679),a,Dunham Crescent,18,5377437,93139679,Aurora,37870
 44.0007138,-79.4828152,2,Aurora Heights Drive (386),a,Aurora Heights Drive,116,5377273,92100386,Aurora,37870
 44.000714,-79.4518641,2,Mary Street (676),a,Mary Street,32,5377215,328455676,Aurora,37870
 44.0007295,-79.4622768,2,Larmont Street (512),a,Larmont Street,10,5377551,579512512,Aurora,37870
 44.0007353,-79.4769899,2,Collins Crescent (373),a,Collins Crescent,30,5377440,93164373,Aurora,37870
-44.0007401,-79.4929675,2,Delayne Drive (305),a,Delayne Drive,30,5377333,92505305,Aurora,37870
 44.0007437,-79.4622825,2,Larmont Street (513),a,Larmont Street,10,5377551,579512513,Aurora,37870
 44.0007527,-79.4427723,2,Bayview Avenue (606),a,Bayview Avenue,270,5377249,473355606,Aurora,37870
 44.0007609,-79.4782365,2,Haida Drive (484),a,Haida Drive,26,5377311,92383484,Aurora,37870
-44.0007629,-79.4865184,2,Autumn Way (596),a,Autumn Way,22,5377288,92220596,Aurora,37870
-44.0007641,-79.4866057,2,Autumn Way (597),a,Autumn Way,22,5377288,92220597,Aurora,37870
 44.0007674,-79.4733031,2,Dunham Crescent (681),a,Dunham Crescent,18,5377437,93139681,Aurora,37870
-44.0007707,-79.4864309,2,Autumn Way (595),a,Autumn Way,22,5377288,92220595,Aurora,37870
 44.0007729,-79.474407,2,Jasper Drive (572),a,Jasper Drive,40,5377272,92091572,Aurora,37870
-44.0007788,-79.4863559,2,Autumn Way (594),a,Autumn Way,22,5377288,92220594,Aurora,37870
-44.0007792,-79.494563,2,Whispering Pine Trail (587),a,Whispering Pine Trail,83,5377367,92744587,Aurora,37870
-44.0007827,-79.4866551,2,Autumn Way (598),a,Autumn Way,22,5377288,92220598,Aurora,37870
 44.0007972,-79.456347,2,Industrial Parkway South (969),a,Industrial Parkway South,129,5377248,560834969,Aurora,37870
 44.0007979,-79.4437294,2,Stone Road (258),a,Stone Road,37,5377238,91850258,Aurora,37870
 44.0008149,-79.4435872,2,Stone Road (257),a,Stone Road,37,5377238,91850257,Aurora,37870
@@ -5469,13 +5121,8 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0008243,-79.4654751,2,Centre Street (116),a,Centre Street,36,5377493,93464116,Aurora,37870
 44.0008276,-79.4473752,2,Chapman Court (526),a,Chapman Court,13,5377237,91848526,Aurora,37870
 44.0008276,-79.4473752,2,Chapman Court (531),a,Chapman Court,13,5377237,91848531,Aurora,37870
-44.0008287,-79.4867288,2,Autumn Way (599),a,Autumn Way,22,5377288,92220599,Aurora,37870
-44.0008351,-79.484496,2,Crawford Rose Drive (573),a,Crawford Rose Drive,33,5377267,92061573,Aurora,37870
-44.0008481,-79.4929647,2,Delayne Drive (304),a,Delayne Drive,30,5377333,92505304,Aurora,37870
 44.0008574,-79.4733008,2,Dunham Crescent (682),a,Dunham Crescent,18,5377437,93139682,Aurora,37870
 44.0008582,-79.482163,2,Aurora Heights Drive (388),a,Aurora Heights Drive,116,5377273,92100388,Aurora,37870
-44.0008602,-79.494561,2,Whispering Pine Trail (592),a,Whispering Pine Trail,83,5377367,92744592,Aurora,37870
-44.0008832,-79.4867648,2,Autumn Way (600),a,Autumn Way,22,5377288,92220600,Aurora,37870
 44.0008855,-79.4448937,2,Millcliff Circle (283),a,Millcliff Circle,20,5377236,91843283,Aurora,37870
 44.0008855,-79.4448937,2,Millcliff Circle (633),a,Millcliff Circle,20,5377236,579512633,Aurora,37870
 44.0008871,-79.4429862,2,Stone Road (256),a,Stone Road,37,5377238,91850256,Aurora,37870
@@ -5483,7 +5130,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0008899,-79.474404,2,Jasper Drive (574),a,Jasper Drive,40,5377272,92091574,Aurora,37870
 44.0008955,-79.4563812,2,Industrial Parkway South (971),a,Industrial Parkway South,129,5377248,560834971,Aurora,37870
 44.0009008,-79.4654968,2,Spruce Street (487),a,Spruce Street,46,5377477,93358487,Aurora,37870
-44.0009018,-79.4929384,2,Delayne Drive (303),a,Delayne Drive,30,5377333,92505303,Aurora,37870
 44.0009081,-79.4428065,2,Stone Road (255),a,Stone Road,37,5377238,91850255,Aurora,37870
 44.0009081,-79.4428065,2,Bayview Avenue (468),a,Bayview Avenue,270,5377249,91922468,Aurora,37870
 44.0009081,-79.4428065,2,Bayview Avenue (052),a,Bayview Avenue,270,5377249,579512052,Aurora,37870
@@ -5491,27 +5137,18 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0009112,-79.4618731,2,Wellington Street East (784),a,Wellington Street East,259,5377571,579512784,Aurora,37870
 44.0009251,-79.4618103,2,Walton Drive (833),a,Walton Drive,62,5377505,93570833,Aurora,37870
 44.0009251,-79.4618103,2,Wellington Street East (739),a,Wellington Street East,259,5377571,93963739,Aurora,37870
-44.000932,-79.4945467,2,Whispering Pine Trail (595),a,Whispering Pine Trail,83,5377367,92744595,Aurora,37870
-44.0009335,-79.4926133,2,Delayne Drive (300),a,Delayne Drive,30,5377333,92505300,Aurora,37870
 44.000935,-79.4771095,2,Collins Crescent (376),a,Collins Crescent,30,5377440,93164376,Aurora,37870
 44.0009434,-79.4817991,2,Aurora Heights Drive (390),a,Aurora Heights Drive,116,5377273,92100390,Aurora,37870
-44.0009455,-79.4928375,2,Delayne Drive (302),a,Delayne Drive,30,5377333,92505302,Aurora,37870
 44.0009475,-79.4448194,2,Millcliff Circle (072),a,Millcliff Circle,20,5377236,440559072,Aurora,37870
-44.0009492,-79.4856281,2,Autumn Way (590),a,Autumn Way,22,5377288,92220590,Aurora,37870
-44.0009492,-79.4856281,2,Autumn Way (593),a,Autumn Way,22,5377288,92220593,Aurora,37870
-44.0009492,-79.4856281,2,Baycroft Lane (069),a,Baycroft Lane,7,5377323,92460069,Aurora,37870
-44.0009532,-79.4927376,2,Delayne Drive (301),a,Delayne Drive,30,5377333,92505301,Aurora,37870
 44.0009636,-79.4564049,2,Industrial Parkway South (962),a,Industrial Parkway South,129,5377248,560834962,Aurora,37870
 44.0009716,-79.4454867,2,Chapman Court (518),a,Chapman Court,13,5377237,91848518,Aurora,37870
 44.0009781,-79.4447828,2,Millcliff Circle (071),a,Millcliff Circle,20,5377236,440559071,Aurora,37870
 44.00098,-79.4771083,2,Collins Crescent (377),a,Collins Crescent,30,5377440,93164377,Aurora,37870
 44.0009801,-79.4459779,2,Chapman Court (519),a,Chapman Court,13,5377237,91848519,Aurora,37870
 44.0010003,-79.4618335,2,Walton Drive (411),a,Walton Drive,62,5377505,328455411,Aurora,37870
-44.0010038,-79.4945324,2,Whispering Pine Trail (598),a,Whispering Pine Trail,83,5377367,92744598,Aurora,37870
 44.0010055,-79.44475,2,Millcliff Circle (284),a,Millcliff Circle,20,5377236,91843284,Aurora,37870
 44.0010069,-79.474401,2,Jasper Drive (576),a,Jasper Drive,40,5377272,92091576,Aurora,37870
 44.0010156,-79.4770825,2,Collins Crescent (378),a,Collins Crescent,30,5377440,93164378,Aurora,37870
-44.0010217,-79.4856573,2,Baycroft Lane (070),a,Baycroft Lane,7,5377323,92460070,Aurora,37870
 44.0010305,-79.4465078,2,Chapman Court (529),a,Chapman Court,13,5377237,91848529,Aurora,37870
 44.0010305,-79.4465078,2,Chapman Court (094),a,Chapman Court,13,5377237,579512094,Aurora,37870
 44.0010309,-79.4463251,2,Chapman Court (521),a,Chapman Court,13,5377237,91848521,Aurora,37870
@@ -5519,7 +5156,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0010449,-79.4813101,2,Aurora Heights Drive (240),a,Aurora Heights Drive,116,5377273,92100240,Aurora,37870
 44.0010449,-79.4813101,2,Aurora Heights Drive (392),a,Aurora Heights Drive,116,5377273,92100392,Aurora,37870
 44.0010449,-79.4813101,2,Foreht Crescent (904),a,Foreht Crescent,41,5377356,92665904,Aurora,37870
-44.0010489,-79.4945312,2,Whispering Pine Trail (601),a,Whispering Pine Trail,83,5377367,92744601,Aurora,37870
 44.0010507,-79.4564328,2,Industrial Parkway South (972),a,Industrial Parkway South,129,5377248,560834972,Aurora,37870
 44.001051,-79.4770317,2,Collins Crescent (379),a,Collins Crescent,30,5377440,93164379,Aurora,37870
 44.0010531,-79.464409,2,Wells Street (176),a,Wells Street,16,5377229,91807176,Aurora,37870
@@ -5533,17 +5169,12 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0010726,-79.4958755,2,Bathurst Street (520),a,Bathurst Street,106,5377589,490766520,Aurora,37870
 44.0010845,-79.4768437,2,Collins Crescent (381),a,Collins Crescent,30,5377440,93164381,Aurora,37870
 44.001088,-79.4744114,2,Jasper Drive (577),a,Jasper Drive,40,5377272,92091577,Aurora,37870
-44.0011029,-79.4945299,2,Whispering Pine Trail (605),a,Whispering Pine Trail,83,5377367,92744605,Aurora,37870
 44.0011056,-79.4605432,2,Berczy Street (696),a,Berczy Street,10,5377226,91793696,Aurora,37870
 44.0011071,-79.4445722,2,Millcliff Circle (285),a,Millcliff Circle,20,5377236,91843285,Aurora,37870
 44.0011177,-79.4766309,2,Collins Crescent (382),a,Collins Crescent,30,5377440,93164382,Aurora,37870
 44.0011217,-79.4593956,2,Ross Street (207),a,Ross Street,7,5377217,530160207,Aurora,37870
 44.0011274,-79.4605507,2,Berczy Street (179),a,Berczy Street,10,5377226,328455179,Aurora,37870
-44.0011435,-79.4847402,2,Autumn Way (591),a,Autumn Way,22,5377288,92220591,Aurora,37870
 44.001146,-79.4813395,2,Foreht Crescent (907),a,Foreht Crescent,41,5377356,92665907,Aurora,37870
-44.0011613,-79.4846498,2,Crawford Rose Drive (575),a,Crawford Rose Drive,33,5377267,92061575,Aurora,37870
-44.0011613,-79.4846498,2,Crawford Rose Drive (576),a,Crawford Rose Drive,33,5377267,92061576,Aurora,37870
-44.0011613,-79.4846498,2,Autumn Way (592),a,Autumn Way,22,5377288,92220592,Aurora,37870
 44.0011613,-79.4606984,2,Wellington Street East (736),a,Wellington Street East,259,5377571,93963736,Aurora,37870
 44.0011638,-79.4807707,2,Aurora Heights Drive (241),a,Aurora Heights Drive,116,5377273,92100241,Aurora,37870
 44.0011646,-79.4679379,2,Yonge Street (639),a,Yonge Street,267,5377116,91404639,Aurora,37870
@@ -5554,8 +5185,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0011884,-79.4605716,2,Wellington Street East (733),a,Wellington Street East,259,5377571,93963733,Aurora,37870
 44.0011884,-79.4605716,2,Wellington Street East (794),a,Wellington Street East,259,5377571,579512794,Aurora,37870
 44.0011964,-79.4744336,2,Jasper Drive (578),a,Jasper Drive,40,5377272,92091578,Aurora,37870
-44.001202,-79.4945398,2,Whispering Pine Trail (700),a,Whispering Pine Trail,83,5377367,92744700,Aurora,37870
-44.0012204,-79.4870681,2,Autumn Way (601),a,Autumn Way,22,5377288,92220601,Aurora,37870
 44.0012254,-79.478471,2,Haida Drive (485),a,Haida Drive,26,5377311,92383485,Aurora,37870
 44.0012256,-79.4471804,2,Chapman Court (524),a,Chapman Court,13,5377237,91848524,Aurora,37870
 44.0012256,-79.4471804,2,Chapman Court (536),a,Chapman Court,13,5377237,91848536,Aurora,37870
@@ -5566,7 +5195,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0012445,-79.4699546,2,Irwin Avenue (136),a,Irwin Avenue,8,5377451,93226136,Aurora,37870
 44.0012586,-79.4698913,2,Irwin Avenue (140),a,Irwin Avenue,8,5377451,93226140,Aurora,37870
 44.001262,-79.4759786,2,Collins Crescent (384),a,Collins Crescent,30,5377440,93164384,Aurora,37870
-44.001265,-79.4945383,2,Whispering Pine Trail (704),a,Whispering Pine Trail,83,5377367,92744704,Aurora,37870
 44.001283,-79.4802563,2,Aurora Heights Drive (243),a,Aurora Heights Drive,116,5377273,92100243,Aurora,37870
 44.001283,-79.4802563,2,Aurora Heights Drive (404),a,Aurora Heights Drive,116,5377273,92100404,Aurora,37870
 44.001283,-79.4802563,2,Foreht Crescent (929),a,Foreht Crescent,41,5377356,92665929,Aurora,37870
@@ -5576,7 +5204,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0013085,-79.4959229,2,Bathurst Street (005),a,Bathurst Street,106,5377589,328456005,Aurora,37870
 44.0013085,-79.4959229,2,Bathurst Street (035),a,Bathurst Street,106,5377589,328456035,Aurora,37870
 44.0013086,-79.4600487,2,Wellington Street East (005),a,Wellington Street East,259,5377571,560835005,Aurora,37870
-44.0013282,-79.4945491,2,Whispering Pine Trail (707),a,Whispering Pine Trail,83,5377367,92744707,Aurora,37870
 44.0013342,-79.4594619,2,Ross Street (168),a,Ross Street,7,5377217,328455168,Aurora,37870
 44.0013385,-79.4756398,2,Collins Crescent (385),a,Collins Crescent,30,5377440,93164385,Aurora,37870
 44.0013701,-79.4594736,2,Ross Street (167),a,Ross Street,7,5377217,328455167,Aurora,37870
@@ -5608,7 +5235,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0015328,-79.468625,2,Irwin Avenue (145),a,Irwin Avenue,8,5377451,93226145,Aurora,37870
 44.001536,-79.4803246,2,Foreht Crescent (931),a,Foreht Crescent,41,5377356,92665931,Aurora,37870
 44.0015398,-79.474684,2,Collins Crescent (194),a,Collins Crescent,30,5377440,334957194,Aurora,37870
-44.0015539,-79.4945933,2,Whispering Pine Trail (715),a,Whispering Pine Trail,83,5377367,92744715,Aurora,37870
 44.0015559,-79.462037,2,Centre Street (092),a,Centre Street,36,5377493,93464092,Aurora,37870
 44.0015559,-79.462037,2,Centre Street (100),a,Centre Street,36,5377493,93464100,Aurora,37870
 44.0015559,-79.462037,2,Walton Drive (797),a,Walton Drive,62,5377505,93570797,Aurora,37870
@@ -5621,8 +5247,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.001584,-79.4684117,2,Irwin Avenue (148),a,Irwin Avenue,8,5377451,93226148,Aurora,37870
 44.0015893,-79.4672971,2,Catherine Avenue (414),a,Catherine Avenue,10,5377506,328455414,Aurora,37870
 44.0015918,-79.4787665,2,Aurora Heights Drive (410),a,Aurora Heights Drive,116,5377273,92100410,Aurora,37870
-44.0016033,-79.4874325,2,Autumn Way (602),a,Autumn Way,22,5377288,92220602,Aurora,37870
-44.001619,-79.485898,2,Baycroft Lane (071),a,Baycroft Lane,7,5377323,92460071,Aurora,37870
 44.0016221,-79.4786482,2,Aurora Heights Drive (413),a,Aurora Heights Drive,116,5377273,92100413,Aurora,37870
 44.0016221,-79.4786482,2,Aurora Heights Drive (422),a,Aurora Heights Drive,116,5377273,92100422,Aurora,37870
 44.0016221,-79.4786482,2,Haida Drive (486),a,Haida Drive,26,5377311,92383486,Aurora,37870
@@ -5630,7 +5254,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0016241,-79.4566442,2,Industrial Parkway South (981),a,Industrial Parkway South,129,5377248,91900981,Aurora,37870
 44.0016241,-79.4566442,2,Industrial Parkway South (368),a,Industrial Parkway South,129,5377248,579512368,Aurora,37870
 44.0016323,-79.4682101,2,Irwin Avenue (150),a,Irwin Avenue,8,5377451,93226150,Aurora,37870
-44.0016354,-79.4946287,2,Whispering Pine Trail (718),a,Whispering Pine Trail,83,5377367,92744718,Aurora,37870
 44.001642,-79.4585634,2,Duggan Lane (514),a,Duggan Lane,4,5377539,93767514,Aurora,37870
 44.001642,-79.4585634,2,Wellington Street East (523),a,Wellington Street East,259,5377571,93963523,Aurora,37870
 44.0016437,-79.4510481,2,Mary Street (895),a,Mary Street,32,5377215,91747895,Aurora,37870
@@ -5641,47 +5264,33 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0016693,-79.4680602,2,Irwin Avenue (157),a,Irwin Avenue,8,5377451,93226157,Aurora,37870
 44.0016868,-79.4815057,2,Foreht Crescent (911),a,Foreht Crescent,41,5377356,92665911,Aurora,37870
 44.0016978,-79.4782749,2,Aurora Heights Drive (424),a,Aurora Heights Drive,116,5377273,92100424,Aurora,37870
-44.0016989,-79.4946645,2,Whispering Pine Trail (722),a,Whispering Pine Trail,83,5377367,92744722,Aurora,37870
-44.0017032,-79.4874924,2,Autumn Way (603),a,Autumn Way,22,5377288,92220603,Aurora,37870
 44.0017092,-79.4585907,2,Duggan Lane (434),a,Duggan Lane,4,5377539,328455434,Aurora,37870
 44.0017297,-79.4745946,2,Jasper Drive (559),a,Jasper Drive,40,5377272,92091559,Aurora,37870
-44.0017393,-79.4875039,2,Autumn Way (604),a,Autumn Way,22,5377288,92220604,Aurora,37870
 44.00174,-79.4581446,2,Wellington Street East (096),a,Wellington Street East,259,5377571,384337096,Aurora,37870
 44.0017406,-79.4781117,2,Aurora Heights Drive (427),a,Aurora Heights Drive,116,5377273,92100427,Aurora,37870
 44.0017411,-79.4586024,2,Duggan Lane (435),a,Duggan Lane,4,5377539,328455435,Aurora,37870
 44.0017447,-79.4566881,2,Industrial Parkway South (980),a,Industrial Parkway South,129,5377248,91900980,Aurora,37870
-44.0017625,-79.4947128,2,Whispering Pine Trail (726),a,Whispering Pine Trail,83,5377367,92744726,Aurora,37870
 44.0017625,-79.4657412,2,Spruce Street (485),a,Spruce Street,46,5377477,93358485,Aurora,37870
 44.0017625,-79.4657412,2,Centre Street (121),a,Centre Street,36,5377493,93464121,Aurora,37870
 44.0017738,-79.4580001,2,Wellington Street East (641),a,Wellington Street East,259,5377571,328455641,Aurora,37870
-44.0017752,-79.4874905,2,Autumn Way (605),a,Autumn Way,22,5377288,92220605,Aurora,37870
 44.0017813,-79.4659274,2,Catherine Avenue (560),a,Catherine Avenue,10,5377506,93575560,Aurora,37870
 44.0017886,-79.4657185,2,Centre Street (119),a,Centre Street,36,5377493,93464119,Aurora,37870
 44.0017886,-79.4657185,2,Centre Street (120),a,Centre Street,36,5377493,93464120,Aurora,37870
 44.001801,-79.4779106,2,Aurora Heights Drive (429),a,Aurora Heights Drive,116,5377273,92100429,Aurora,37870
 44.0018021,-79.4430191,2,Bayview Avenue (704),a,Bayview Avenue,270,5377249,507594704,Aurora,37870
 44.0018021,-79.4430191,2,Bayview Avenue (713),a,Bayview Avenue,270,5377249,507594713,Aurora,37870
-44.0018083,-79.494774,2,Whispering Pine Trail (732),a,Whispering Pine Trail,83,5377367,92744732,Aurora,37870
 44.0018103,-79.4578469,2,Wellington Street East (095),a,Wellington Street East,259,5377571,384337095,Aurora,37870
-44.0018112,-79.4874896,2,Autumn Way (606),a,Autumn Way,22,5377288,92220606,Aurora,37870
-44.001822,-79.4910317,2,Kemano Road (641),a,Kemano Road,51,5377309,92366641,Aurora,37870
 44.0018249,-79.4608842,2,Centre Street (093),a,Centre Street,36,5377493,93464093,Aurora,37870
-44.0018287,-79.4874518,2,Autumn Way (607),a,Autumn Way,22,5377288,92220607,Aurora,37870
 44.0018289,-79.4656836,2,Centre Street (118),a,Centre Street,36,5377493,93464118,Aurora,37870
-44.0018326,-79.4911562,2,Kemano Road (643),a,Kemano Road,51,5377309,92366643,Aurora,37870
 44.001838,-79.4575663,2,Wellington Street East (526),a,Wellington Street East,259,5377571,93963526,Aurora,37870
 44.0018435,-79.4577078,2,Wellington Street East (521),a,Wellington Street East,259,5377571,93963521,Aurora,37870
 44.0018435,-79.4577078,2,Wellington Street East (525),a,Wellington Street East,259,5377571,93963525,Aurora,37870
 44.0018435,-79.4577078,2,Wellington Street East (542),a,Wellington Street East,259,5377571,93963542,Aurora,37870
-44.001846,-79.4874014,2,Autumn Way (608),a,Autumn Way,22,5377288,92220608,Aurora,37870
 44.0018493,-79.481539,2,Foreht Crescent (914),a,Foreht Crescent,41,5377356,92665914,Aurora,37870
-44.001854,-79.4873264,2,Autumn Way (609),a,Autumn Way,22,5377288,92220609,Aurora,37870
 44.0018594,-79.4658409,2,Catherine Avenue (561),a,Catherine Avenue,10,5377506,93575561,Aurora,37870
 44.0018594,-79.4658409,2,Catherine Avenue (562),a,Catherine Avenue,10,5377506,93575562,Aurora,37870
 44.0018604,-79.4574532,2,Wellington Street East (527),a,Wellington Street East,259,5377571,93963527,Aurora,37870
 44.0018693,-79.4508653,2,Mary Street (460),a,Mary Street,32,5377215,667084460,Aurora,37870
-44.0018698,-79.4912425,2,Kemano Road (645),a,Kemano Road,51,5377309,92366645,Aurora,37870
-44.0018722,-79.4948347,2,Whispering Pine Trail (735),a,Whispering Pine Trail,83,5377367,92744735,Aurora,37870
 44.0018742,-79.4746283,2,Jasper Drive (560),a,Jasper Drive,40,5377272,92091560,Aurora,37870
 44.0018753,-79.46063,2,Centre Street (094),a,Centre Street,36,5377493,93464094,Aurora,37870
 44.00188,-79.4777589,2,Aurora Heights Drive (431),a,Aurora Heights Drive,116,5377273,92100431,Aurora,37870
@@ -5690,12 +5299,10 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0019265,-79.4657665,2,Spruce Street (530),a,Spruce Street,46,5377477,93358530,Aurora,37870
 44.0019265,-79.4657665,2,Catherine Avenue (563),a,Catherine Avenue,10,5377506,93575563,Aurora,37870
 44.0019269,-79.4575997,2,Wellington Street East (541),a,Wellington Street East,259,5377571,93963541,Aurora,37870
-44.0019357,-79.4948705,2,Whispering Pine Trail (739),a,Whispering Pine Trail,83,5377367,92744739,Aurora,37870
 44.001937,-79.4445298,2,Alder Grove (358),a,Alder Grove,2,5377235,91837358,Aurora,37870
 44.001937,-79.4445298,2,Millcliff Circle (287),a,Millcliff Circle,20,5377236,91843287,Aurora,37870
 44.0019396,-79.4849543,2,Crawford Rose Drive (580),a,Crawford Rose Drive,33,5377267,92061580,Aurora,37870
 44.0019396,-79.4815616,2,Foreht Crescent (915),a,Foreht Crescent,41,5377356,92665915,Aurora,37870
-44.0019428,-79.4913155,2,Kemano Road (648),a,Kemano Road,51,5377309,92366648,Aurora,37870
 44.0019477,-79.4602644,2,Centre Street (095),a,Centre Street,36,5377493,93464095,Aurora,37870
 44.0019518,-79.4804512,2,Foreht Crescent (932),a,Foreht Crescent,41,5377356,92665932,Aurora,37870
 44.0019545,-79.4569505,2,Wellington Street East (528),a,Wellington Street East,259,5377571,93963528,Aurora,37870
@@ -5719,14 +5326,11 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0020594,-79.4643458,2,Catherine Avenue (555),a,Catherine Avenue,10,5377506,93575555,Aurora,37870
 44.0020594,-79.4643458,2,Fleury Street (947),a,Fleury Street,12,5377550,93812947,Aurora,37870
 44.0020603,-79.4804859,2,Foreht Crescent (933),a,Foreht Crescent,41,5377356,92665933,Aurora,37870
-44.0020622,-79.4949048,2,Whispering Pine Trail (745),a,Whispering Pine Trail,83,5377367,92744745,Aurora,37870
-44.0020773,-79.4899151,2,Kemano Road (639),a,Kemano Road,51,5377309,92366639,Aurora,37870
 44.0020791,-79.4960917,2,Orchard Heights Boulevard (766),a,Orchard Heights Boulevard,137,5377282,92179766,Aurora,37870
 44.0020791,-79.4960917,2,Bathurst Street (006),a,Bathurst Street,106,5377589,328456006,Aurora,37870
 44.0020791,-79.4960917,2,Bathurst Street (013),a,Bathurst Street,106,5377589,328456013,Aurora,37870
 44.002081,-79.4506938,2,Mary Street (896),a,Mary Street,32,5377215,91747896,Aurora,37870
 44.0020841,-79.4815954,2,Foreht Crescent (916),a,Foreht Crescent,41,5377356,92665916,Aurora,37870
-44.0020853,-79.4862187,2,Autumn Way (610),a,Autumn Way,22,5377288,92220610,Aurora,37870
 44.0020861,-79.4587276,2,Duggan Lane (518),a,Duggan Lane,4,5377539,93767518,Aurora,37870
 44.0020877,-79.4568151,2,Industrial Parkway South (930),a,Industrial Parkway South,129,5377248,91900930,Aurora,37870
 44.0020877,-79.4568151,2,Industrial Parkway North (614),a,Industrial Parkway North,117,5377494,93476614,Aurora,37870
@@ -5734,9 +5338,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0020877,-79.4568151,2,Wellington Street East (538),a,Wellington Street East,259,5377571,93963538,Aurora,37870
 44.002103,-79.4762564,2,Tecumseh Drive (287),a,Tecumseh Drive,34,5377363,92717287,Aurora,37870
 44.0021033,-79.4773656,2,Tecumseh Drive (276),a,Tecumseh Drive,34,5377363,92717276,Aurora,37870
-44.002108,-79.48611,2,Autumn Way (611),a,Autumn Way,22,5377288,92220611,Aurora,37870
-44.002108,-79.48611,2,Baycroft Lane (066),a,Baycroft Lane,7,5377323,92460066,Aurora,37870
-44.002108,-79.48611,2,Baycroft Lane (072),a,Baycroft Lane,7,5377323,92460072,Aurora,37870
 44.0021119,-79.4562232,2,Wellington Street East (532),a,Wellington Street East,259,5377571,93963532,Aurora,37870
 44.0021197,-79.4775033,2,Aurora Heights Drive (341),a,Aurora Heights Drive,116,5377273,92100341,Aurora,37870
 44.0021197,-79.4775033,2,Aurora Heights Drive (435),a,Aurora Heights Drive,116,5377273,92100435,Aurora,37870
@@ -5757,9 +5358,7 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0021917,-79.4560864,2,Wellington Street East (533),a,Wellington Street East,259,5377571,93963533,Aurora,37870
 44.0021917,-79.4560864,2,Wellington Street East (534),a,Wellington Street East,259,5377571,93963534,Aurora,37870
 44.0021917,-79.4560864,2,Wellington Street East (379),a,Wellington Street East,259,5377571,661630379,Aurora,37870
-44.0021943,-79.4949408,2,Whispering Pine Trail (749),a,Whispering Pine Trail,83,5377367,92744749,Aurora,37870
 44.0022081,-79.4562533,2,Wellington Street East (535),a,Wellington Street East,259,5377571,93963535,Aurora,37870
-44.002215,-79.4949481,2,Whispering Pine Trail (106),a,Whispering Pine Trail,83,5377367,478504106,Aurora,37870
 44.0022201,-79.4590314,2,Centre Street (902),a,Centre Street,36,5377493,520309902,Aurora,37870
 44.0022273,-79.4559255,2,Wellington Street East (378),a,Wellington Street East,259,5377571,661630378,Aurora,37870
 44.0022286,-79.4816291,2,Foreht Crescent (917),a,Foreht Crescent,41,5377356,92665917,Aurora,37870
@@ -5769,16 +5368,11 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0022307,-79.4757043,2,Tecumseh Drive (245),a,Tecumseh Drive,34,5377363,92717245,Aurora,37870
 44.0022372,-79.4761906,2,Kitimat Crescent (159),a,Kitimat Crescent,21,5377446,93200159,Aurora,37870
 44.0022447,-79.4774252,2,Aurora Heights Drive (350),a,Aurora Heights Drive,116,5377273,92100350,Aurora,37870
-44.0022694,-79.4889835,2,Kemano Road (637),a,Kemano Road,51,5377309,92366637,Aurora,37870
 44.0022739,-79.4587896,2,Centre Street (097),a,Centre Street,36,5377493,93464097,Aurora,37870
 44.0022739,-79.4587896,2,Centre Street (104),a,Centre Street,36,5377493,93464104,Aurora,37870
 44.0022774,-79.4644024,2,Fleury Street (956),a,Fleury Street,12,5377550,93812956,Aurora,37870
 44.0022806,-79.4556844,2,Wellington Street East (377),a,Wellington Street East,259,5377571,661630377,Aurora,37870
 44.0022839,-79.474967,2,Jasper Drive (563),a,Jasper Drive,40,5377272,92091563,Aurora,37870
-44.0022881,-79.4949739,2,Orchard Heights Boulevard (656),a,Orchard Heights Boulevard,137,5377282,92179656,Aurora,37870
-44.0022881,-79.4949739,2,Orchard Heights Boulevard (697),a,Orchard Heights Boulevard,137,5377282,579512697,Aurora,37870
-44.0022881,-79.4949739,2,Whispering Pine Trail (752),a,Whispering Pine Trail,83,5377367,92744752,Aurora,37870
-44.0022881,-79.4949739,2,Whispering Pine Trail (755),a,Whispering Pine Trail,83,5377367,92744755,Aurora,37870
 44.0022925,-79.4850825,2,Crawford Rose Drive (583),a,Crawford Rose Drive,33,5377267,92061583,Aurora,37870
 44.0023014,-79.4506104,2,Mary Street (897),a,Mary Street,32,5377215,91747897,Aurora,37870
 44.0023079,-79.458639,2,Centre Street (105),a,Centre Street,36,5377493,93464105,Aurora,37870
@@ -5788,11 +5382,8 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0023524,-79.4793803,2,Algonquin Crescent (666),a,Algonquin Crescent,37,5377277,630408666,Aurora,37870
 44.0023553,-79.4794761,2,Algonquin Crescent (667),a,Algonquin Crescent,37,5377277,630408667,Aurora,37870
 44.0023553,-79.4792475,2,Algonquin Crescent (665),a,Algonquin Crescent,37,5377277,630408665,Aurora,37870
-44.0023557,-79.4946354,2,Orchard Heights Boulevard (659),a,Orchard Heights Boulevard,137,5377282,92179659,Aurora,37870
 44.0023588,-79.478924,2,Haida Drive (209),a,Haida Drive,26,5377311,530160209,Aurora,37870
-44.0023611,-79.4916292,2,Kemano Road (650),a,Kemano Road,51,5377309,92366650,Aurora,37870
 44.0023643,-79.4751153,2,Jasper Drive (940),a,Jasper Drive,40,5377272,630408940,Aurora,37870
-44.00237,-79.4949903,2,Whispering Pine Trail (107),a,Whispering Pine Trail,83,5377367,478504107,Aurora,37870
 44.0023749,-79.479122,2,Algonquin Crescent (664),a,Algonquin Crescent,37,5377277,630408664,Aurora,37870
 44.0023823,-79.4751486,2,Jasper Drive (941),a,Jasper Drive,40,5377272,630408941,Aurora,37870
 44.0023913,-79.4816748,2,Foreht Crescent (918),a,Foreht Crescent,41,5377356,92665918,Aurora,37870
@@ -5802,7 +5393,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0023931,-79.4582876,2,Centre Court (723),a,Centre Court,2,5377513,93636723,Aurora,37870
 44.0023948,-79.4644243,2,Fleury Street (959),a,Fleury Street,12,5377550,93812959,Aurora,37870
 44.0023994,-79.4761989,2,Kitimat Crescent (160),a,Kitimat Crescent,21,5377446,93200160,Aurora,37870
-44.0024029,-79.4949969,2,Whispering Pine Trail (758),a,Whispering Pine Trail,83,5377367,92744758,Aurora,37870
 44.0024039,-79.4751885,2,Jasper Drive (564),a,Jasper Drive,40,5377272,92091564,Aurora,37870
 44.0024039,-79.4751885,2,Tecumseh Drive (249),a,Tecumseh Drive,34,5377363,92717249,Aurora,37870
 44.0024039,-79.4751885,2,Tecumseh Drive (321),a,Tecumseh Drive,34,5377363,92717321,Aurora,37870
@@ -5811,17 +5401,12 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0024089,-79.4789428,2,Algonquin Crescent (963),a,Algonquin Crescent,37,5377277,92132963,Aurora,37870
 44.0024089,-79.4789428,2,Algonquin Crescent (995),a,Algonquin Crescent,37,5377277,92132995,Aurora,37870
 44.0024089,-79.4789428,2,Haida Drive (488),a,Haida Drive,26,5377311,92383488,Aurora,37870
-44.0024118,-79.4943274,2,Orchard Heights Boulevard (662),a,Orchard Heights Boulevard,137,5377282,92179662,Aurora,37870
 44.0024188,-79.4851043,2,Crawford Rose Drive (584),a,Crawford Rose Drive,33,5377267,92061584,Aurora,37870
 44.0024252,-79.4549672,2,Wellington Street East (376),a,Wellington Street East,259,5377571,661630376,Aurora,37870
 44.0024478,-79.4623399,2,Walton Drive (800),a,Walton Drive,62,5377505,93570800,Aurora,37870
 44.0024478,-79.4623399,2,Walton Drive (850),a,Walton Drive,62,5377505,93570850,Aurora,37870
 44.0024478,-79.4623399,2,Catherine Avenue (556),a,Catherine Avenue,10,5377506,93575556,Aurora,37870
-44.0024496,-79.4881095,2,Kemano Road (635),a,Kemano Road,51,5377309,92366635,Aurora,37870
-44.0024496,-79.4881095,2,Kemano Road (672),a,Kemano Road,51,5377309,92366672,Aurora,37870
-44.0024496,-79.4881095,2,Fielding Drive (838),a,Fielding Drive,14,5377336,92521838,Aurora,37870
 44.0024504,-79.4658823,2,Spruce Street (534),a,Spruce Street,46,5377477,93358534,Aurora,37870
-44.0024527,-79.4917516,2,Kemano Road (651),a,Kemano Road,51,5377309,92366651,Aurora,37870
 44.0024643,-79.4569712,2,Industrial Parkway North (612),a,Industrial Parkway North,117,5377494,93476612,Aurora,37870
 44.0024643,-79.4569712,2,Industrial Parkway North (724),a,Industrial Parkway North,117,5377494,93476724,Aurora,37870
 44.0024729,-79.4795063,2,Algonquin Crescent (669),a,Algonquin Crescent,37,5377277,630408669,Aurora,37870
@@ -5829,11 +5414,9 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0024899,-79.450588,2,Mary Street (549),a,Mary Street,32,5377215,579512549,Aurora,37870
 44.0024935,-79.4805621,2,Foreht Crescent (936),a,Foreht Crescent,41,5377356,92665936,Aurora,37870
 44.0024941,-79.4644467,2,Fleury Street (962),a,Fleury Street,12,5377550,93812962,Aurora,37870
-44.0024994,-79.4939208,2,Orchard Heights Boulevard (667),a,Orchard Heights Boulevard,137,5377282,92179667,Aurora,37870
 44.0024996,-79.481697,2,Foreht Crescent (919),a,Foreht Crescent,41,5377356,92665919,Aurora,37870
 44.0025024,-79.4785943,2,Algonquin Crescent (724),a,Algonquin Crescent,37,5377277,630408724,Aurora,37870
 44.0025164,-79.457734,2,Centre Street (997),a,Centre Street,36,5377493,630408997,Aurora,37870
-44.0025267,-79.4918994,2,Kemano Road (652),a,Kemano Road,51,5377309,92366652,Aurora,37870
 44.0025315,-79.4773306,2,Aurora Heights Drive (355),a,Aurora Heights Drive,116,5377273,92100355,Aurora,37870
 44.0025382,-79.4846023,2,April Gardens (329),a,April Gardens,17,5377463,93285329,Aurora,37870
 44.0025435,-79.4843278,2,April Gardens (330),a,April Gardens,17,5377463,93285330,Aurora,37870
@@ -5843,7 +5426,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0025575,-79.4850668,2,Crawford Rose Drive (521),a,Crawford Rose Drive,33,5377267,92061521,Aurora,37870
 44.0025575,-79.4850668,2,Crawford Rose Drive (585),a,Crawford Rose Drive,33,5377267,92061585,Aurora,37870
 44.0025575,-79.4850668,2,April Gardens (327),a,April Gardens,17,5377463,93285327,Aurora,37870
-44.0025596,-79.48816,2,Fielding Drive (839),a,Fielding Drive,14,5377336,92521839,Aurora,37870
 44.0025751,-79.4839902,2,April Gardens (332),a,April Gardens,17,5377463,93285332,Aurora,37870
 44.0025845,-79.4644693,2,Fleury Street (965),a,Fleury Street,12,5377550,93812965,Aurora,37870
 44.0025916,-79.4750839,2,Tecumseh Drive (325),a,Tecumseh Drive,34,5377363,92717325,Aurora,37870
@@ -5855,7 +5437,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.002631,-79.4572277,2,Centre Street (102),a,Centre Street,36,5377493,93464102,Aurora,37870
 44.0026339,-79.4836768,2,April Gardens (333),a,April Gardens,17,5377463,93285333,Aurora,37870
 44.0026521,-79.4850484,2,Crawford Rose Drive (525),a,Crawford Rose Drive,33,5377267,92061525,Aurora,37870
-44.0026723,-79.4933801,2,Orchard Heights Boulevard (672),a,Orchard Heights Boulevard,137,5377282,92179672,Aurora,37870
 44.0026737,-79.4570579,2,Centre Street (103),a,Centre Street,36,5377493,93464103,Aurora,37870
 44.0026737,-79.4570579,2,Industrial Parkway North (708),a,Industrial Parkway North,117,5377494,93476708,Aurora,37870
 44.0026737,-79.4570579,2,Industrial Parkway North (725),a,Industrial Parkway North,117,5377494,93476725,Aurora,37870
@@ -5863,7 +5444,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0026928,-79.4644915,2,Fleury Street (966),a,Fleury Street,12,5377550,93812966,Aurora,37870
 44.0026961,-79.4784245,2,Algonquin Crescent (725),a,Algonquin Crescent,37,5377277,630408725,Aurora,37870
 44.0026985,-79.4615726,2,Birch Court (680),a,Birch Court,9,5377538,93763680,Aurora,37870
-44.0027022,-79.4922318,2,Kemano Road (653),a,Kemano Road,51,5377309,92366653,Aurora,37870
 44.002705,-79.4794844,2,Algonquin Crescent (671),a,Algonquin Crescent,37,5377277,630408671,Aurora,37870
 44.0027272,-79.4832379,2,April Gardens (334),a,April Gardens,17,5377463,93285334,Aurora,37870
 44.0027275,-79.4805561,2,Foreht Crescent (938),a,Foreht Crescent,41,5377356,92665938,Aurora,37870
@@ -5876,7 +5456,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0027604,-79.4735703,2,Huron Court (303),a,Huron Court,15,5377331,92498303,Aurora,37870
 44.0027621,-79.473695,2,Huron Court (304),a,Huron Court,15,5377331,92498304,Aurora,37870
 44.0027679,-79.4734578,2,Huron Court (302),a,Huron Court,15,5377331,92498302,Aurora,37870
-44.0027688,-79.486385,2,Baycroft Lane (067),a,Baycroft Lane,7,5377323,92460067,Aurora,37870
 44.0027697,-79.4830497,2,April Gardens (335),a,April Gardens,17,5377463,93285335,Aurora,37870
 44.0027754,-79.4681856,2,Maple Street (888),a,Maple Street,20,5377514,653915888,Aurora,37870
 44.0027774,-79.4681734,2,Maple Street (018),a,Maple Street,20,5377514,93644018,Aurora,37870
@@ -5895,9 +5474,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0028048,-79.4679137,2,Maple Street (399),a,Maple Street,20,5377514,328455399,Aurora,37870
 44.0028064,-79.474991,2,Tecumseh Drive (328),a,Tecumseh Drive,34,5377363,92717328,Aurora,37870
 44.00281,-79.4678562,2,Maple Street (020),a,Maple Street,20,5377514,93644020,Aurora,37870
-44.0028142,-79.4864039,2,Kemano Road (655),a,Kemano Road,51,5377309,92366655,Aurora,37870
-44.0028142,-79.4864039,2,Kemano Road (673),a,Kemano Road,51,5377309,92366673,Aurora,37870
-44.0028142,-79.4864039,2,Baycroft Lane (068),a,Baycroft Lane,7,5377323,92460068,Aurora,37870
 44.0028255,-79.4676687,2,Maple Street (021),a,Maple Street,20,5377514,93644021,Aurora,37870
 44.0028354,-79.4805409,2,Foreht Crescent (939),a,Foreht Crescent,41,5377356,92665939,Aurora,37870
 44.0028384,-79.4740173,2,Huron Court (308),a,Huron Court,15,5377331,92498308,Aurora,37870
@@ -5913,7 +5489,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0028735,-79.450745,2,Mary Street (626),a,Mary Street,32,5377215,630408626,Aurora,37870
 44.0028752,-79.4828599,2,April Gardens (339),a,April Gardens,17,5377463,93285339,Aurora,37870
 44.0028825,-79.4645365,2,Fleury Street (969),a,Fleury Street,12,5377550,93812969,Aurora,37870
-44.0028832,-79.4929881,2,Orchard Heights Boulevard (676),a,Orchard Heights Boulevard,137,5377282,92179676,Aurora,37870
 44.0028853,-79.4741533,2,Huron Court (310),a,Huron Court,15,5377331,92498310,Aurora,37870
 44.0028906,-79.4671557,2,Maple Street (023),a,Maple Street,20,5377514,93644023,Aurora,37870
 44.0028984,-79.417152,2,Leslie Street (735),a,Leslie Street,225,5377572,486769735,Aurora,37870
@@ -5936,11 +5511,9 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0029814,-79.4665421,2,Maple Street (024),a,Maple Street,20,5377514,93644024,Aurora,37870
 44.0029871,-79.4743628,2,Huron Court (315),a,Huron Court,15,5377331,92498315,Aurora,37870
 44.0029973,-79.4449004,2,Millcliff Circle (289),a,Millcliff Circle,20,5377236,91843289,Aurora,37870
-44.0029977,-79.4926911,2,Kemano Road (844),a,Kemano Road,51,5377309,349255844,Aurora,37870
 44.0030025,-79.4849896,2,Crawford Rose Drive (531),a,Crawford Rose Drive,33,5377267,92061531,Aurora,37870
 44.0030055,-79.4458844,2,Millcliff Circle (295),a,Millcliff Circle,20,5377236,91843295,Aurora,37870
 44.0030065,-79.480549,2,Foreht Crescent (941),a,Foreht Crescent,41,5377356,92665941,Aurora,37870
-44.003007,-79.4928289,2,Orchard Heights Boulevard (843),a,Orchard Heights Boulevard,137,5377282,349255843,Aurora,37870
 44.0030096,-79.4760461,2,Kitimat Crescent (166),a,Kitimat Crescent,21,5377446,93200166,Aurora,37870
 44.0030126,-79.4749234,2,Tecumseh Drive (332),a,Tecumseh Drive,34,5377363,92717332,Aurora,37870
 44.003015,-79.4794655,2,Algonquin Crescent (673),a,Algonquin Crescent,37,5377277,630408673,Aurora,37870
@@ -5952,10 +5525,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0030274,-79.4522713,2,Wellington Street East (380),a,Wellington Street East,259,5377571,661630380,Aurora,37870
 44.0030354,-79.4661674,2,Maple Street (646),a,Maple Street,20,5377514,630408646,Aurora,37870
 44.0030391,-79.4816458,2,Foreht Crescent (926),a,Foreht Crescent,41,5377356,92665926,Aurora,37870
-44.0030514,-79.4927717,2,Orchard Heights Boulevard (680),a,Orchard Heights Boulevard,137,5377282,92179680,Aurora,37870
-44.0030514,-79.4927717,2,Orchard Heights Boulevard (750),a,Orchard Heights Boulevard,137,5377282,92179750,Aurora,37870
-44.0030514,-79.4927717,2,Kemano Road (654),a,Kemano Road,51,5377309,92366654,Aurora,37870
-44.0030514,-79.4927717,2,Pineneedle Drive (641),a,Pineneedle Drive,30,5377316,92424641,Aurora,37870
 44.0030556,-79.4660288,2,Spruce Street (536),a,Spruce Street,46,5377477,93358536,Aurora,37870
 44.0030556,-79.4660288,2,Spruce Street (538),a,Spruce Street,46,5377477,93358538,Aurora,37870
 44.0030556,-79.4660288,2,Maple Street (026),a,Maple Street,20,5377514,93644026,Aurora,37870
@@ -5969,10 +5538,8 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0030895,-79.4625229,2,Walton Drive (852),a,Walton Drive,62,5377505,93570852,Aurora,37870
 44.0030901,-79.48142,2,Foreht Crescent (927),a,Foreht Crescent,41,5377356,92665927,Aurora,37870
 44.0030905,-79.464606,2,Fleury Street (974),a,Fleury Street,12,5377550,93812974,Aurora,37870
-44.0030964,-79.4928482,2,Pineneedle Drive (845),a,Pineneedle Drive,30,5377316,349255845,Aurora,37870
 44.0031016,-79.4952153,2,Whispering Pine Trail (777),a,Whispering Pine Trail,83,5377367,92744777,Aurora,37870
 44.0031056,-79.4450125,2,Millcliff Circle (290),a,Millcliff Circle,20,5377236,91843290,Aurora,37870
-44.0031082,-79.4926901,2,Orchard Heights Boulevard (857),a,Orchard Heights Boulevard,137,5377282,349255857,Aurora,37870
 44.0031146,-79.4457391,2,Millcliff Circle (293),a,Millcliff Circle,20,5377236,91843293,Aurora,37870
 44.0031183,-79.479477,2,Algonquin Crescent (674),a,Algonquin Crescent,37,5377277,630408674,Aurora,37870
 44.0031188,-79.4747835,2,Huron Court (318),a,Huron Court,15,5377331,92498318,Aurora,37870
@@ -6005,7 +5572,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0031833,-79.4748941,2,Tecumseh Drive (297),a,Tecumseh Drive,34,5377363,92717297,Aurora,37870
 44.0031857,-79.4616473,2,Birch Court (682),a,Birch Court,9,5377538,93763682,Aurora,37870
 44.003188,-79.4452433,2,Millcliff Circle (292),a,Millcliff Circle,20,5377236,91843292,Aurora,37870
-44.0031928,-79.4925686,2,Orchard Heights Boulevard (751),a,Orchard Heights Boulevard,137,5377282,92179751,Aurora,37870
 44.0031953,-79.4794883,2,Algonquin Crescent (675),a,Algonquin Crescent,37,5377277,630408675,Aurora,37870
 44.0032055,-79.4651269,2,Maple Street (036),a,Maple Street,20,5377514,93644036,Aurora,37870
 44.0032069,-79.4759911,2,Kitimat Crescent (168),a,Kitimat Crescent,21,5377446,93200168,Aurora,37870
@@ -6019,7 +5585,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.003239,-79.4812481,2,Sioux Gate (864),a,Sioux Gate,4,5377444,93188864,Aurora,37870
 44.0032426,-79.4625314,2,Walton Drive (853),a,Walton Drive,62,5377505,93570853,Aurora,37870
 44.0032512,-79.4631674,2,Cedar Crescent (464),a,Cedar Crescent,19,5377530,93721464,Aurora,37870
-44.003254,-79.4931159,2,Pineneedle Drive (642),a,Pineneedle Drive,30,5377316,92424642,Aurora,37870
 44.0032545,-79.4647514,2,Maple Street (037),a,Maple Street,20,5377514,93644037,Aurora,37870
 44.0032549,-79.4748673,2,Tecumseh Drive (300),a,Tecumseh Drive,34,5377363,92717300,Aurora,37870
 44.0032559,-79.451063,2,Wellington Street East (519),a,Wellington Street East,259,5377571,93963519,Aurora,37870
@@ -6038,7 +5603,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0032961,-79.4684551,2,Yonge Street (982),a,Yonge Street,267,5377116,560834982,Aurora,37870
 44.0032984,-79.4633283,2,Cedar Crescent (469),a,Cedar Crescent,19,5377530,93721469,Aurora,37870
 44.0033119,-79.477111,2,Aurora Heights Drive (361),a,Aurora Heights Drive,116,5377273,92100361,Aurora,37870
-44.0033168,-79.4924158,2,Orchard Heights Boulevard (752),a,Orchard Heights Boulevard,137,5377282,92179752,Aurora,37870
 44.0033169,-79.4507529,2,Wellington Street East (663),a,Wellington Street East,259,5377571,93963663,Aurora,37870
 44.0033178,-79.4573808,2,Industrial Parkway North (995),a,Industrial Parkway North,117,5377494,630408995,Aurora,37870
 44.0033283,-79.4642131,2,Maple Street (031),a,Maple Street,20,5377514,93644031,Aurora,37870
@@ -6056,7 +5620,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0033865,-79.4625153,2,Birch Court (692),a,Birch Court,9,5377538,93763692,Aurora,37870
 44.0033879,-79.4875743,2,Moffat Crescent (266),a,Moffat Crescent,26,5377361,92705266,Aurora,37870
 44.003391,-79.485092,2,Crawford Rose Drive (536),a,Crawford Rose Drive,33,5377267,92061536,Aurora,37870
-44.0033915,-79.4932995,2,Pineneedle Drive (643),a,Pineneedle Drive,30,5377316,92424643,Aurora,37870
 44.0033984,-79.4634006,2,Cedar Crescent (475),a,Cedar Crescent,19,5377530,93721475,Aurora,37870
 44.0034088,-79.4952948,2,Whispering Pine Trail (788),a,Whispering Pine Trail,83,5377367,92744788,Aurora,37870
 44.0034123,-79.4509673,2,John West Way (429),a,John West Way,47,5377518,93668429,Aurora,37870
@@ -6069,10 +5632,8 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0034392,-79.461753,2,Birch Court (684),a,Birch Court,9,5377538,93763684,Aurora,37870
 44.0034401,-79.4624889,2,Walton Drive (821),a,Walton Drive,62,5377505,93570821,Aurora,37870
 44.0034579,-79.4759099,2,Kitimat Crescent (170),a,Kitimat Crescent,21,5377446,93200170,Aurora,37870
-44.0034587,-79.49225,2,Orchard Heights Boulevard (753),a,Orchard Heights Boulevard,137,5377282,92179753,Aurora,37870
 44.0034589,-79.479546,2,Algonquin Crescent (678),a,Algonquin Crescent,37,5377277,630408678,Aurora,37870
 44.0034627,-79.4574865,2,Industrial Parkway North (714),a,Industrial Parkway North,117,5377494,93476714,Aurora,37870
-44.0034645,-79.4933725,2,Pineneedle Drive (644),a,Pineneedle Drive,30,5377316,92424644,Aurora,37870
 44.0034658,-79.4783813,2,Algonquin Crescent (730),a,Algonquin Crescent,37,5377277,630408730,Aurora,37870
 44.0034674,-79.48746,2,Moffat Crescent (268),a,Moffat Crescent,26,5377361,92705268,Aurora,37870
 44.0034715,-79.4509927,2,John West Way (430),a,John West Way,47,5377518,93668430,Aurora,37870
@@ -6086,7 +5647,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0035121,-79.4874339,2,Moffat Crescent (269),a,Moffat Crescent,26,5377361,92705269,Aurora,37870
 44.003513,-79.4830099,2,April Gardens (342),a,April Gardens,17,5377463,93285342,Aurora,37870
 44.0035134,-79.4619133,2,Birch Court (688),a,Birch Court,9,5377538,93763688,Aurora,37870
-44.0035282,-79.4934208,2,Pineneedle Drive (645),a,Pineneedle Drive,30,5377316,92424645,Aurora,37870
 44.0035301,-79.4795785,2,Algonquin Crescent (679),a,Algonquin Crescent,37,5377277,630408679,Aurora,37870
 44.0035351,-79.4953166,2,Whispering Pine Trail (796),a,Whispering Pine Trail,83,5377367,92744796,Aurora,37870
 44.0035388,-79.4758953,2,Kitimat Crescent (172),a,Kitimat Crescent,21,5377446,93200172,Aurora,37870
@@ -6101,14 +5661,12 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0035799,-79.4830415,2,Kemano Road (663),a,Kemano Road,51,5377309,92366663,Aurora,37870
 44.0035799,-79.4830415,2,Kemano Road (676),a,Kemano Road,51,5377309,92366676,Aurora,37870
 44.0035799,-79.4830415,2,April Gardens (343),a,April Gardens,17,5377463,93285343,Aurora,37870
-44.0035827,-79.4920972,2,Orchard Heights Boulevard (754),a,Orchard Heights Boulevard,137,5377282,92179754,Aurora,37870
 44.003599,-79.47059,2,Water Well Lane (654),a,Water Well Lane,11,5377646,94338654,Aurora,37870
 44.0036006,-79.4771536,2,Kemano Road (621),a,Kemano Road,51,5377309,92366621,Aurora,37870
 44.0036101,-79.4771907,2,Kemano Road (622),a,Kemano Road,51,5377309,92366622,Aurora,37870
 44.0036191,-79.488716,2,Fielding Drive (831),a,Fielding Drive,14,5377336,92521831,Aurora,37870
 44.0036192,-79.4772303,2,Kemano Road (623),a,Kemano Road,51,5377309,92366623,Aurora,37870
 44.0036278,-79.4623843,2,Walton Drive (823),a,Walton Drive,62,5377505,93570823,Aurora,37870
-44.003636,-79.4934056,2,Pineneedle Drive (646),a,Pineneedle Drive,30,5377316,92424646,Aurora,37870
 44.0036384,-79.4874557,2,Moffat Crescent (271),a,Moffat Crescent,26,5377361,92705271,Aurora,37870
 44.0036387,-79.4773147,2,Kemano Road (624),a,Kemano Road,51,5377309,92366624,Aurora,37870
 44.0036479,-79.4827405,2,Kemano Road (665),a,Kemano Road,51,5377309,92366665,Aurora,37870
@@ -6119,7 +5677,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0036643,-79.4758547,2,Kitimat Crescent (174),a,Kitimat Crescent,21,5377446,93200174,Aurora,37870
 44.003666,-79.47055,2,Water Well Lane (652),a,Water Well Lane,11,5377646,94338652,Aurora,37870
 44.0036671,-79.4774138,2,Kemano Road (625),a,Kemano Road,51,5377309,92366625,Aurora,37870
-44.0036802,-79.4919825,2,Orchard Heights Boulevard (755),a,Orchard Heights Boulevard,137,5377282,92179755,Aurora,37870
 44.0036842,-79.4861573,2,Valley Crescent (229),a,Valley Crescent,23,5377423,93065229,Aurora,37870
 44.0036862,-79.4775006,2,Kemano Road (626),a,Kemano Road,51,5377309,92366626,Aurora,37870
 44.0036883,-79.4685531,2,Yonge Street (984),a,Yonge Street,267,5377116,560834984,Aurora,37870
@@ -6136,14 +5693,12 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0037335,-79.4953365,2,Whispering Pine Trail (803),a,Whispering Pine Trail,83,5377367,92744803,Aurora,37870
 44.0037381,-79.487503,2,Moffat Crescent (272),a,Moffat Crescent,26,5377361,92705272,Aurora,37870
 44.0037425,-79.4776738,2,Kemano Road (628),a,Kemano Road,51,5377309,92366628,Aurora,37870
-44.0037433,-79.493353,2,Pineneedle Drive (647),a,Pineneedle Drive,30,5377316,92424647,Aurora,37870
 44.0037541,-79.4577284,2,Industrial Parkway North (717),a,Industrial Parkway North,117,5377494,93476717,Aurora,37870
 44.0037558,-79.4488755,2,Wellington Street East (666),a,Wellington Street East,259,5377571,93963666,Aurora,37870
 44.0037604,-79.4796769,2,Algonquin Crescent (680),a,Algonquin Crescent,37,5377277,630408680,Aurora,37870
 44.0037703,-79.4622683,2,Walton Drive (824),a,Walton Drive,62,5377505,93570824,Aurora,37870
 44.0037718,-79.4758145,2,Kitimat Crescent (176),a,Kitimat Crescent,21,5377446,93200176,Aurora,37870
 44.0037718,-79.4746488,2,Tecumseh Drive (829),a,Tecumseh Drive,34,5377363,630408829,Aurora,37870
-44.0037778,-79.4918677,2,Orchard Heights Boulevard (756),a,Orchard Heights Boulevard,137,5377282,92179756,Aurora,37870
 44.0037867,-79.4864166,2,Valley Crescent (235),a,Valley Crescent,23,5377423,93065235,Aurora,37870
 44.003807,-79.4777844,2,Kemano Road (629),a,Kemano Road,51,5377309,92366629,Aurora,37870
 44.0038287,-79.4875506,2,Moffat Crescent (273),a,Moffat Crescent,26,5377361,92705273,Aurora,37870
@@ -6164,7 +5719,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0038723,-79.4578127,2,Industrial Parkway North (718),a,Industrial Parkway North,117,5377494,93476718,Aurora,37870
 44.0038772,-79.4864517,2,Valley Crescent (237),a,Valley Crescent,23,5377423,93065237,Aurora,37870
 44.0038809,-79.4779197,2,Kemano Road (631),a,Kemano Road,51,5377309,92366631,Aurora,37870
-44.003884,-79.4917278,2,Orchard Heights Boulevard (757),a,Orchard Heights Boulevard,137,5377282,92179757,Aurora,37870
 44.0038918,-79.4747897,2,Kitimat Crescent (812),a,Kitimat Crescent,21,5377446,630408812,Aurora,37870
 44.0038996,-79.4511761,2,John West Way (433),a,John West Way,47,5377518,93668433,Aurora,37870
 44.0038998,-79.4781221,2,Algonquin Crescent (734),a,Algonquin Crescent,37,5377277,630408734,Aurora,37870
@@ -6196,7 +5750,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0039708,-79.4709411,2,Community Centre Lane (595),a,Community Centre Lane,8,5377457,93251595,Aurora,37870
 44.003971,-79.470355,2,Water Well Lane (648),a,Water Well Lane,11,5377646,94338648,Aurora,37870
 44.0039723,-79.4578849,2,Industrial Parkway North (719),a,Industrial Parkway North,117,5377494,93476719,Aurora,37870
-44.0039726,-79.4916258,2,Orchard Heights Boulevard (758),a,Orchard Heights Boulevard,137,5377282,92179758,Aurora,37870
 44.0039729,-79.4853438,2,Crawford Rose Drive (557),a,Crawford Rose Drive,33,5377267,92061557,Aurora,37870
 44.0039741,-79.4797633,2,Algonquin Crescent (681),a,Algonquin Crescent,37,5377277,630408681,Aurora,37870
 44.0039859,-79.4864988,2,Valley Crescent (240),a,Valley Crescent,23,5377423,93065240,Aurora,37870
@@ -6205,21 +5758,18 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0040094,-79.4633099,2,Cedar Crescent (480),a,Cedar Crescent,19,5377530,93721480,Aurora,37870
 44.0040121,-79.4695466,2,Aurora Heights Drive (249),a,Aurora Heights Drive,116,5377273,92100249,Aurora,37870
 44.004018,-79.470318,2,Water Well Lane (646),a,Water Well Lane,11,5377646,94338646,Aurora,37870
-44.0040194,-79.4931214,2,Pineneedle Drive (649),a,Pineneedle Drive,30,5377316,92424649,Aurora,37870
 44.0040252,-79.469122,2,Aurora Heights Drive (168),a,Aurora Heights Drive,116,5377273,501451168,Aurora,37870
 44.0040267,-79.4686417,2,Yonge Street (985),a,Yonge Street,267,5377116,560834985,Aurora,37870
 44.004029,-79.462087,2,Walton Drive (826),a,Walton Drive,62,5377505,93570826,Aurora,37870
 44.0040306,-79.4475531,2,Wellington Street East (654),a,Wellington Street East,259,5377571,328455654,Aurora,37870
 44.0040412,-79.4690345,2,Aurora Heights Drive (247),a,Aurora Heights Drive,116,5377273,92100247,Aurora,37870
 44.004052,-79.4853745,2,Crawford Rose Drive (560),a,Crawford Rose Drive,33,5377267,92061560,Aurora,37870
-44.0040523,-79.491524,2,Orchard Heights Boulevard (759),a,Orchard Heights Boulevard,137,5377282,92179759,Aurora,37870
 44.0040564,-79.4877444,2,Moffat Crescent (275),a,Moffat Crescent,26,5377361,92705275,Aurora,37870
 44.004058,-79.470279,2,Water Well Lane (644),a,Water Well Lane,11,5377646,94338644,Aurora,37870
 44.0040581,-79.4662649,2,Spruce Street (542),a,Spruce Street,46,5377477,93358542,Aurora,37870
 44.0040619,-79.4512542,2,John West Way (435),a,John West Way,47,5377518,93668435,Aurora,37870
 44.0040619,-79.4512542,2,John West Way (437),a,John West Way,47,5377518,93668437,Aurora,37870
 44.0040755,-79.474285,2,Tecumseh Drive (259),a,Tecumseh Drive,34,5377363,92717259,Aurora,37870
-44.0040756,-79.4914934,2,Orchard Heights Boulevard (760),a,Orchard Heights Boulevard,137,5377282,92179760,Aurora,37870
 44.0040763,-79.4688295,2,Aurora Heights Drive (246),a,Aurora Heights Drive,116,5377273,92100246,Aurora,37870
 44.0040959,-79.4697565,2,Aurora Heights Drive (250),a,Aurora Heights Drive,116,5377273,92100250,Aurora,37870
 44.0040962,-79.4893899,2,Fielding Drive (833),a,Fielding Drive,14,5377336,92521833,Aurora,37870
@@ -6238,11 +5788,9 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.004147,-79.470177,2,Water Well Lane (639),a,Water Well Lane,11,5377646,94338639,Aurora,37870
 44.0041475,-79.4893295,2,Moffat Crescent (287),a,Moffat Crescent,26,5377361,92705287,Aurora,37870
 44.0041528,-79.4841496,2,Devins Drive (176),a,Devins Drive,83,5377281,92167176,Aurora,37870
-44.0041585,-79.4913841,2,Orchard Heights Boulevard (761),a,Orchard Heights Boulevard,137,5377282,92179761,Aurora,37870
 44.0041606,-79.4840621,2,Devins Drive (173),a,Devins Drive,83,5377281,92167173,Aurora,37870
 44.0041622,-79.451294,2,John West Way (438),a,John West Way,47,5377518,93668438,Aurora,37870
 44.0041686,-79.483987,2,Devins Drive (171),a,Devins Drive,83,5377281,92167171,Aurora,37870
-44.0041711,-79.4930178,2,Pineneedle Drive (652),a,Pineneedle Drive,30,5377316,92424652,Aurora,37870
 44.0041718,-79.4842239,2,Devins Drive (179),a,Devins Drive,83,5377281,92167179,Aurora,37870
 44.0041725,-79.4620459,2,Walton Drive (827),a,Walton Drive,62,5377505,93570827,Aurora,37870
 44.0041756,-79.4954126,2,Whispering Pine Trail (819),a,Whispering Pine Trail,83,5377367,92744819,Aurora,37870
@@ -6260,7 +5808,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0042288,-79.4801524,2,Kemano Road (715),a,Kemano Road,51,5377309,630408715,Aurora,37870
 44.0042296,-79.4467152,2,Wellington Street East (579),a,Wellington Street East,259,5377571,93963579,Aurora,37870
 44.0042296,-79.4467152,2,Wellington Street East (670),a,Wellington Street East,259,5377571,93963670,Aurora,37870
-44.0042382,-79.4912823,2,Orchard Heights Boulevard (762),a,Orchard Heights Boulevard,137,5377282,92179762,Aurora,37870
 44.0042543,-79.4843341,2,Devins Drive (185),a,Devins Drive,83,5377281,92167185,Aurora,37870
 44.0042606,-79.4465881,2,Wellington Street East (584),a,Wellington Street East,259,5377571,93963584,Aurora,37870
 44.004264,-79.4891486,2,Moffat Crescent (285),a,Moffat Crescent,26,5377361,92705285,Aurora,37870
@@ -6290,7 +5837,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0043377,-79.478827,2,Kemano Road (809),a,Kemano Road,51,5377309,630408809,Aurora,37870
 44.0043377,-79.478827,2,Banff Drive (684),a,Banff Drive,11,5377370,630408684,Aurora,37870
 44.0043427,-79.4633263,2,Cedar Crescent (487),a,Cedar Crescent,19,5377530,93721487,Aurora,37870
-44.0043446,-79.4911548,2,Orchard Heights Boulevard (763),a,Orchard Heights Boulevard,137,5377282,92179763,Aurora,37870
 44.0043472,-79.4789316,2,Kemano Road (722),a,Kemano Road,51,5377309,630408722,Aurora,37870
 44.0043474,-79.4597248,2,Scanlon Court (961),a,Scanlon Court,7,5377517,93662961,Aurora,37870
 44.0043485,-79.4880488,2,Moffat Crescent (276),a,Moffat Crescent,26,5377361,92705276,Aurora,37870
@@ -6298,7 +5844,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0043567,-79.4832338,2,Devins Drive (144),a,Devins Drive,83,5377281,92167144,Aurora,37870
 44.0043567,-79.4832338,2,Devins Drive (163),a,Devins Drive,83,5377281,92167163,Aurora,37870
 44.0043567,-79.4832338,2,Copland Trail (124),a,Copland Trail,16,5377340,92549124,Aurora,37870
-44.0043591,-79.4929382,2,Pineneedle Drive (653),a,Pineneedle Drive,30,5377316,92424653,Aurora,37870
 44.0043602,-79.4889341,2,Moffat Crescent (283),a,Moffat Crescent,26,5377361,92705283,Aurora,37870
 44.0043602,-79.4790649,2,Kemano Road (721),a,Kemano Road,51,5377309,630408721,Aurora,37870
 44.0043668,-79.4867137,2,Valley Crescent (249),a,Valley Crescent,23,5377423,93065249,Aurora,37870
@@ -6322,7 +5867,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0044336,-79.4700971,2,Aurora Heights Drive (259),a,Aurora Heights Drive,116,5377273,92100259,Aurora,37870
 44.0044417,-79.4687414,2,Yonge Street (166),a,Yonge Street,267,5377116,501451166,Aurora,37870
 44.0044419,-79.4480186,2,Sandlewood Court (193),a,Sandlewood Court,19,5377482,93390193,Aurora,37870
-44.0044421,-79.4910401,2,Orchard Heights Boulevard (764),a,Orchard Heights Boulevard,137,5377282,92179764,Aurora,37870
 44.0044551,-79.4770943,2,Ottawa Court (328),a,Ottawa Court,9,5377476,93353328,Aurora,37870
 44.0044603,-79.4633607,2,Cedar Crescent (490),a,Cedar Crescent,19,5377530,93721490,Aurora,37870
 44.0044614,-79.4481303,2,Sandlewood Court (191),a,Sandlewood Court,19,5377482,93390191,Aurora,37870
@@ -6338,7 +5882,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0044873,-79.4883322,2,Moffat Crescent (280),a,Moffat Crescent,26,5377361,92705280,Aurora,37870
 44.0045005,-79.4707683,2,Community Centre Lane (858),a,Community Centre Lane,8,5377457,349255858,Aurora,37870
 44.0045155,-79.4581078,2,Industrial Parkway North (722),a,Industrial Parkway North,117,5377494,93476722,Aurora,37870
-44.0045203,-79.4928718,2,Pineneedle Drive (656),a,Pineneedle Drive,30,5377316,92424656,Aurora,37870
 44.0045267,-79.4436943,2,Bayview Avenue (913),a,Bayview Avenue,270,5377249,328455913,Aurora,37870
 44.0045267,-79.4436943,2,Bayview Avenue (369),a,Bayview Avenue,270,5377249,328456369,Aurora,37870
 44.0045267,-79.4436943,2,Bayview Avenue (057),a,Bayview Avenue,270,5377249,579512057,Aurora,37870
@@ -6360,9 +5903,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0045803,-79.4844755,2,Devins Drive (194),a,Devins Drive,83,5377281,92167194,Aurora,37870
 44.0045811,-79.4764175,2,Aurora Heights Drive (275),a,Aurora Heights Drive,116,5377273,92100275,Aurora,37870
 44.0045827,-79.4582777,2,Scanlon Court (974),a,Scanlon Court,7,5377517,354033974,Aurora,37870
-44.0045926,-79.4908492,2,Orchard Heights Boulevard (765),a,Orchard Heights Boulevard,137,5377282,92179765,Aurora,37870
-44.0045926,-79.4908492,2,Orchard Heights Boulevard (798),a,Orchard Heights Boulevard,137,5377282,92179798,Aurora,37870
-44.0045926,-79.4908492,2,Pineneedle Drive (613),a,Pineneedle Drive,30,5377316,92424613,Aurora,37870
 44.0045955,-79.4856227,2,Crawford Rose Drive (564),a,Crawford Rose Drive,33,5377267,92061564,Aurora,37870
 44.0045966,-79.4707455,2,Community Centre Lane (596),a,Community Centre Lane,8,5377457,93251596,Aurora,37870
 44.0045993,-79.4437895,2,Bayview Avenue (368),a,Bayview Avenue,270,5377249,328456368,Aurora,37870
@@ -6381,29 +5921,18 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0046355,-79.4456415,2,Wellington Street East (877),a,Wellington Street East,259,5377571,93963877,Aurora,37870
 44.0046398,-79.4869313,2,Valley Crescent (258),a,Valley Crescent,23,5377423,93065258,Aurora,37870
 44.0046418,-79.4687915,2,Yonge Street (167),a,Yonge Street,267,5377116,501451167,Aurora,37870
-44.0046427,-79.4909256,2,Pineneedle Drive (842),a,Pineneedle Drive,30,5377316,349255842,Aurora,37870
-44.0046453,-79.4927937,2,Pineneedle Drive (659),a,Pineneedle Drive,30,5377316,92424659,Aurora,37870
 44.0046501,-79.4514185,2,John West Way (386),a,John West Way,47,5377518,93668386,Aurora,37870
 44.0046501,-79.4514185,2,John West Way (446),a,John West Way,47,5377518,93668446,Aurora,37870
-44.0046541,-79.4927811,2,Pineneedle Drive (636),a,Pineneedle Drive,30,5377316,92424636,Aurora,37870
-44.0046541,-79.4927811,2,Pineneedle Drive (639),a,Pineneedle Drive,30,5377316,92424639,Aurora,37870
-44.0046541,-79.4927811,2,Pineneedle Drive (661),a,Pineneedle Drive,30,5377316,92424661,Aurora,37870
-44.0046545,-79.4907603,2,Orchard Heights Boulevard (799),a,Orchard Heights Boulevard,137,5377282,92179799,Aurora,37870
 44.004676,-79.4740825,2,Tecumseh Drive (270),a,Tecumseh Drive,34,5377363,92717270,Aurora,37870
 44.0046775,-79.4762154,2,Aurora Heights Drive (277),a,Aurora Heights Drive,116,5377273,92100277,Aurora,37870
-44.0046835,-79.490988,2,Pineneedle Drive (615),a,Pineneedle Drive,30,5377316,92424615,Aurora,37870
 44.0046906,-79.4955493,2,Whispering Pine Trail (833),a,Whispering Pine Trail,83,5377367,92744833,Aurora,37870
 44.004698,-79.4703398,2,Aurora Heights Drive (262),a,Aurora Heights Drive,116,5377273,92100262,Aurora,37870
 44.004698,-79.4703398,2,Aurora Heights Drive (377),a,Aurora Heights Drive,116,5377273,92100377,Aurora,37870
 44.0047071,-79.470352,2,Aurora Heights Drive (264),a,Aurora Heights Drive,116,5377273,92100264,Aurora,37870
-44.0047087,-79.4928701,2,Pineneedle Drive (924),a,Pineneedle Drive,30,5377316,513609924,Aurora,37870
 44.004712,-79.4869419,2,Valley Crescent (261),a,Valley Crescent,23,5377423,93065261,Aurora,37870
 44.0047159,-79.4845219,2,Devins Drive (197),a,Devins Drive,83,5377281,92167197,Aurora,37870
-44.004716,-79.4926922,2,Pineneedle Drive (634),a,Pineneedle Drive,30,5377316,92424634,Aurora,37870
 44.0047168,-79.4707054,2,Community Centre Lane (859),a,Community Centre Lane,8,5377457,349255859,Aurora,37870
 44.0047168,-79.4707054,2,Community Centre Lane (884),a,Community Centre Lane,8,5377457,349255884,Aurora,37870
-44.0047246,-79.4928961,2,Pineneedle Drive (923),a,Pineneedle Drive,30,5377316,513609923,Aurora,37870
-44.0047427,-79.4906209,2,Orchard Heights Boulevard (800),a,Orchard Heights Boulevard,137,5377282,92179800,Aurora,37870
 44.0047463,-79.4759767,2,Aurora Heights Drive (234),a,Aurora Heights Drive,116,5377273,92100234,Aurora,37870
 44.0047463,-79.4759767,2,Aurora Heights Drive (279),a,Aurora Heights Drive,116,5377273,92100279,Aurora,37870
 44.0047463,-79.4759767,2,Bigwin Drive (057),a,Bigwin Drive,19,5377394,92902057,Aurora,37870
@@ -6434,7 +5963,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0048243,-79.4688371,2,Yonge Street (537),a,Yonge Street,267,5377116,297028537,Aurora,37870
 44.0048275,-79.4868267,2,Valley Crescent (272),a,Valley Crescent,23,5377423,93065272,Aurora,37870
 44.004835,-79.470486,2,Aurora Heights Drive (266),a,Aurora Heights Drive,116,5377273,92100266,Aurora,37870
-44.0048389,-79.4924521,2,Pineneedle Drive (631),a,Pineneedle Drive,30,5377316,92424631,Aurora,37870
 44.004848,-79.475998,2,Bigwin Drive (059),a,Bigwin Drive,19,5377394,92902059,Aurora,37870
 44.0048512,-79.4483198,2,Sandlewood Court (189),a,Sandlewood Court,19,5377482,93390189,Aurora,37870
 44.0048523,-79.4749511,2,Cabot Court (368),a,Cabot Court,5,5377381,92841368,Aurora,37870
@@ -6451,7 +5979,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.0048973,-79.4846171,2,Devins Drive (202),a,Devins Drive,83,5377281,92167202,Aurora,37870
 44.0048992,-79.4902053,2,Orchard Heights Boulevard (803),a,Orchard Heights Boulevard,137,5377282,92179803,Aurora,37870
 44.0048993,-79.4437144,2,Bayview Avenue (915),a,Bayview Avenue,270,5377249,328455915,Aurora,37870
-44.0049026,-79.4931864,2,Pineneedle Drive (640),a,Pineneedle Drive,30,5377316,92424640,Aurora,37870
 44.0049071,-79.4649291,2,Oak Court (225),a,Oak Court,21,5377532,334957225,Aurora,37870
 44.0049124,-79.4898709,2,Fielding Drive (836),a,Fielding Drive,14,5377336,92521836,Aurora,37870
 44.004913,-79.4622139,2,Walton Drive (831),a,Walton Drive,62,5377505,93570831,Aurora,37870
@@ -6489,18 +6016,14 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.005001,-79.4734754,2,Laurentide Avenue (391),a,Laurentide Avenue,11,5377296,92276391,Aurora,37870
 44.0050163,-79.4861114,2,Valley Crescent (212),a,Valley Crescent,23,5377423,530160212,Aurora,37870
 44.0050169,-79.4957157,2,Whispering Pine Trail (844),a,Whispering Pine Trail,83,5377367,92744844,Aurora,37870
-44.005022,-79.4919984,2,Pineneedle Drive (628),a,Pineneedle Drive,30,5377316,92424628,Aurora,37870
 44.0050222,-79.4649802,2,Oak Court (651),a,Oak Court,21,5377532,93733651,Aurora,37870
 44.0050326,-79.4636014,2,Cedar Crescent (209),a,Cedar Crescent,19,5377530,334957209,Aurora,37870
 44.0050347,-79.4435914,2,Wellington Street East (678),a,Wellington Street East,259,5377571,93963678,Aurora,37870
-44.0050429,-79.4915363,2,Pineneedle Drive (616),a,Pineneedle Drive,30,5377316,92424616,Aurora,37870
 44.0050508,-79.4860102,2,Crawford Rose Drive (543),a,Crawford Rose Drive,33,5377267,92061543,Aurora,37870
 44.0050508,-79.4860102,2,Crawford Rose Drive (570),a,Crawford Rose Drive,33,5377267,92061570,Aurora,37870
 44.0050508,-79.4860102,2,Valley Crescent (280),a,Valley Crescent,23,5377423,93065280,Aurora,37870
 44.0050561,-79.4440506,2,Wellington Street East (872),a,Wellington Street East,259,5377571,93963872,Aurora,37870
-44.0050655,-79.491885,2,Pineneedle Drive (627),a,Pineneedle Drive,30,5377316,92424627,Aurora,37870
 44.0050704,-79.4349364,2,Magna Drive (346),a,Magna Drive,15,5377554,93851346,Aurora,37870
-44.0050707,-79.491598,2,Pineneedle Drive (619),a,Pineneedle Drive,30,5377316,92424619,Aurora,37870
 44.0050736,-79.4823049,2,Hill Drive (109),a,Hill Drive,32,5377342,92568109,Aurora,37870
 44.0050784,-79.473199,2,Aurora Heights Drive (213),a,Aurora Heights Drive,116,5377273,92100213,Aurora,37870
 44.0050791,-79.4847497,2,Devins Drive (208),a,Devins Drive,83,5377281,92167208,Aurora,37870
@@ -6508,12 +6031,10 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 44.005086,-79.448376,2,Sandlewood Court (172),a,Sandlewood Court,19,5377482,93390172,Aurora,37870
 44.005086,-79.448376,2,Sandlewood Court (178),a,Sandlewood Court,19,5377482,93390178,Aurora,37870
 44.005086,-79.448376,2,Sandlewood Court (187),a,Sandlewood Court,19,5377482,93390187,Aurora,37870
-44.0050898,-79.4916848,2,Pineneedle Drive (621),a,Pineneedle Drive,30,5377316,92424621,Aurora,37870
 44.005091,-79.4439075,2,Bayview Avenue (608),a,Bayview Avenue,270,5377249,91922608,Aurora,37870
 44.005091,-79.4439075,2,Bayview Avenue (053),a,Bayview Avenue,270,5377249,579512053,Aurora,37870
 44.005091,-79.4439075,2,Wellington Street East (628),a,Wellington Street East,259,5377571,93963628,Aurora,37870
 44.005091,-79.4439075,2,Wellington Street East (868),a,Wellington Street East,259,5377571,93963868,Aurora,37870
-44.0050913,-79.491797,2,Pineneedle Drive (624),a,Pineneedle Drive,30,5377316,92424624,Aurora,37870
 44.0050928,-79.4709112,2,Aurora Heights Drive (200),a,Aurora Heights Drive,116,5377273,92100200,Aurora,37870
 44.0051071,-79.4957259,2,Whispering Pine Trail (849),a,Whispering Pine Trail,83,5377367,92744849,Aurora,37870
 44.0051092,-79.4583045,2,Industrial Parkway North (970),a,Industrial Parkway North,117,5377494,354033970,Aurora,37870

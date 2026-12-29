@@ -194,82 +194,38 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8445175,-79.4523458,2,Teefy Avenue (559),a,Teefy Avenue,14,5447266,98590559,Richmond Hill,37878
 43.8445334,-79.4521961,2,Teefy Avenue (557),a,Teefy Avenue,14,5447266,98590557,Richmond Hill,37878
 43.8445343,-79.4522582,2,Teefy Avenue (558),a,Teefy Avenue,14,5447266,98590558,Richmond Hill,37878
-43.84454,-79.3822648,2,Highway 7 (622),a,Highway 7,63,5446603,92701622,Richmond Hill,37878
-43.84454,-79.3822648,2,Leslie Street (241),a,Leslie Street,582,5446825,95412241,Richmond Hill,37878
-43.84454,-79.3822648,2,Leslie Street (555),a,Leslie Street,582,5446825,630428555,Richmond Hill,37878
 43.8445452,-79.3924081,2,Valleymede Drive (736),a,Valleymede Drive,134,5447474,328451736,Richmond Hill,37878
-43.8445774,-79.3824387,2,Leslie Street (362),a,Leslie Street,582,5446825,95412362,Richmond Hill,37878
-43.8445799,-79.3820911,2,Highway 7 (621),a,Highway 7,63,5446603,92701621,Richmond Hill,37878
-43.8446135,-79.3822846,2,Leslie Street (246),a,Leslie Street,582,5446825,95412246,Richmond Hill,37878
 43.8446171,-79.4579816,2,Bathurst Street (406),a,Bathurst Street,383,5446829,560837406,Richmond Hill,37878
 43.8446171,-79.4579816,2,Bathurst Street (408),a,Bathurst Street,383,5446829,560837408,Richmond Hill,37878
 43.8446763,-79.4560034,2,Bay Lily Crescent (561),a,Bay Lily Crescent,5,5447831,99658561,Richmond Hill,37878
 43.8447165,-79.4561426,2,Bay Lily Crescent (560),a,Bay Lily Crescent,5,5447831,99658560,Richmond Hill,37878
-43.8447624,-79.3812973,2,Highway 7 (620),a,Highway 7,63,5446603,92701620,Richmond Hill,37878
 43.8447857,-79.4580189,2,Bathurst Street (407),a,Bathurst Street,383,5446829,560837407,Richmond Hill,37878
 43.8447857,-79.4580189,2,Bathurst Street (409),a,Bathurst Street,383,5446829,560837409,Richmond Hill,37878
 43.8448635,-79.4550401,2,Bay Lily Crescent (562),a,Bay Lily Crescent,5,5447831,99658562,Richmond Hill,37878
-43.8449758,-79.3823822,2,Leslie Street (248),a,Leslie Street,582,5446825,95412248,Richmond Hill,37878
-43.845025,-79.3801475,2,Highway 7 (687),a,Highway 7,63,5446603,297028687,Richmond Hill,37878
 43.845092,-79.4502285,2,Cividale Court (121),a,Cividale Court,13,5446994,97118121,Richmond Hill,37878
 43.8451083,-79.4580904,2,Bathurst Street (674),a,Bathurst Street,383,5446829,579525674,Richmond Hill,37878
 43.8451083,-79.4580904,2,Bathurst Street (527),a,Bathurst Street,383,5446829,630429527,Richmond Hill,37878
 43.8451083,-79.4580904,2,Birch Avenue (952),a,Birch Avenue,15,5447324,98718952,Richmond Hill,37878
 43.8451083,-79.4580904,2,Mitchell Reaman Gate (493),a,Mitchell Reaman Gate,1,25180127,630428493,Richmond Hill,37878
-43.8451097,-79.3867725,2,Wertheim Court (835),a,Wertheim Court,8,5446824,95227835,Richmond Hill,37878
 43.8451386,-79.4579397,2,Birch Avenue (083),a,Birch Avenue,15,5447324,328451083,Richmond Hill,37878
 43.8451516,-79.4578752,2,Birch Avenue (953),a,Birch Avenue,15,5447324,98718953,Richmond Hill,37878
 43.8451547,-79.450202,2,Cividale Court (122),a,Cividale Court,13,5446994,97118122,Richmond Hill,37878
-43.8451582,-79.3865557,2,Wertheim Court (836),a,Wertheim Court,8,5446824,95227836,Richmond Hill,37878
 43.8452707,-79.4501243,2,Cividale Court (123),a,Cividale Court,13,5446994,97118123,Richmond Hill,37878
-43.8452769,-79.3790238,2,Highway 7 (618),a,Highway 7,63,5446603,92701618,Richmond Hill,37878
-43.8452914,-79.3789649,2,Highway 7 (617),a,Highway 7,63,5446603,92701617,Richmond Hill,37878
-43.8453156,-79.3858531,2,Wertheim Court (838),a,Wertheim Court,8,5446824,95227838,Richmond Hill,37878
-43.8453198,-79.3826313,2,Leslie Street (358),a,Leslie Street,582,5446825,95412358,Richmond Hill,37878
-43.845331,-79.3857842,2,Wertheim Court (838),a,Wertheim Court,8,5446824,411693838,Richmond Hill,37878
-43.8453426,-79.382481,2,Leslie Street (251),a,Leslie Street,582,5446825,95412251,Richmond Hill,37878
-43.8453631,-79.3856408,2,Wertheim Court (037),a,Wertheim Court,8,5446824,328449037,Richmond Hill,37878
 43.8453692,-79.4500845,2,Cividale Court (124),a,Cividale Court,13,5446994,97118124,Richmond Hill,37878
 43.8453785,-79.45644,2,Bay Lily Crescent (559),a,Bay Lily Crescent,5,5447831,99658559,Richmond Hill,37878
-43.845379,-79.3780945,2,East Beaver Creek Road (346),a,East Beaver Creek Road,150,5447485,630429346,Richmond Hill,37878
 43.8454205,-79.3779264,2,Commerce Valley Drive East (352),a,Commerce Valley Drive East,2,25180143,630429352,Richmond Hill,37878
 43.8454407,-79.4564679,2,Birch Avenue (954),a,Birch Avenue,15,5447324,98718954,Richmond Hill,37878
 43.8454407,-79.4564679,2,Bay Lily Crescent (558),a,Bay Lily Crescent,5,5447831,99658558,Richmond Hill,37878
-43.8454411,-79.378317,2,Highway 7 (615),a,Highway 7,63,5446603,92701615,Richmond Hill,37878
-43.8454443,-79.3852782,2,Wertheim Court (839),a,Wertheim Court,8,5446824,95227839,Richmond Hill,37878
 43.8454497,-79.4500451,2,Cividale Court (125),a,Cividale Court,13,5446994,97118125,Richmond Hill,37878
-43.8454669,-79.3825911,2,Leslie Street (253),a,Leslie Street,582,5446825,95412253,Richmond Hill,37878
-43.8454669,-79.3825911,2,Leslie Street (354),a,Leslie Street,582,5446825,95412354,Richmond Hill,37878
-43.8454669,-79.3825911,2,Leslie Street (375),a,Leslie Street,582,5446825,95412375,Richmond Hill,37878
-43.8454839,-79.3781328,2,Highway 7 (344),a,Highway 7,63,5446603,630429344,Richmond Hill,37878
-43.8454839,-79.3781328,2,Highway 7 (362),a,Highway 7,63,5446603,630429362,Richmond Hill,37878
-43.8454839,-79.3781328,2,East Beaver Creek Road (345),a,East Beaver Creek Road,150,5447485,630429345,Richmond Hill,37878
-43.8454839,-79.3781328,2,East Beaver Creek Road (349),a,East Beaver Creek Road,150,5447485,630429349,Richmond Hill,37878
 43.8455213,-79.4500183,2,Cividale Court (126),a,Cividale Court,13,5446994,97118126,Richmond Hill,37878
-43.8455222,-79.377963,2,Highway 7 (814),a,Highway 7,63,5446603,92701814,Richmond Hill,37878
-43.8455222,-79.377963,2,Highway 7 (462),a,Highway 7,63,5446603,579526462,Richmond Hill,37878
-43.8455222,-79.377963,2,East Beaver Creek Road (145),a,East Beaver Creek Road,150,5447485,99042145,Richmond Hill,37878
-43.8455222,-79.377963,2,Commerce Valley Drive East (353),a,Commerce Valley Drive East,2,25180143,630429353,Richmond Hill,37878
-43.8455647,-79.3777709,2,Highway 7 (356),a,Highway 7,63,5446603,630429356,Richmond Hill,37878
-43.8455742,-79.3781632,2,East Beaver Creek Road (348),a,East Beaver Creek Road,150,5447485,630429348,Richmond Hill,37878
 43.8455843,-79.4500167,2,Cividale Court (127),a,Cividale Court,13,5446994,97118127,Richmond Hill,37878
-43.8456088,-79.3845438,2,Wertheim Court (842),a,Wertheim Court,8,5446824,95227842,Richmond Hill,37878
-43.8456143,-79.378003,2,East Beaver Creek Road (350),a,East Beaver Creek Road,150,5447485,630429350,Richmond Hill,37878
 43.8456563,-79.4500148,2,Cividale Court (128),a,Cividale Court,13,5446994,97118128,Richmond Hill,37878
-43.8457127,-79.3770989,2,Highway 7 (578),a,Highway 7,63,5446603,473374578,Richmond Hill,37878
 43.8457193,-79.4500132,2,Cividale Court (129),a,Cividale Court,13,5446994,97118129,Richmond Hill,37878
 43.8457334,-79.4550388,2,Birch Avenue (955),a,Birch Avenue,15,5447324,98718955,Richmond Hill,37878
 43.8457827,-79.4500364,2,Cividale Court (130),a,Cividale Court,13,5446994,97118130,Richmond Hill,37878
 43.845882,-79.4500587,2,Cividale Court (131),a,Cividale Court,13,5446994,97118131,Richmond Hill,37878
-43.8458832,-79.3763228,2,Highway 7 (679),a,Highway 7,63,5446603,297028679,Richmond Hill,37878
-43.8458832,-79.3763228,2,Highway 7 (712),a,Highway 7,63,5446603,297028712,Richmond Hill,37878
-43.8459115,-79.378288,2,East Beaver Creek Road (549),a,East Beaver Creek Road,150,5447485,328453549,Richmond Hill,37878
-43.8459905,-79.3827211,2,Leslie Street (376),a,Leslie Street,582,5446825,95412376,Richmond Hill,37878
-43.8459905,-79.3827211,2,Leslie Street (844),a,Leslie Street,582,5446825,95412844,Richmond Hill,37878
 43.8460087,-79.4501052,2,Cividale Court (132),a,Cividale Court,13,5446994,97118132,Richmond Hill,37878
 43.8460838,-79.4533651,2,Birch Avenue (752),a,Birch Avenue,15,5447324,384336752,Richmond Hill,37878
-43.8461042,-79.3783654,2,East Beaver Creek Road (250),a,East Beaver Creek Road,150,5447485,99042250,Richmond Hill,37878
-43.8461046,-79.3782157,2,East Beaver Creek Road (147),a,East Beaver Creek Road,150,5447485,99042147,Richmond Hill,37878
 43.8462493,-79.4525747,2,Birch Avenue (956),a,Birch Avenue,15,5447324,98718956,Richmond Hill,37878
 43.8462688,-79.4534808,2,Sala Drive (596),a,Sala Drive,26,5446835,354033596,Richmond Hill,37878
 43.8462704,-79.4534358,2,Sala Drive (140),a,Sala Drive,26,5446835,95609140,Richmond Hill,37878
@@ -282,9 +238,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8463255,-79.4535843,2,Sala Drive (593),a,Sala Drive,26,5446835,354033593,Richmond Hill,37878
 43.8463536,-79.4533347,2,Sala Drive (585),a,Sala Drive,26,5446835,354033585,Richmond Hill,37878
 43.8463572,-79.4535944,2,Sala Drive (592),a,Sala Drive,26,5446835,354033592,Richmond Hill,37878
-43.8463599,-79.3783166,2,East Beaver Creek Road (148),a,East Beaver Creek Road,150,5447485,99042148,Richmond Hill,37878
-43.8463708,-79.3741036,2,Highway 7 (586),a,Highway 7,63,5446603,92701586,Richmond Hill,37878
-43.8463708,-79.3741036,2,Highway 7 (448),a,Highway 7,63,5446603,579526448,Richmond Hill,37878
 43.8463829,-79.4533375,2,Sala Drive (586),a,Sala Drive,26,5446835,354033586,Richmond Hill,37878
 43.8463895,-79.4535889,2,Sala Drive (591),a,Sala Drive,26,5446835,354033591,Richmond Hill,37878
 43.8464103,-79.4533527,2,Sala Drive (587),a,Sala Drive,26,5446835,354033587,Richmond Hill,37878
@@ -295,84 +248,32 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8464534,-79.4534939,2,Sala Drive (137),a,Sala Drive,26,5446835,95609137,Richmond Hill,37878
 43.8464534,-79.4534939,2,Sala Drive (146),a,Sala Drive,26,5446835,95609146,Richmond Hill,37878
 43.8464555,-79.4534532,2,Sala Drive (590),a,Sala Drive,26,5446835,354033590,Richmond Hill,37878
-43.8465246,-79.3734262,2,Highway 7 (497),a,Highway 7,63,5446603,92701497,Richmond Hill,37878
 43.846578,-79.4313005,2,Yonge Street (202),a,Yonge Street,892,5446601,392305202,Richmond Hill,37878
-43.8465995,-79.3731322,2,Highway 7 (495),a,Highway 7,63,5446603,92701495,Richmond Hill,37878
-43.8465995,-79.3731322,2,Highway 7 (811),a,Highway 7,63,5446603,92701811,Richmond Hill,37878
 43.8466008,-79.4509129,2,Birch Avenue (946),a,Birch Avenue,15,5447324,98718946,Richmond Hill,37878
-43.8467004,-79.378451,2,East Beaver Creek Road (149),a,East Beaver Creek Road,150,5447485,99042149,Richmond Hill,37878
 43.846706,-79.4503982,2,Cividale Court (133),a,Cividale Court,13,5446994,97118133,Richmond Hill,37878
 43.846706,-79.4503982,2,Birch Avenue (945),a,Birch Avenue,15,5447324,98718945,Richmond Hill,37878
 43.846706,-79.4503982,2,Birch Avenue (947),a,Birch Avenue,15,5447324,98718947,Richmond Hill,37878
 43.8467109,-79.4569338,2,Winterport Court (922),a,Winterport Court,4,5446872,96029922,Richmond Hill,37878
-43.8467585,-79.3786161,2,East Beaver Creek Road (237),a,East Beaver Creek Road,150,5447485,99042237,Richmond Hill,37878
-43.8467585,-79.3786161,2,East Beaver Creek Road (249),a,East Beaver Creek Road,150,5447485,99042249,Richmond Hill,37878
-43.8467836,-79.3784822,2,East Beaver Creek Road (150),a,East Beaver Creek Road,150,5447485,99042150,Richmond Hill,37878
-43.8467836,-79.3784822,2,East Beaver Creek Road (257),a,East Beaver Creek Road,150,5447485,99042257,Richmond Hill,37878
-43.8467892,-79.3722953,2,Highway 7 (810),a,Highway 7,63,5446603,92701810,Richmond Hill,37878
-43.8467892,-79.3722953,2,Highway 7 (463),a,Highway 7,63,5446603,579526463,Richmond Hill,37878
-43.8468226,-79.3829338,2,Leslie Street (238),a,Leslie Street,582,5446825,95412238,Richmond Hill,37878
-43.8468226,-79.3829338,2,Leslie Street (378),a,Leslie Street,582,5446825,95412378,Richmond Hill,37878
-43.8468226,-79.3829338,2,Leslie Street (845),a,Leslie Street,582,5446825,95412845,Richmond Hill,37878
-43.8468942,-79.3786515,2,East Beaver Creek Road (236),a,East Beaver Creek Road,150,5447485,99042236,Richmond Hill,37878
-43.8468979,-79.3785149,2,East Beaver Creek Road (258),a,East Beaver Creek Road,150,5447485,99042258,Richmond Hill,37878
-43.8469439,-79.3715395,2,Highway 7 (713),a,Highway 7,63,5446603,297028713,Richmond Hill,37878
-43.8469439,-79.3715395,2,Highway 7 (509),a,Highway 7,63,5446603,630429509,Richmond Hill,37878
-43.8469441,-79.3830341,2,Leslie Street (236),a,Leslie Street,582,5446825,95412236,Richmond Hill,37878
-43.8469736,-79.3829046,2,Leslie Street (380),a,Leslie Street,582,5446825,95412380,Richmond Hill,37878
 43.8469754,-79.4556661,2,Winterport Court (924),a,Winterport Court,4,5446872,96029924,Richmond Hill,37878
-43.8469763,-79.3785277,2,East Beaver Creek Road (259),a,East Beaver Creek Road,150,5447485,99042259,Richmond Hill,37878
-43.8469845,-79.3786666,2,East Beaver Creek Road (235),a,East Beaver Creek Road,150,5447485,99042235,Richmond Hill,37878
-43.8470408,-79.3772447,2,York Boulevard (082),a,York Boulevard,39,5447486,99045082,Richmond Hill,37878
-43.8470457,-79.378529,2,East Beaver Creek Road (242),a,East Beaver Creek Road,150,5447485,99042242,Richmond Hill,37878
-43.8470457,-79.378529,2,East Beaver Creek Road (260),a,East Beaver Creek Road,150,5447485,99042260,Richmond Hill,37878
 43.847065,-79.4313958,2,Yonge Street (200),a,Yonge Street,892,5446601,355881200,Richmond Hill,37878
-43.8470786,-79.377302,2,York Boulevard (081),a,York Boulevard,39,5447486,99045081,Richmond Hill,37878
-43.8470813,-79.3786688,2,East Beaver Creek Road (234),a,East Beaver Creek Road,150,5447485,99042234,Richmond Hill,37878
-43.8471042,-79.376984,2,York Boulevard (083),a,York Boulevard,39,5447486,99045083,Richmond Hill,37878
-43.8471258,-79.3774056,2,York Boulevard (080),a,York Boulevard,39,5447486,99045080,Richmond Hill,37878
-43.8471258,-79.3771927,2,York Boulevard (063),a,York Boulevard,39,5447486,99045063,Richmond Hill,37878
-43.8471284,-79.3785207,2,East Beaver Creek Road (243),a,East Beaver Creek Road,150,5447485,99042243,Richmond Hill,37878
-43.8471427,-79.3772479,2,York Boulevard (361),a,York Boulevard,39,5447486,630429361,Richmond Hill,37878
-43.8471455,-79.3772569,2,York Boulevard (064),a,York Boulevard,39,5447486,99045064,Richmond Hill,37878
-43.8471491,-79.3769122,2,York Boulevard (357),a,York Boulevard,39,5447486,630429357,Richmond Hill,37878
 43.8471512,-79.4584738,2,Bathurst Street (714),a,Bathurst Street,383,5446829,328453714,Richmond Hill,37878
-43.8471755,-79.3786606,2,East Beaver Creek Road (233),a,East Beaver Creek Road,150,5447485,99042233,Richmond Hill,37878
-43.8471837,-79.3773434,2,York Boulevard (065),a,York Boulevard,39,5447486,99045065,Richmond Hill,37878
-43.847184,-79.3775212,2,York Boulevard (079),a,York Boulevard,39,5447486,99045079,Richmond Hill,37878
-43.8472115,-79.3785065,2,East Beaver Creek Road (244),a,East Beaver Creek Road,150,5447485,99042244,Richmond Hill,37878
-43.8472266,-79.3829654,2,Leslie Street (382),a,Leslie Street,582,5446825,95412382,Richmond Hill,37878
-43.8472423,-79.3776206,2,York Boulevard (078),a,York Boulevard,39,5447486,99045078,Richmond Hill,37878
-43.8472605,-79.3786413,2,East Beaver Creek Road (232),a,East Beaver Creek Road,150,5447485,99042232,Richmond Hill,37878
-43.8472622,-79.3774905,2,York Boulevard (066),a,York Boulevard,39,5447486,99045066,Richmond Hill,37878
-43.847286,-79.3784849,2,East Beaver Creek Road (245),a,East Beaver Creek Road,150,5447485,99042245,Richmond Hill,37878
 43.8473174,-79.4539557,2,Winterport Court (708),a,Winterport Court,4,5446872,384336708,Richmond Hill,37878
-43.847326,-79.3775901,2,York Boulevard (067),a,York Boulevard,39,5447486,99045067,Richmond Hill,37878
 43.847338,-79.4538528,2,Sala Drive (144),a,Sala Drive,26,5446835,95609144,Richmond Hill,37878
 43.847338,-79.4538528,2,Sala Drive (147),a,Sala Drive,26,5446835,95609147,Richmond Hill,37878
 43.847338,-79.4538528,2,Winterport Court (925),a,Winterport Court,4,5446872,96029925,Richmond Hill,37878
 43.847338,-79.4538528,2,Camgreen Court (652),a,Camgreen Court,25,5447137,98092652,Richmond Hill,37878
-43.8473557,-79.3786065,2,East Beaver Creek Road (231),a,East Beaver Creek Road,150,5447485,99042231,Richmond Hill,37878
 43.8473568,-79.4537715,2,Camgreen Court (736),a,Camgreen Court,25,5447137,384336736,Richmond Hill,37878
-43.8473631,-79.3784571,2,East Beaver Creek Road (246),a,East Beaver Creek Road,150,5447485,99042246,Richmond Hill,37878
 43.8473691,-79.4528328,2,Camgreen Court (765),a,Camgreen Court,25,5447137,354033765,Richmond Hill,37878
 43.8473704,-79.4527882,2,Camgreen Court (766),a,Camgreen Court,25,5447137,354033766,Richmond Hill,37878
 43.8473781,-79.4528757,2,Camgreen Court (850),a,Camgreen Court,25,5447137,473374850,Richmond Hill,37878
 43.8473818,-79.4527464,2,Camgreen Court (767),a,Camgreen Court,25,5447137,354033767,Richmond Hill,37878
-43.8473882,-79.3778367,2,York Boulevard (077),a,York Boulevard,39,5447486,99045077,Richmond Hill,37878
 43.8473965,-79.4529124,2,Camgreen Court (849),a,Camgreen Court,25,5447137,473374849,Richmond Hill,37878
 43.8474022,-79.4527118,2,Camgreen Court (768),a,Camgreen Court,25,5447137,354033768,Richmond Hill,37878
 43.8474223,-79.4529391,2,Camgreen Court (847),a,Camgreen Court,25,5447137,473374847,Richmond Hill,37878
 43.8474295,-79.452688,2,Camgreen Court (769),a,Camgreen Court,25,5447137,354033769,Richmond Hill,37878
-43.8474413,-79.3779153,2,York Boulevard (076),a,York Boulevard,39,5447486,99045076,Richmond Hill,37878
-43.8474414,-79.3777494,2,York Boulevard (068),a,York Boulevard,39,5447486,99045068,Richmond Hill,37878
-43.8474464,-79.3785609,2,East Beaver Creek Road (230),a,East Beaver Creek Road,150,5447485,99042230,Richmond Hill,37878
 43.8474529,-79.4529531,2,Camgreen Court (848),a,Camgreen Court,25,5447137,473374848,Richmond Hill,37878
-43.8474575,-79.3831648,2,Leslie Street (234),a,Leslie Street,582,5446825,95412234,Richmond Hill,37878
 43.8474608,-79.4526775,2,Camgreen Court (770),a,Camgreen Court,25,5447137,354033770,Richmond Hill,37878
 43.8474741,-79.4532646,2,Camgreen Court (656),a,Camgreen Court,25,5447137,98092656,Richmond Hill,37878
-43.847478,-79.3830272,2,Leslie Street (384),a,Leslie Street,582,5446825,95412384,Richmond Hill,37878
-43.8474795,-79.378394,2,East Beaver Creek Road (247),a,East Beaver Creek Road,150,5447485,99042247,Richmond Hill,37878
 43.8474851,-79.4529529,2,Camgreen Court (663),a,Camgreen Court,25,5447137,98092663,Richmond Hill,37878
 43.8474851,-79.4529529,2,Camgreen Court (984),a,Camgreen Court,25,5447137,579525984,Richmond Hill,37878
 43.8474901,-79.4531149,2,Camgreen Court (660),a,Camgreen Court,25,5447137,98092660,Richmond Hill,37878
@@ -380,134 +281,66 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8475174,-79.4529371,2,Camgreen Court (764),a,Camgreen Court,25,5447137,354033764,Richmond Hill,37878
 43.8475225,-79.4526991,2,Camgreen Court (851),a,Camgreen Court,25,5447137,473374851,Richmond Hill,37878
 43.847526,-79.456976,2,Stallibrass Lane (481),a,Stallibrass Lane,3,15729461,328453481,Richmond Hill,37878
-43.8475356,-79.3762629,2,York Boulevard (358),a,York Boulevard,39,5447486,630429358,Richmond Hill,37878
 43.847544,-79.4529072,2,Camgreen Court (763),a,Camgreen Court,25,5447137,354033763,Richmond Hill,37878
-43.8475452,-79.3780531,2,York Boulevard (075),a,York Boulevard,39,5447486,99045075,Richmond Hill,37878
 43.8475478,-79.4527311,2,Camgreen Court (853),a,Camgreen Court,25,5447137,473374853,Richmond Hill,37878
 43.8475539,-79.4585523,2,Bathurst Street (715),a,Bathurst Street,383,5446829,328453715,Richmond Hill,37878
-43.8475571,-79.3784972,2,East Beaver Creek Road (229),a,East Beaver Creek Road,150,5447485,99042229,Richmond Hill,37878
 43.8475617,-79.4528666,2,Camgreen Court (762),a,Camgreen Court,25,5447137,354033762,Richmond Hill,37878
 43.8475617,-79.4528666,2,Camgreen Court (985),a,Camgreen Court,25,5447137,579525985,Richmond Hill,37878
 43.8475637,-79.4527731,2,Camgreen Court (854),a,Camgreen Court,25,5447137,473374854,Richmond Hill,37878
 43.8475686,-79.4528201,2,Camgreen Court (852),a,Camgreen Court,25,5447137,473374852,Richmond Hill,37878
-43.8475792,-79.3783256,2,East Beaver Creek Road (273),a,East Beaver Creek Road,150,5447485,328453273,Richmond Hill,37878
-43.8475814,-79.3781166,2,York Boulevard (074),a,York Boulevard,39,5447486,99045074,Richmond Hill,37878
-43.8475898,-79.3761728,2,York Boulevard (084),a,York Boulevard,39,5447486,99045084,Richmond Hill,37878
-43.8476021,-79.3831263,2,Leslie Street (232),a,Leslie Street,582,5446825,95412232,Richmond Hill,37878
-43.8476021,-79.3831263,2,Leslie Street (385),a,Leslie Street,582,5446825,95412385,Richmond Hill,37878
-43.8476021,-79.3831263,2,Leslie Street (388),a,Leslie Street,582,5446825,95412388,Richmond Hill,37878
 43.847603,-79.456621,2,Stallibrass Lane (482),a,Stallibrass Lane,3,15729461,328453482,Richmond Hill,37878
 43.847603,-79.456621,2,Sombrero Lane (486),a,Sombrero Lane,3,15729462,328453486,Richmond Hill,37878
-43.8476243,-79.3782231,2,York Boulevard (153),a,York Boulevard,39,5447486,328453153,Richmond Hill,37878
-43.8476321,-79.3784462,2,East Beaver Creek Road (230),a,East Beaver Creek Road,150,5447485,328453230,Richmond Hill,37878
 43.8476322,-79.4585672,2,Bathurst Street (716),a,Bathurst Street,383,5446829,328453716,Richmond Hill,37878
 43.8476322,-79.4585672,2,Bathurst Street (176),a,Bathurst Street,383,5446829,328454176,Richmond Hill,37878
 43.8476322,-79.4585672,2,Carrville Road (733),a,Carrville Road,116,5447246,328453733,Richmond Hill,37878
 43.8476322,-79.4585672,2,Rutherford Road (531),a,Rutherford Road,1,25180149,630429531,Richmond Hill,37878
-43.8476346,-79.3779912,2,York Boulevard (069),a,York Boulevard,39,5447486,99045069,Richmond Hill,37878
-43.8476468,-79.3782792,2,East Beaver Creek Road (238),a,East Beaver Creek Road,150,5447485,99042238,Richmond Hill,37878
-43.8476468,-79.3782792,2,East Beaver Creek Road (248),a,East Beaver Creek Road,150,5447485,99042248,Richmond Hill,37878
-43.8476468,-79.3782792,2,York Boulevard (073),a,York Boulevard,39,5447486,99045073,Richmond Hill,37878
 43.8476589,-79.4584526,2,Carrville Road (734),a,Carrville Road,116,5447246,328453734,Richmond Hill,37878
-43.8476711,-79.3780571,2,York Boulevard (070),a,York Boulevard,39,5447486,99045070,Richmond Hill,37878
 43.847677,-79.456263,2,Stallibrass Lane (483),a,Stallibrass Lane,3,15729461,328453483,Richmond Hill,37878
-43.8476962,-79.3784027,2,East Beaver Creek Road (228),a,East Beaver Creek Road,150,5447485,99042228,Richmond Hill,37878
-43.8476962,-79.3784027,2,East Beaver Creek Road (256),a,East Beaver Creek Road,150,5447485,99042256,Richmond Hill,37878
-43.8476976,-79.3781203,2,York Boulevard (071),a,York Boulevard,39,5447486,99045071,Richmond Hill,37878
-43.8477133,-79.3781633,2,York Boulevard (152),a,York Boulevard,39,5447486,328453152,Richmond Hill,37878
-43.8477283,-79.3868235,2,West Pearce Street (753),a,West Pearce Street,31,5446607,92967753,Richmond Hill,37878
-43.8477283,-79.3868235,2,West Pearce Street (760),a,West Pearce Street,31,5446607,92967760,Richmond Hill,37878
-43.8477338,-79.3782195,2,East Beaver Creek Road (239),a,East Beaver Creek Road,150,5447485,99042239,Richmond Hill,37878
-43.8477338,-79.3782195,2,York Boulevard (072),a,York Boulevard,39,5447486,99045072,Richmond Hill,37878
 43.8477398,-79.4581048,2,Carrville Road (735),a,Carrville Road,116,5447246,328453735,Richmond Hill,37878
-43.8477421,-79.3761455,2,York Boulevard (054),a,York Boulevard,39,5447486,99045054,Richmond Hill,37878
 43.8477599,-79.4585987,2,Bathurst Street (737),a,Bathurst Street,383,5446829,328453737,Richmond Hill,37878
 43.8477599,-79.4585987,2,Bathurst Street (177),a,Bathurst Street,383,5446829,328454177,Richmond Hill,37878
 43.8477599,-79.4585987,2,Carrville Road (182),a,Carrville Road,116,5447246,328454182,Richmond Hill,37878
 43.8477599,-79.4585987,2,Carrville Road (529),a,Carrville Road,116,5447246,630429529,Richmond Hill,37878
 43.8477817,-79.4584807,2,Carrville Road (181),a,Carrville Road,116,5447246,328454181,Richmond Hill,37878
-43.8477826,-79.3783441,2,East Beaver Creek Road (255),a,East Beaver Creek Road,150,5447485,99042255,Richmond Hill,37878
-43.847803,-79.3781712,2,East Beaver Creek Road (272),a,East Beaver Creek Road,150,5447485,328453272,Richmond Hill,37878
-43.8478083,-79.386462,2,West Pearce Street (857),a,West Pearce Street,31,5446607,411693857,Richmond Hill,37878
-43.8478183,-79.3762288,2,York Boulevard (359),a,York Boulevard,39,5447486,630429359,Richmond Hill,37878
 43.8478329,-79.4580199,2,Carrville Road (985),a,Carrville Road,116,5447246,328451985,Richmond Hill,37878
 43.8478329,-79.4580199,2,Carrville Road (736),a,Carrville Road,116,5447246,328453736,Richmond Hill,37878
 43.8478329,-79.4580199,2,Carrville Road (179),a,Carrville Road,116,5447246,328454179,Richmond Hill,37878
 43.8478385,-79.458174,2,Carrville Road (180),a,Carrville Road,116,5447246,328454180,Richmond Hill,37878
 43.8478394,-79.4579894,2,Carrville Road (801),a,Carrville Road,116,5447246,98534801,Richmond Hill,37878
-43.8478451,-79.3862956,2,West Pearce Street (853),a,West Pearce Street,31,5446607,297028853,Richmond Hill,37878
-43.8478485,-79.3782973,2,East Beaver Creek Road (680),a,East Beaver Creek Road,150,5447485,328453680,Richmond Hill,37878
-43.8478529,-79.3862605,2,West Pearce Street (754),a,West Pearce Street,31,5446607,92967754,Richmond Hill,37878
 43.8478575,-79.4586205,2,Bathurst Street (738),a,Bathurst Street,383,5446829,328453738,Richmond Hill,37878
-43.8478692,-79.3861871,2,West Pearce Street (858),a,West Pearce Street,31,5446607,411693858,Richmond Hill,37878
-43.8479034,-79.3860335,2,West Pearce Street (859),a,West Pearce Street,31,5446607,411693859,Richmond Hill,37878
 43.847911,-79.450156,2,Petrolia Court (770),a,Petrolia Court,14,5447911,384336770,Richmond Hill,37878
 43.8479378,-79.4567504,2,Sombrero Lane (485),a,Sombrero Lane,3,15729462,328453485,Richmond Hill,37878
 43.8479528,-79.457452,2,Carrville Road (528),a,Carrville Road,116,5447246,630429528,Richmond Hill,37878
-43.8479579,-79.383217,2,Leslie Street (262),a,Leslie Street,582,5446825,95412262,Richmond Hill,37878
-43.8479579,-79.383217,2,Leslie Street (390),a,Leslie Street,582,5446825,95412390,Richmond Hill,37878
-43.8479579,-79.383217,2,Leslie Street (764),a,Leslie Street,582,5446825,95412764,Richmond Hill,37878
 43.8479766,-79.457336,2,Carrville Road (966),a,Carrville Road,116,5447246,653920966,Richmond Hill,37878
-43.8480339,-79.3854466,2,West Pearce Street (860),a,West Pearce Street,31,5446607,411693860,Richmond Hill,37878
-43.8480496,-79.3779991,2,East Beaver Creek Road (240),a,East Beaver Creek Road,150,5447485,99042240,Richmond Hill,37878
 43.8480793,-79.4568051,2,Carrville Road (798),a,Carrville Road,116,5447246,98534798,Richmond Hill,37878
 43.8480793,-79.4568051,2,Sombrero Lane (484),a,Sombrero Lane,3,15729462,328453484,Richmond Hill,37878
-43.8480867,-79.3852087,2,West Pearce Street (854),a,West Pearce Street,31,5446607,297028854,Richmond Hill,37878
-43.8480897,-79.3833312,2,Leslie Street (260),a,Leslie Street,582,5446825,95412260,Richmond Hill,37878
-43.8481031,-79.3781167,2,East Beaver Creek Road (254),a,East Beaver Creek Road,150,5447485,99042254,Richmond Hill,37878
-43.8481062,-79.383175,2,Leslie Street (765),a,Leslie Street,582,5446825,95412765,Richmond Hill,37878
-43.8481086,-79.3765462,2,York Boulevard (055),a,York Boulevard,39,5447486,99045055,Richmond Hill,37878
 43.8481208,-79.4586898,2,Bathurst Street (739),a,Bathurst Street,383,5446829,328453739,Richmond Hill,37878
-43.8481227,-79.3780985,2,East Beaver Creek Road (341),a,East Beaver Creek Road,150,5447485,630429341,Richmond Hill,37878
-43.8481227,-79.3780985,2,East Beaver Creek Road (342),a,East Beaver Creek Road,150,5447485,630429342,Richmond Hill,37878
-43.8481301,-79.3765705,2,York Boulevard (056),a,York Boulevard,39,5447486,99045056,Richmond Hill,37878
-43.8481351,-79.3849912,2,West Pearce Street (855),a,West Pearce Street,31,5446607,297028855,Richmond Hill,37878
-43.8481422,-79.3849594,2,West Pearce Street (367),a,West Pearce Street,31,5446607,490773367,Richmond Hill,37878
 43.848148,-79.44901,2,Petrolia Court (769),a,Petrolia Court,14,5447911,384336769,Richmond Hill,37878
 43.848166,-79.44892,2,Petrolia Court (768),a,Petrolia Court,14,5447911,384336768,Richmond Hill,37878
 43.8481863,-79.4562486,2,Carrville Road (995),a,Carrville Road,116,5447246,579525995,Richmond Hill,37878
 43.8481863,-79.4562486,2,Carrville Road (006),a,Carrville Road,116,5447246,579526006,Richmond Hill,37878
-43.8481882,-79.3766363,2,York Boulevard (360),a,York Boulevard,39,5447486,630429360,Richmond Hill,37878
 43.848189,-79.448833,2,Petrolia Court (767),a,Petrolia Court,14,5447911,384336767,Richmond Hill,37878
-43.8481945,-79.384724,2,West Pearce Street (856),a,West Pearce Street,31,5446607,297028856,Richmond Hill,37878
 43.848216,-79.448747,2,Petrolia Court (766),a,Petrolia Court,14,5447911,384336766,Richmond Hill,37878
 43.8482493,-79.4587769,2,Bathurst Street (740),a,Bathurst Street,383,5446829,328453740,Richmond Hill,37878
 43.8482493,-79.4587769,2,Bathurst Street (665),a,Bathurst Street,383,5446829,579525665,Richmond Hill,37878
 43.8482493,-79.4587769,2,Bathurst Street (530),a,Bathurst Street,383,5446829,630429530,Richmond Hill,37878
-43.8482592,-79.3844331,2,West Pearce Street (755),a,West Pearce Street,31,5446607,92967755,Richmond Hill,37878
-43.8482865,-79.3843147,2,West Pearce Street (857),a,West Pearce Street,31,5446607,297028857,Richmond Hill,37878
 43.8482933,-79.4556922,2,Okanagan Drive (396),a,Okanagan Drive,18,5446778,94691396,Richmond Hill,37878
 43.8482933,-79.4556922,2,Carrville Road (793),a,Carrville Road,116,5447246,98534793,Richmond Hill,37878
 43.8482933,-79.4556922,2,Carrville Road (004),a,Carrville Road,116,5447246,579526004,Richmond Hill,37878
 43.8482933,-79.4556922,2,Carrville Road (005),a,Carrville Road,116,5447246,579526005,Richmond Hill,37878
 43.8482941,-79.4554271,2,Carrville Road (794),a,Carrville Road,116,5447246,98534794,Richmond Hill,37878
 43.848306,-79.448533,2,Petrolia Court (765),a,Petrolia Court,14,5447911,384336765,Richmond Hill,37878
-43.8483255,-79.384172,2,West Pearce Street (858),a,West Pearce Street,31,5446607,297028858,Richmond Hill,37878
 43.84833,-79.448467,2,Petrolia Court (764),a,Petrolia Court,14,5447911,384336764,Richmond Hill,37878
-43.8483448,-79.3840841,2,West Pearce Street (743),a,West Pearce Street,31,5446607,92967743,Richmond Hill,37878
-43.8483448,-79.3840841,2,West Pearce Street (749),a,West Pearce Street,31,5446607,92967749,Richmond Hill,37878
-43.8483448,-79.3840841,2,West Pearce Street (756),a,West Pearce Street,31,5446607,92967756,Richmond Hill,37878
 43.84835,-79.448399,2,Petrolia Court (763),a,Petrolia Court,14,5447911,384336763,Richmond Hill,37878
-43.8483533,-79.3834058,2,Leslie Street (258),a,Leslie Street,582,5446825,95412258,Richmond Hill,37878
 43.8483538,-79.4506355,2,Duncombe Lane (141),a,Duncombe Lane,23,5447910,99736141,Richmond Hill,37878
 43.848359,-79.4506851,2,Duncombe Lane (142),a,Duncombe Lane,23,5447910,99736142,Richmond Hill,37878
 43.848368,-79.44833,2,Petrolia Court (762),a,Petrolia Court,14,5447911,384336762,Richmond Hill,37878
-43.8483752,-79.383243,2,Leslie Street (766),a,Leslie Street,582,5446825,95412766,Richmond Hill,37878
-43.8483796,-79.3837516,2,West Pearce Street (750),a,West Pearce Street,31,5446607,92967750,Richmond Hill,37878
-43.8483825,-79.3778563,2,East Beaver Creek Road (204),a,East Beaver Creek Road,150,5447485,99042204,Richmond Hill,37878
-43.8483825,-79.3778563,2,East Beaver Creek Road (241),a,East Beaver Creek Road,150,5447485,99042241,Richmond Hill,37878
-43.8483825,-79.3778563,2,East Beaver Creek Road (340),a,East Beaver Creek Road,150,5447485,630429340,Richmond Hill,37878
 43.8483831,-79.4507124,2,Duncombe Lane (143),a,Duncombe Lane,23,5447910,99736143,Richmond Hill,37878
 43.8483994,-79.4542896,2,Sala Drive (747),a,Sala Drive,26,5446835,384336747,Richmond Hill,37878
-43.8484006,-79.377844,2,East Beaver Creek Road (951),a,East Beaver Creek Road,150,5447485,392304951,Richmond Hill,37878
 43.8484105,-79.4507394,2,Duncombe Lane (144),a,Duncombe Lane,23,5447910,99736144,Richmond Hill,37878
 43.8484108,-79.455471,2,Carrville Road (003),a,Carrville Road,116,5447246,579526003,Richmond Hill,37878
-43.8484243,-79.3835645,2,West Pearce Street (751),a,West Pearce Street,31,5446607,92967751,Richmond Hill,37878
 43.8484522,-79.4543113,2,Sala Drive (227),a,Sala Drive,26,5446835,328450227,Richmond Hill,37878
 43.8484527,-79.4479231,2,Petrolia Court (106),a,Petrolia Court,14,5447911,397278106,Richmond Hill,37878
-43.8484575,-79.3834263,2,West Pearce Street (752),a,West Pearce Street,31,5446607,92967752,Richmond Hill,37878
-43.8484575,-79.3834263,2,Leslie Street (256),a,Leslie Street,582,5446825,95412256,Richmond Hill,37878
-43.8484575,-79.3834263,2,Leslie Street (267),a,Leslie Street,582,5446825,95412267,Richmond Hill,37878
 43.8484609,-79.4557534,2,Okanagan Drive (954),a,Okanagan Drive,18,5446778,328448954,Richmond Hill,37878
 43.8484612,-79.4507592,2,Duncombe Lane (145),a,Duncombe Lane,23,5447910,99736145,Richmond Hill,37878
 43.8484695,-79.4588352,2,Bathurst Street (007),a,Bathurst Street,383,5446829,497565007,Richmond Hill,37878
@@ -515,76 +348,44 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.848474,-79.447821,2,Myers Boulevard (975),a,Myers Boulevard,6,5446971,96914975,Richmond Hill,37878
 43.848474,-79.447821,2,Petrolia Court (396),a,Petrolia Court,14,5447911,99738396,Richmond Hill,37878
 43.848474,-79.447821,2,Petrolia Court (034),a,Petrolia Court,14,5447911,579527034,Richmond Hill,37878
-43.8484751,-79.3837823,2,West Pearce Street (742),a,West Pearce Street,31,5446607,92967742,Richmond Hill,37878
 43.8484822,-79.4545141,2,Carrville Road (795),a,Carrville Road,116,5447246,98534795,Richmond Hill,37878
-43.8484869,-79.3832693,2,Leslie Street (217),a,Leslie Street,582,5446825,95412217,Richmond Hill,37878
-43.8484869,-79.3832693,2,Leslie Street (767),a,Leslie Street,582,5446825,95412767,Richmond Hill,37878
-43.8484869,-79.3832693,2,East Pearce Street (877),a,East Pearce Street,23,5447337,98745877,Richmond Hill,37878
 43.8484872,-79.4551112,2,Carrville Road (994),a,Carrville Road,116,5447246,579525994,Richmond Hill,37878
 43.8484872,-79.4551112,2,Carrville Road (002),a,Carrville Road,116,5447246,579526002,Richmond Hill,37878
-43.8485038,-79.383655,2,West Pearce Street (487),a,West Pearce Street,31,5446607,482214487,Richmond Hill,37878
 43.8485138,-79.4557727,2,Okanagan Drive (398),a,Okanagan Drive,18,5446778,94691398,Richmond Hill,37878
-43.8485144,-79.3831323,2,East Pearce Street (878),a,East Pearce Street,23,5447337,98745878,Richmond Hill,37878
-43.8485182,-79.3835911,2,West Pearce Street (741),a,West Pearce Street,31,5446607,92967741,Richmond Hill,37878
 43.8485394,-79.4478479,2,Myers Boulevard (720),a,Myers Boulevard,6,5446971,384336720,Richmond Hill,37878
-43.8485495,-79.3834511,2,West Pearce Street (740),a,West Pearce Street,31,5446607,92967740,Richmond Hill,37878
-43.8485495,-79.3834511,2,Leslie Street (264),a,Leslie Street,582,5446825,95412264,Richmond Hill,37878
-43.8485495,-79.3834511,2,Leslie Street (825),a,Leslie Street,582,5446825,95412825,Richmond Hill,37878
 43.848574,-79.4543614,2,Sala Drive (145),a,Sala Drive,26,5446835,95609145,Richmond Hill,37878
 43.848574,-79.4543614,2,Carrville Road (789),a,Carrville Road,116,5447246,98534789,Richmond Hill,37878
 43.848574,-79.4543614,2,Carrville Road (796),a,Carrville Road,116,5447246,98534796,Richmond Hill,37878
 43.848574,-79.4543614,2,Carrville Road (523),a,Carrville Road,116,5447246,630429523,Richmond Hill,37878
-43.8485768,-79.3832929,2,Leslie Street (218),a,Leslie Street,582,5446825,95412218,Richmond Hill,37878
-43.8485768,-79.3832929,2,East Pearce Street (870),a,East Pearce Street,23,5447337,98745870,Richmond Hill,37878
-43.8485969,-79.3827964,2,East Pearce Street (879),a,East Pearce Street,23,5447337,98745879,Richmond Hill,37878
-43.8485986,-79.3831633,2,East Pearce Street (869),a,East Pearce Street,23,5447337,98745869,Richmond Hill,37878
 43.848603,-79.4545662,2,Carrville Road (790),a,Carrville Road,116,5447246,98534790,Richmond Hill,37878
-43.8486225,-79.3771282,2,York Boulevard (057),a,York Boulevard,39,5447486,99045057,Richmond Hill,37878
 43.8486317,-79.454081,2,Carrville Road (521),a,Carrville Road,116,5447246,630429521,Richmond Hill,37878
 43.8486317,-79.454081,2,Carrville Road (522),a,Carrville Road,116,5447246,630429522,Richmond Hill,37878
 43.8486464,-79.4469355,2,Petrolia Court (099),a,Petrolia Court,14,5447911,397278099,Richmond Hill,37878
-43.8486499,-79.3771624,2,York Boulevard (058),a,York Boulevard,39,5447486,99045058,Richmond Hill,37878
-43.8486624,-79.3834802,2,Leslie Street (824),a,Leslie Street,582,5446825,95412824,Richmond Hill,37878
-43.848671,-79.3828168,2,East Pearce Street (868),a,East Pearce Street,23,5447337,98745868,Richmond Hill,37878
-43.8486726,-79.3772051,2,York Boulevard (059),a,York Boulevard,39,5447486,99045059,Richmond Hill,37878
 43.848675,-79.4490607,2,Duncombe Lane (140),a,Duncombe Lane,23,5447910,99736140,Richmond Hill,37878
-43.8486792,-79.3833195,2,Leslie Street (219),a,Leslie Street,582,5446825,95412219,Richmond Hill,37878
 43.8486897,-79.4588934,2,Bathurst Street (718),a,Bathurst Street,383,5446829,328453718,Richmond Hill,37878
 43.8486897,-79.4588934,2,Bathurst Street (669),a,Bathurst Street,383,5446829,579525669,Richmond Hill,37878
 43.8486937,-79.449,2,Duncombe Lane (139),a,Duncombe Lane,23,5447910,99736139,Richmond Hill,37878
-43.8486953,-79.377263,2,York Boulevard (060),a,York Boulevard,39,5447486,99045060,Richmond Hill,37878
-43.8487018,-79.3825151,2,East Pearce Street (867),a,East Pearce Street,23,5447337,98745867,Richmond Hill,37878
-43.8487018,-79.3825151,2,East Pearce Street (871),a,East Pearce Street,23,5447337,98745871,Richmond Hill,37878
-43.8487018,-79.3825151,2,East Pearce Street (880),a,East Pearce Street,23,5447337,98745880,Richmond Hill,37878
-43.8487067,-79.3772922,2,York Boulevard (061),a,York Boulevard,39,5447486,99045061,Richmond Hill,37878
 43.84871,-79.446609,2,Petrolia Court (397),a,Petrolia Court,14,5447911,99738397,Richmond Hill,37878
 43.8487152,-79.4536749,2,Carrville Road (519),a,Carrville Road,116,5447246,630429519,Richmond Hill,37878
 43.8487152,-79.4536749,2,Carrville Road (520),a,Carrville Road,116,5447246,630429520,Richmond Hill,37878
-43.848736,-79.3823585,2,East Pearce Street (872),a,East Pearce Street,23,5447337,98745872,Richmond Hill,37878
 43.8487385,-79.4489627,2,Duncombe Lane (138),a,Duncombe Lane,23,5447910,99736138,Richmond Hill,37878
 43.848754,-79.453488,2,Carrville Road (518),a,Carrville Road,116,5447246,630429518,Richmond Hill,37878
 43.8487623,-79.4589034,2,Bathurst Street (399),a,Bathurst Street,383,5446829,560837399,Richmond Hill,37878
 43.8487623,-79.4589034,2,Bathurst Street (400),a,Bathurst Street,383,5446829,560837400,Richmond Hill,37878
-43.8487689,-79.3774524,2,York Boulevard (938),a,York Boulevard,39,5447486,328451938,Richmond Hill,37878
 43.8487855,-79.4489461,2,Duncombe Lane (137),a,Duncombe Lane,23,5447910,99736137,Richmond Hill,37878
 43.8487862,-79.4533315,2,Carrville Road (809),a,Carrville Road,116,5447246,98534809,Richmond Hill,37878
 43.8487862,-79.4533315,2,Carrville Road (001),a,Carrville Road,116,5447246,579526001,Richmond Hill,37878
 43.8487862,-79.4533315,2,Carrville Road (517),a,Carrville Road,116,5447246,630429517,Richmond Hill,37878
 43.8487862,-79.4533315,2,Ayr Road (049),a,Ayr Road,6,5447780,99580049,Richmond Hill,37878
 43.848793,-79.4530486,2,Carrville Road (810),a,Carrville Road,116,5447246,98534810,Richmond Hill,37878
-43.8488123,-79.3775641,2,East Beaver Creek Road (205),a,East Beaver Creek Road,150,5447485,99042205,Richmond Hill,37878
-43.8488123,-79.3775641,2,York Boulevard (062),a,York Boulevard,39,5447486,99045062,Richmond Hill,37878
 43.8488249,-79.4489523,2,Duncombe Lane (136),a,Duncombe Lane,23,5447910,99736136,Richmond Hill,37878
 43.8488411,-79.4509069,2,Duncombe Lane (132),a,Duncombe Lane,23,5447910,99736132,Richmond Hill,37878
 43.8488411,-79.4509069,2,Duncombe Lane (146),a,Duncombe Lane,23,5447910,99736146,Richmond Hill,37878
 43.8488635,-79.4507991,2,Duncombe Lane (097),a,Duncombe Lane,23,5447910,397278097,Richmond Hill,37878
-43.8488662,-79.3817893,2,East Pearce Street (873),a,East Pearce Street,23,5447337,98745873,Richmond Hill,37878
 43.8488874,-79.4525954,2,Carrville Road (811),a,Carrville Road,116,5447246,98534811,Richmond Hill,37878
 43.8488874,-79.4525954,2,Carrville Road (827),a,Carrville Road,116,5447246,98534827,Richmond Hill,37878
 43.8489012,-79.4589336,2,Bathurst Street (021),a,Bathurst Street,383,5446829,497565021,Richmond Hill,37878
 43.8489012,-79.4589336,2,Bathurst Street (668),a,Bathurst Street,383,5446829,579525668,Richmond Hill,37878
-43.8489088,-79.38159,2,Fulton Way (765),a,Fulton Way,37,5447157,98198765,Richmond Hill,37878
-43.8489088,-79.38159,2,East Pearce Street (874),a,East Pearce Street,23,5447337,98745874,Richmond Hill,37878
 43.8489127,-79.4531431,2,Carrville Road (040),a,Carrville Road,116,5447246,560838040,Richmond Hill,37878
 43.8489395,-79.457003,2,Okanagan Drive (405),a,Okanagan Drive,18,5446778,94691405,Richmond Hill,37878
 43.8489485,-79.453382,2,Ayr Road (906),a,Ayr Road,6,5447780,328452906,Richmond Hill,37878
@@ -593,25 +394,20 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8489983,-79.4533975,2,Ayr Road (050),a,Ayr Road,6,5447780,99580050,Richmond Hill,37878
 43.8490027,-79.4527059,2,Carrville Road (855),a,Carrville Road,116,5447246,98534855,Richmond Hill,37878
 43.8490042,-79.4571234,2,Okanagan Drive (407),a,Okanagan Drive,18,5446778,94691407,Richmond Hill,37878
-43.8490399,-79.3816401,2,Fulton Way (768),a,Fulton Way,37,5447157,98198768,Richmond Hill,37878
 43.8490401,-79.4589637,2,Bathurst Street (018),a,Bathurst Street,383,5446829,497565018,Richmond Hill,37878
 43.8490401,-79.4589637,2,Bathurst Street (020),a,Bathurst Street,383,5446829,497565020,Richmond Hill,37878
 43.8490728,-79.4559769,2,Okanagan Drive (399),a,Okanagan Drive,18,5446778,94691399,Richmond Hill,37878
 43.8490768,-79.4516865,2,Carrville Road (829),a,Carrville Road,116,5447246,98534829,Richmond Hill,37878
-43.8490865,-79.3773691,2,East Beaver Creek Road (206),a,East Beaver Creek Road,150,5447485,99042206,Richmond Hill,37878
 43.8490927,-79.4589764,2,Bathurst Street (017),a,Bathurst Street,383,5446829,497565017,Richmond Hill,37878
 43.8490927,-79.4589764,2,Bathurst Street (019),a,Bathurst Street,383,5446829,497565019,Richmond Hill,37878
 43.8491214,-79.456133,2,Okanagan Drive (075),a,Okanagan Drive,18,5446778,389655075,Richmond Hill,37878
-43.8491254,-79.3806406,2,East Pearce Street (162),a,East Pearce Street,23,5447337,497565162,Richmond Hill,37878
 43.8491297,-79.4510213,2,Duncombe Lane (761),a,Duncombe Lane,23,5447910,384336761,Richmond Hill,37878
 43.8491404,-79.4571663,2,Okanagan Drive (408),a,Okanagan Drive,18,5446778,94691408,Richmond Hill,37878
-43.849145,-79.3885024,2,Reid Street (718),a,Reid Street,19,5447426,98910718,Richmond Hill,37878
 43.8491483,-79.4560045,2,Okanagan Drive (401),a,Okanagan Drive,18,5446778,94691401,Richmond Hill,37878
 43.8491483,-79.4560045,2,Okanagan Drive (403),a,Okanagan Drive,18,5446778,94691403,Richmond Hill,37878
 43.8491483,-79.4560045,2,Skaha Court (734),a,Skaha Court,22,5446781,473374734,Richmond Hill,37878
 43.8491484,-79.4510287,2,Duncombe Lane (488),a,Duncombe Lane,23,5447910,328453488,Richmond Hill,37878
 43.8491811,-79.4492689,2,Duncombe Lane (160),a,Duncombe Lane,23,5447910,415067160,Richmond Hill,37878
-43.8491832,-79.3834555,2,Leslie Street (220),a,Leslie Street,582,5446825,95412220,Richmond Hill,37878
 43.8491879,-79.4492361,2,Duncombe Lane (098),a,Duncombe Lane,23,5447910,397278098,Richmond Hill,37878
 43.849188,-79.4589994,2,Bathurst Street (015),a,Bathurst Street,383,5446829,497565015,Richmond Hill,37878
 43.849188,-79.4589994,2,Bathurst Street (016),a,Bathurst Street,383,5446829,497565016,Richmond Hill,37878
@@ -621,20 +417,15 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8492042,-79.4517234,2,Carrville Road (852),a,Carrville Road,116,5447246,98534852,Richmond Hill,37878
 43.8492088,-79.4556588,2,Skaha Court (582),a,Skaha Court,22,5446781,354033582,Richmond Hill,37878
 43.8492088,-79.4556588,2,Skaha Court (145),a,Skaha Court,22,5446781,579527145,Richmond Hill,37878
-43.8492114,-79.3836012,2,Leslie Street (230),a,Leslie Street,582,5446825,95412230,Richmond Hill,37878
-43.8492114,-79.3836012,2,Leslie Street (823),a,Leslie Street,582,5446825,95412823,Richmond Hill,37878
 43.8492119,-79.4510539,2,Carrville Road (830),a,Carrville Road,116,5447246,98534830,Richmond Hill,37878
 43.8492119,-79.4510539,2,Duncombe Lane (147),a,Duncombe Lane,23,5447910,99736147,Richmond Hill,37878
 43.8492119,-79.4491204,2,Duncombe Lane (133),a,Duncombe Lane,23,5447910,99736133,Richmond Hill,37878
 43.8492119,-79.4491204,2,Duncombe Lane (135),a,Duncombe Lane,23,5447910,99736135,Richmond Hill,37878
 43.8492174,-79.4557967,2,Skaha Court (575),a,Skaha Court,22,5446781,354033575,Richmond Hill,37878
-43.8492206,-79.3773033,2,East Beaver Creek Road (207),a,East Beaver Creek Road,150,5447485,99042207,Richmond Hill,37878
 43.8492283,-79.4556192,2,Skaha Court (881),a,Skaha Court,22,5446781,94723881,Richmond Hill,37878
 43.8492416,-79.4558311,2,Skaha Court (873),a,Skaha Court,22,5446781,94723873,Richmond Hill,37878
 43.8492416,-79.4558311,2,Skaha Court (146),a,Skaha Court,22,5446781,579527146,Richmond Hill,37878
-43.8492426,-79.3884002,2,Reid Street (719),a,Reid Street,19,5447426,98910719,Richmond Hill,37878
 43.8492562,-79.4555909,2,Skaha Court (880),a,Skaha Court,22,5446781,94723880,Richmond Hill,37878
-43.8492692,-79.3800102,2,East Pearce Street (425),a,East Pearce Street,23,5447337,488873425,Richmond Hill,37878
 43.8492705,-79.4558514,2,Skaha Court (874),a,Skaha Court,22,5446781,94723874,Richmond Hill,37878
 43.8492894,-79.4555772,2,Skaha Court (879),a,Skaha Court,22,5446781,94723879,Richmond Hill,37878
 43.8492952,-79.454145,2,Aranka Court (642),a,Aranka Court,9,5446782,94727642,Richmond Hill,37878
@@ -642,124 +433,67 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.849324,-79.4555798,2,Skaha Court (878),a,Skaha Court,22,5446781,94723878,Richmond Hill,37878
 43.8493309,-79.4534156,2,Ayr Road (051),a,Ayr Road,6,5447780,99580051,Richmond Hill,37878
 43.8493309,-79.4534156,2,Michael Drive (417),a,Michael Drive,13,5447783,99594417,Richmond Hill,37878
-43.8493318,-79.3883356,2,Reid Street (720),a,Reid Street,19,5447426,98910720,Richmond Hill,37878
 43.8493345,-79.4558504,2,Skaha Court (876),a,Skaha Court,22,5446781,94723876,Richmond Hill,37878
 43.8493481,-79.4533177,2,Michael Drive (418),a,Michael Drive,13,5447783,99594418,Richmond Hill,37878
 43.8493559,-79.4555983,2,Skaha Court (877),a,Skaha Court,22,5446781,94723877,Richmond Hill,37878
-43.8493618,-79.3772579,2,East Beaver Creek Road (208),a,East Beaver Creek Road,150,5447485,99042208,Richmond Hill,37878
 43.8493631,-79.4558291,2,Skaha Court (576),a,Skaha Court,22,5446781,354033576,Richmond Hill,37878
-43.8493765,-79.3834996,2,Leslie Street (221),a,Leslie Street,582,5446825,95412221,Richmond Hill,37878
 43.8493801,-79.4556281,2,Skaha Court (581),a,Skaha Court,22,5446781,354033581,Richmond Hill,37878
 43.8493854,-79.4557965,2,Skaha Court (577),a,Skaha Court,22,5446781,354033577,Richmond Hill,37878
-43.8493962,-79.3794499,2,East Pearce Street (163),a,East Pearce Street,23,5447337,497565163,Richmond Hill,37878
 43.8493963,-79.4556671,2,Skaha Court (580),a,Skaha Court,22,5446781,354033580,Richmond Hill,37878
 43.849398,-79.4501555,2,Carrville Road (831),a,Carrville Road,116,5447246,98534831,Richmond Hill,37878
 43.849398,-79.4501555,2,Carrville Road (840),a,Carrville Road,116,5447246,98534840,Richmond Hill,37878
 43.849398,-79.4450306,2,Avenue Road (465),a,Avenue Road,57,5447833,630428465,Richmond Hill,37878
 43.8493991,-79.4557558,2,Skaha Court (578),a,Skaha Court,22,5446781,354033578,Richmond Hill,37878
 43.8494029,-79.4557111,2,Skaha Court (579),a,Skaha Court,22,5446781,354033579,Richmond Hill,37878
-43.8494115,-79.3882464,2,Reid Street (721),a,Reid Street,19,5447426,98910721,Richmond Hill,37878
-43.8494178,-79.3793612,2,East Pearce Street (757),a,East Pearce Street,23,5447337,392304757,Richmond Hill,37878
-43.8494357,-79.3817284,2,Fulton Way (770),a,Fulton Way,37,5447157,98198770,Richmond Hill,37878
 43.8494561,-79.4542995,2,Aranka Court (641),a,Aranka Court,9,5446782,94727641,Richmond Hill,37878
 43.8494634,-79.4492162,2,Duncombe Lane (760),a,Duncombe Lane,23,5447910,384336760,Richmond Hill,37878
 43.8494908,-79.4496988,2,Carrville Road (841),a,Carrville Road,116,5447246,98534841,Richmond Hill,37878
-43.849491,-79.3881323,2,Reid Street (722),a,Reid Street,19,5447426,98910722,Richmond Hill,37878
 43.8495037,-79.4492354,2,Duncombe Lane (487),a,Duncombe Lane,23,5447910,328453487,Richmond Hill,37878
-43.8495103,-79.3772164,2,East Beaver Creek Road (209),a,East Beaver Creek Road,150,5447485,99042209,Richmond Hill,37878
-43.8495103,-79.3772164,2,East Beaver Creek Road (173),a,East Beaver Creek Road,150,5447485,579526173,Richmond Hill,37878
-43.8495103,-79.3772164,2,East Beaver Creek Road (175),a,East Beaver Creek Road,150,5447485,579526175,Richmond Hill,37878
 43.849522,-79.4501842,2,Carrville Road (839),a,Carrville Road,116,5447246,98534839,Richmond Hill,37878
 43.849522,-79.4501842,2,Carrville Road (851),a,Carrville Road,116,5447246,98534851,Richmond Hill,37878
-43.84953,-79.3788594,2,East Pearce Street (098),a,East Pearce Street,23,5447337,481627098,Richmond Hill,37878
 43.8495366,-79.4586512,2,Keremeos Crescent (868),a,Keremeos Crescent,10,5446779,94699868,Richmond Hill,37878
-43.8495716,-79.3771687,2,East Beaver Creek Road (916),a,East Beaver Creek Road,150,5447485,473374916,Richmond Hill,37878
-43.8495789,-79.3879806,2,Reid Street (723),a,Reid Street,19,5447426,98910723,Richmond Hill,37878
 43.8495792,-79.4492651,2,Carrville Road (842),a,Carrville Road,116,5447246,98534842,Richmond Hill,37878
 43.8495792,-79.4492651,2,Duncombe Lane (134),a,Duncombe Lane,23,5447910,99736134,Richmond Hill,37878
-43.8495795,-79.3772735,2,East Beaver Creek Road (404),a,East Beaver Creek Road,150,5447485,328454404,Richmond Hill,37878
 43.8495861,-79.4587627,2,Keremeos Crescent (869),a,Keremeos Crescent,10,5446779,94699869,Richmond Hill,37878
 43.849607,-79.4497483,2,Carrville Road (838),a,Carrville Road,116,5447246,98534838,Richmond Hill,37878
 43.8496271,-79.4496503,2,Carrville Road (996),a,Carrville Road,116,5447246,579525996,Richmond Hill,37878
-43.8496276,-79.3771656,2,East Beaver Creek Road (915),a,East Beaver Creek Road,150,5447485,473374915,Richmond Hill,37878
 43.8496294,-79.4544369,2,Aranka Court (640),a,Aranka Court,9,5446782,94727640,Richmond Hill,37878
 43.8496485,-79.4516034,2,Michael Drive (419),a,Michael Drive,13,5447783,99594419,Richmond Hill,37878
-43.8496489,-79.3878418,2,Reid Street (724),a,Reid Street,19,5447426,98910724,Richmond Hill,37878
-43.8496672,-79.3877801,2,Reid Street (108),a,Reid Street,19,5447426,328451108,Richmond Hill,37878
 43.8496715,-79.4483126,2,Myers Boulevard (976),a,Myers Boulevard,6,5446971,96914976,Richmond Hill,37878
 43.84968,-79.4451485,2,Avenue Road (022),a,Avenue Road,57,5447833,328454022,Richmond Hill,37878
 43.84968,-79.4451485,2,Avenue Road (032),a,Avenue Road,57,5447833,328454032,Richmond Hill,37878
 43.8496835,-79.4515279,2,Michael Drive (420),a,Michael Drive,13,5447783,99594420,Richmond Hill,37878
-43.8496921,-79.3781437,2,East Pearce Street (099),a,East Pearce Street,23,5447337,481627099,Richmond Hill,37878
 43.8496935,-79.4483217,2,Myers Boulevard (222),a,Myers Boulevard,6,5446971,328449222,Richmond Hill,37878
 43.8497232,-79.4576341,2,Keremeos Crescent (867),a,Keremeos Crescent,10,5446779,94699867,Richmond Hill,37878
-43.8497282,-79.3779844,2,East Pearce Street (930),a,East Pearce Street,23,5447337,328451930,Richmond Hill,37878
-43.8497282,-79.3779844,2,East Pearce Street (415),a,East Pearce Street,23,5447337,328454415,Richmond Hill,37878
 43.8497284,-79.4546772,2,Aranka Court (639),a,Aranka Court,9,5446782,94727639,Richmond Hill,37878
 43.8497383,-79.4575522,2,Keremeos Crescent (958),a,Keremeos Crescent,10,5446779,328448958,Richmond Hill,37878
-43.8497398,-79.3772974,2,East Beaver Creek Road (403),a,East Beaver Creek Road,150,5447485,328454403,Richmond Hill,37878
 43.8497458,-79.4514765,2,Michael Drive (421),a,Michael Drive,13,5447783,99594421,Richmond Hill,37878
-43.8497484,-79.3771656,2,East Beaver Creek Road (917),a,East Beaver Creek Road,150,5447485,473374917,Richmond Hill,37878
 43.8497518,-79.4574732,2,Okanagan Drive (466),a,Okanagan Drive,18,5446778,630428466,Richmond Hill,37878
 43.8497518,-79.4574732,2,Keremeos Crescent (534),a,Keremeos Crescent,10,5446779,630429534,Richmond Hill,37878
-43.8497523,-79.3874866,2,Reid Street (725),a,Reid Street,19,5447426,98910725,Richmond Hill,37878
 43.8497643,-79.4483512,2,Myers Boulevard (977),a,Myers Boulevard,6,5446971,96914977,Richmond Hill,37878
 43.8497643,-79.4483512,2,Carrville Road (843),a,Carrville Road,116,5447246,98534843,Richmond Hill,37878
 43.8497643,-79.4483512,2,Carrville Road (844),a,Carrville Road,116,5447246,98534844,Richmond Hill,37878
 43.8498085,-79.45145,2,Michael Drive (422),a,Michael Drive,13,5447783,99594422,Richmond Hill,37878
-43.8498113,-79.3872278,2,Reid Street (726),a,Reid Street,19,5447426,98910726,Richmond Hill,37878
-43.849819,-79.3837401,2,Leslie Street (228),a,Leslie Street,582,5446825,95412228,Richmond Hill,37878
-43.8498263,-79.3836076,2,Leslie Street (223),a,Leslie Street,582,5446825,95412223,Richmond Hill,37878
-43.8498454,-79.3870901,2,Reid Street (727),a,Reid Street,19,5447426,98910727,Richmond Hill,37878
-43.8498462,-79.3818128,2,Fulton Way (772),a,Fulton Way,37,5447157,98198772,Richmond Hill,37878
-43.8498465,-79.377458,2,East Pearce Street (904),a,East Pearce Street,23,5447337,473374904,Richmond Hill,37878
 43.8498704,-79.4452184,2,Avenue Road (031),a,Avenue Road,57,5447833,328454031,Richmond Hill,37878
 43.8498708,-79.4548145,2,Aranka Court (638),a,Aranka Court,9,5446782,94727638,Richmond Hill,37878
-43.8498708,-79.3869774,2,Reid Street (728),a,Reid Street,19,5447426,98910728,Richmond Hill,37878
-43.8498743,-79.3773175,2,East Pearce Street (416),a,East Pearce Street,23,5447337,328454416,Richmond Hill,37878
-43.8498743,-79.3773175,2,East Beaver Creek Road (402),a,East Beaver Creek Road,150,5447485,328454402,Richmond Hill,37878
-43.8498743,-79.3773175,2,East Beaver Creek Road (409),a,East Beaver Creek Road,150,5447485,328454409,Richmond Hill,37878
 43.8498828,-79.4484005,2,Myers Boulevard (978),a,Myers Boulevard,6,5446971,96914978,Richmond Hill,37878
 43.8498828,-79.4484005,2,Carrville Road (837),a,Carrville Road,116,5447246,98534837,Richmond Hill,37878
 43.8498828,-79.4484005,2,Carrville Road (464),a,Carrville Road,116,5447246,630428464,Richmond Hill,37878
-43.8498841,-79.3770532,2,Norman Bethune Avenue (412),a,Norman Bethune Avenue,21,5447839,328454412,Richmond Hill,37878
-43.8498982,-79.377194,2,East Pearce Street (903),a,East Pearce Street,23,5447337,473374903,Richmond Hill,37878
-43.8498982,-79.377194,2,East Beaver Creek Road (168),a,East Beaver Creek Road,150,5447485,99042168,Richmond Hill,37878
-43.8498982,-79.377194,2,East Beaver Creek Road (176),a,East Beaver Creek Road,150,5447485,579526176,Richmond Hill,37878
-43.8498982,-79.377194,2,Norman Bethune Avenue (029),a,Norman Bethune Avenue,21,5447839,473375029,Richmond Hill,37878
-43.8498982,-79.377194,2,Norman Bethune Avenue (031),a,Norman Bethune Avenue,21,5447839,473375031,Richmond Hill,37878
-43.8499014,-79.3868504,2,Reid Street (729),a,Reid Street,19,5447426,98910729,Richmond Hill,37878
 43.8499161,-79.4591754,2,Bathurst Street (014),a,Bathurst Street,383,5446829,497565014,Richmond Hill,37878
-43.8499268,-79.3818301,2,Fulton Way (126),a,Fulton Way,37,5447157,497565126,Richmond Hill,37878
 43.8499389,-79.4548145,2,Aranka Court (637),a,Aranka Court,9,5446782,94727637,Richmond Hill,37878
-43.8499436,-79.3837194,2,Leslie Street (224),a,Leslie Street,582,5446825,95412224,Richmond Hill,37878
-43.8499436,-79.3837194,2,Leslie Street (226),a,Leslie Street,582,5446825,95412226,Richmond Hill,37878
-43.8499436,-79.3837194,2,Leslie Street (392),a,Leslie Street,582,5446825,95412392,Richmond Hill,37878
-43.8499474,-79.3866643,2,Reid Street (730),a,Reid Street,19,5447426,98910730,Richmond Hill,37878
-43.8499548,-79.3766847,2,Norman Bethune Avenue (413),a,Norman Bethune Avenue,21,5447839,328454413,Richmond Hill,37878
 43.849973,-79.4575297,2,Okanagan Drive (467),a,Okanagan Drive,18,5446778,630428467,Richmond Hill,37878
-43.8499848,-79.37707,2,Norman Bethune Avenue (030),a,Norman Bethune Avenue,21,5447839,473375030,Richmond Hill,37878
 43.8500008,-79.4534907,2,Ayr Road (306),a,Ayr Road,6,5447780,560838306,Richmond Hill,37878
 43.8500044,-79.4478466,2,Carrville Road (462),a,Carrville Road,116,5447246,630428462,Richmond Hill,37878
 43.8500044,-79.4478466,2,Carrville Road (463),a,Carrville Road,116,5447246,630428463,Richmond Hill,37878
-43.850006,-79.3863517,2,Reid Street (731),a,Reid Street,19,5447426,98910731,Richmond Hill,37878
-43.8500221,-79.386277,2,Reid Street (109),a,Reid Street,19,5447426,328451109,Richmond Hill,37878
 43.8500335,-79.4514442,2,Michael Drive (423),a,Michael Drive,13,5447783,99594423,Richmond Hill,37878
 43.8500414,-79.459211,2,Bathurst Street (013),a,Bathurst Street,383,5446829,497565013,Richmond Hill,37878
 43.8500414,-79.459211,2,Bathurst Street (532),a,Bathurst Street,383,5446829,630429532,Richmond Hill,37878
 43.8500414,-79.459211,2,George Kirby Street (533),a,George Kirby Street,1,25180150,630429533,Richmond Hill,37878
-43.8500515,-79.3766123,2,Norman Bethune Avenue (353),a,Norman Bethune Avenue,21,5447839,328453353,Richmond Hill,37878
-43.8500515,-79.3766123,2,Norman Bethune Avenue (410),a,Norman Bethune Avenue,21,5447839,328454410,Richmond Hill,37878
-43.8500515,-79.3766123,2,Norman Bethune Avenue (414),a,Norman Bethune Avenue,21,5447839,328454414,Richmond Hill,37878
 43.8500523,-79.4534965,2,Ayr Road (305),a,Ayr Road,6,5447780,560838305,Richmond Hill,37878
 43.8500523,-79.4534965,2,Castle Rock Drive (942),a,Castle Rock Drive,67,5447782,328452942,Richmond Hill,37878
-43.8500536,-79.3773482,2,East Beaver Creek Road (408),a,East Beaver Creek Road,150,5447485,328454408,Richmond Hill,37878
 43.8500592,-79.453347,2,Castle Rock Drive (943),a,Castle Rock Drive,67,5447782,328452943,Richmond Hill,37878
-43.8500611,-79.3767276,2,Norman Bethune Avenue (411),a,Norman Bethune Avenue,21,5447839,328454411,Richmond Hill,37878
 43.8500628,-79.4536082,2,Castle Rock Drive (941),a,Castle Rock Drive,67,5447782,328452941,Richmond Hill,37878
-43.8500652,-79.3860764,2,Reid Street (732),a,Reid Street,19,5447426,98910732,Richmond Hill,37878
 43.8500661,-79.4531851,2,Castle Rock Drive (944),a,Castle Rock Drive,67,5447782,328452944,Richmond Hill,37878
-43.8500662,-79.3772268,2,East Beaver Creek Road (169),a,East Beaver Creek Road,150,5447485,99042169,Richmond Hill,37878
 43.8500666,-79.4469424,2,Carrville Road (845),a,Carrville Road,116,5447246,98534845,Richmond Hill,37878
 43.8500729,-79.4530232,2,Castle Rock Drive (945),a,Castle Rock Drive,67,5447782,328452945,Richmond Hill,37878
 43.8500833,-79.4537943,2,Castle Rock Drive (940),a,Castle Rock Drive,67,5447782,328452940,Richmond Hill,37878
@@ -768,18 +502,14 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8500999,-79.4441833,2,Howick Lane (154),a,Howick Lane,19,18886216,397278154,Richmond Hill,37878
 43.8501035,-79.4539555,2,Castle Rock Drive (939),a,Castle Rock Drive,67,5447782,328452939,Richmond Hill,37878
 43.8501096,-79.4440478,2,Howick Lane (152),a,Howick Lane,19,18886216,397278152,Richmond Hill,37878
-43.8501124,-79.3763618,2,Norman Bethune Avenue (047),a,Norman Bethune Avenue,21,5447839,99668047,Richmond Hill,37878
 43.850114,-79.452736,2,Castle Rock Drive (947),a,Castle Rock Drive,67,5447782,328452947,Richmond Hill,37878
-43.8501214,-79.3818718,2,Fulton Way (128),a,Fulton Way,37,5447157,497565128,Richmond Hill,37878
 43.8501232,-79.4442302,2,Howick Lane (155),a,Howick Lane,19,18886216,397278155,Richmond Hill,37878
-43.8501303,-79.3762866,2,Norman Bethune Avenue (046),a,Norman Bethune Avenue,21,5447839,99668046,Richmond Hill,37878
 43.8501323,-79.4540916,2,Castle Rock Drive (938),a,Castle Rock Drive,67,5447782,328452938,Richmond Hill,37878
 43.8501326,-79.451454,2,Michael Drive (424),a,Michael Drive,13,5447783,99594424,Richmond Hill,37878
 43.8501395,-79.4526234,2,Castle Rock Drive (948),a,Castle Rock Drive,67,5447782,328452948,Richmond Hill,37878
 43.8501419,-79.4465648,2,Carrville Road (846),a,Carrville Road,116,5447246,98534846,Richmond Hill,37878
 43.8501419,-79.4465648,2,Carrville Road (885),a,Carrville Road,116,5447246,98534885,Richmond Hill,37878
 43.850157,-79.4442718,2,Howick Lane (156),a,Howick Lane,19,18886216,397278156,Richmond Hill,37878
-43.850161,-79.3762086,2,Norman Bethune Avenue (045),a,Norman Bethune Avenue,21,5447839,99668045,Richmond Hill,37878
 43.8501612,-79.4542277,2,Castle Rock Drive (937),a,Castle Rock Drive,67,5447782,328452937,Richmond Hill,37878
 43.8501778,-79.4514653,2,Michael Drive (425),a,Michael Drive,13,5447783,99594425,Richmond Hill,37878
 43.8501801,-79.4545803,2,Aranka Court (635),a,Aranka Court,9,5446782,94727635,Richmond Hill,37878
@@ -796,21 +526,14 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8502338,-79.4522726,2,Castle Rock Drive (950),a,Castle Rock Drive,67,5447782,328452950,Richmond Hill,37878
 43.8502378,-79.4545368,2,Aranka Court (634),a,Aranka Court,9,5446782,94727634,Richmond Hill,37878
 43.8502378,-79.4545368,2,Castle Rock Drive (935),a,Castle Rock Drive,67,5447782,328452935,Richmond Hill,37878
-43.8502594,-79.3773834,2,East Beaver Creek Road (407),a,East Beaver Creek Road,150,5447485,328454407,Richmond Hill,37878
 43.8502598,-79.4521972,2,Castle Rock Drive (951),a,Castle Rock Drive,67,5447782,328452951,Richmond Hill,37878
 43.8502625,-79.4453839,2,Avenue Road (634),a,Avenue Road,57,5447833,579525634,Richmond Hill,37878
 43.8502692,-79.4435892,2,Howick Lane (148),a,Howick Lane,19,18886216,397278148,Richmond Hill,37878
-43.8502759,-79.3772681,2,East Beaver Creek Road (513),a,East Beaver Creek Road,150,5447485,328452513,Richmond Hill,37878
 43.8502917,-79.4588057,2,Keremeos Crescent (872),a,Keremeos Crescent,10,5446779,94699872,Richmond Hill,37878
 43.8503118,-79.4435811,2,Howick Lane (147),a,Howick Lane,19,18886216,397278147,Richmond Hill,37878
 43.8503211,-79.4520712,2,Castle Rock Drive (952),a,Castle Rock Drive,67,5447782,328452952,Richmond Hill,37878
-43.8503223,-79.3773378,2,East Beaver Creek Road (514),a,East Beaver Creek Road,150,5447485,328452514,Richmond Hill,37878
-43.8503223,-79.3773378,2,East Beaver Creek Road (405),a,East Beaver Creek Road,150,5447485,328454405,Richmond Hill,37878
-43.8503223,-79.3773378,2,East Beaver Creek Road (406),a,East Beaver Creek Road,150,5447485,328454406,Richmond Hill,37878
 43.8503299,-79.454721,2,Castle Rock Drive (934),a,Castle Rock Drive,67,5447782,328452934,Richmond Hill,37878
 43.8503392,-79.4455753,2,Carrville Road (998),a,Carrville Road,116,5447246,579525998,Richmond Hill,37878
-43.8503596,-79.3726744,2,Norman Bethune Avenue (055),a,Norman Bethune Avenue,21,5447839,99668055,Richmond Hill,37878
-43.8503596,-79.3726744,2,Norman Bethune Avenue (317),a,Norman Bethune Avenue,21,5447839,630429317,Richmond Hill,37878
 43.8503619,-79.4462207,2,Carrville Road (848),a,Carrville Road,116,5447246,98534848,Richmond Hill,37878
 43.8503685,-79.4454286,2,Carrville Road (886),a,Carrville Road,116,5447246,98534886,Richmond Hill,37878
 43.8503685,-79.4454286,2,Carrville Road (889),a,Carrville Road,116,5447246,98534889,Richmond Hill,37878
@@ -818,7 +541,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8503685,-79.4454286,2,Avenue Road (037),a,Avenue Road,57,5447833,328454037,Richmond Hill,37878
 43.8503747,-79.4516909,2,Michael Drive (969),a,Michael Drive,13,5447783,328452969,Richmond Hill,37878
 43.8503821,-79.4519204,2,Castle Rock Drive (953),a,Castle Rock Drive,67,5447782,328452953,Richmond Hill,37878
-43.8503921,-79.3757797,2,Norman Bethune Avenue (044),a,Norman Bethune Avenue,21,5447839,99668044,Richmond Hill,37878
 43.850404,-79.4548684,2,Castle Rock Drive (933),a,Castle Rock Drive,67,5447782,328452933,Richmond Hill,37878
 43.8504077,-79.4452462,2,Carrville Road (000),a,Carrville Road,116,5447246,579526000,Richmond Hill,37878
 43.8504127,-79.4517354,2,Michael Drive (970),a,Michael Drive,13,5447783,328452970,Richmond Hill,37878
@@ -834,52 +556,38 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8505052,-79.4436643,2,Howick Lane (146),a,Howick Lane,19,18886216,397278146,Richmond Hill,37878
 43.8505139,-79.4443952,2,Howick Lane (159),a,Howick Lane,19,18886216,397278159,Richmond Hill,37878
 43.8505174,-79.4447354,2,Carrville Road (313),a,Carrville Road,116,5447246,328453313,Richmond Hill,37878
-43.8505227,-79.3741796,2,Norman Bethune Avenue (054),a,Norman Bethune Avenue,21,5447839,99668054,Richmond Hill,37878
 43.8505277,-79.445468,2,Carrville Road (847),a,Carrville Road,116,5447246,98534847,Richmond Hill,37878
 43.8505277,-79.445468,2,Carrville Road (888),a,Carrville Road,116,5447246,98534888,Richmond Hill,37878
 43.8505277,-79.445468,2,Avenue Road (035),a,Avenue Road,57,5447833,328454035,Richmond Hill,37878
 43.8505277,-79.445468,2,Avenue Road (036),a,Avenue Road,57,5447833,328454036,Richmond Hill,37878
-43.8505315,-79.3752801,2,Norman Bethune Avenue (043),a,Norman Bethune Avenue,21,5447839,99668043,Richmond Hill,37878
 43.8505386,-79.4443889,2,Howick Lane (160),a,Howick Lane,19,18886216,397278160,Richmond Hill,37878
-43.8505411,-79.3752081,2,Norman Bethune Avenue (042),a,Norman Bethune Avenue,21,5447839,99668042,Richmond Hill,37878
-43.8505544,-79.3751081,2,Norman Bethune Avenue (041),a,Norman Bethune Avenue,21,5447839,99668041,Richmond Hill,37878
 43.8505615,-79.4453037,2,Carrville Road (999),a,Carrville Road,116,5447246,579525999,Richmond Hill,37878
-43.8505893,-79.3748465,2,Norman Bethune Avenue (040),a,Norman Bethune Avenue,21,5447839,99668040,Richmond Hill,37878
-43.8505893,-79.3748465,2,Norman Bethune Avenue (053),a,Norman Bethune Avenue,21,5447839,99668053,Richmond Hill,37878
-43.8505908,-79.3774154,2,East Beaver Creek Road (914),a,East Beaver Creek Road,150,5447485,473374914,Richmond Hill,37878
 43.8505946,-79.4443759,2,Carrville Road (082),a,Carrville Road,116,5447246,397278082,Richmond Hill,37878
 43.8505946,-79.4443759,2,Howick Lane (161),a,Howick Lane,19,18886216,397278161,Richmond Hill,37878
 43.8506063,-79.4551867,2,Mayvern Crescent (989),a,Mayvern Crescent,29,5446775,94657989,Richmond Hill,37878
 43.8506063,-79.4551867,2,Castle Rock Drive (931),a,Castle Rock Drive,67,5447782,328452931,Richmond Hill,37878
 43.8506223,-79.4454932,2,Avenue Road (635),a,Avenue Road,57,5447833,579525635,Richmond Hill,37878
 43.8506232,-79.4437166,2,Howick Lane (145),a,Howick Lane,19,18886216,397278145,Richmond Hill,37878
-43.8506285,-79.3819804,2,Fulton Way (774),a,Fulton Way,37,5447157,98198774,Richmond Hill,37878
 43.8506636,-79.4550881,2,Mayvern Crescent (948),a,Mayvern Crescent,29,5446775,328448948,Richmond Hill,37878
 43.8506704,-79.4437495,2,Howick Lane (144),a,Howick Lane,19,18886216,397278144,Richmond Hill,37878
 43.8506789,-79.4593574,2,Bathurst Street (010),a,Bathurst Street,383,5446829,497565010,Richmond Hill,37878
 43.8506789,-79.4593574,2,Bathurst Street (535),a,Bathurst Street,383,5446829,630429535,Richmond Hill,37878
 43.8506857,-79.4550501,2,Mayvern Crescent (987),a,Mayvern Crescent,29,5446775,94657987,Richmond Hill,37878
 43.8506887,-79.4552841,2,Castle Rock Drive (930),a,Castle Rock Drive,67,5447782,328452930,Richmond Hill,37878
-43.850698,-79.3819859,2,Fulton Way (777),a,Fulton Way,37,5447157,98198777,Richmond Hill,37878
 43.8507186,-79.4437988,2,Carrville Road (083),a,Carrville Road,116,5447246,397278083,Richmond Hill,37878
 43.8507186,-79.4437988,2,Howick Lane (143),a,Howick Lane,19,18886216,397278143,Richmond Hill,37878
 43.8507312,-79.4444778,2,Carrville Road (836),a,Carrville Road,116,5447246,98534836,Richmond Hill,37878
 43.8507312,-79.4444778,2,Carrville Road (887),a,Carrville Road,116,5447246,98534887,Richmond Hill,37878
-43.8507457,-79.3819897,2,Fulton Way (779),a,Fulton Way,37,5447157,98198779,Richmond Hill,37878
 43.8507497,-79.4575954,2,Okanagan Drive (412),a,Okanagan Drive,18,5446778,94691412,Richmond Hill,37878
 43.850752,-79.4436433,2,Carrville Road (832),a,Carrville Road,116,5447246,98534832,Richmond Hill,37878
 43.850752,-79.4436433,2,Carrville Road (890),a,Carrville Road,116,5447246,98534890,Richmond Hill,37878
 43.850771,-79.4553815,2,Castle Rock Drive (929),a,Castle Rock Drive,67,5447782,328452929,Richmond Hill,37878
-43.8508088,-79.3820004,2,Fulton Way (781),a,Fulton Way,37,5447157,98198781,Richmond Hill,37878
 43.8508624,-79.4554787,2,Castle Rock Drive (928),a,Castle Rock Drive,67,5447782,328452928,Richmond Hill,37878
-43.8508718,-79.3819987,2,Fulton Way (782),a,Fulton Way,37,5447157,98198782,Richmond Hill,37878
 43.850892,-79.4436895,2,Carrville Road (826),a,Carrville Road,116,5447246,98534826,Richmond Hill,37878
 43.850892,-79.4436895,2,Carrville Road (835),a,Carrville Road,116,5447246,98534835,Richmond Hill,37878
 43.8509014,-79.4428745,2,Carrville Road (833),a,Carrville Road,116,5447246,98534833,Richmond Hill,37878
 43.8509078,-79.4535117,2,Sanderson Crescent (934),a,Sanderson Crescent,51,5446871,96021934,Richmond Hill,37878
 43.8509143,-79.4533249,2,Sanderson Crescent (935),a,Sanderson Crescent,51,5446871,96021935,Richmond Hill,37878
-43.850915,-79.3774809,2,East Beaver Creek Road (102),a,East Beaver Creek Road,150,5447485,481627102,Richmond Hill,37878
-43.8509165,-79.3819726,2,Fulton Way (783),a,Fulton Way,37,5447157,98198783,Richmond Hill,37878
 43.850919,-79.4536732,2,Sanderson Crescent (933),a,Sanderson Crescent,51,5446871,96021933,Richmond Hill,37878
 43.8509296,-79.4531255,2,Sanderson Crescent (936),a,Sanderson Crescent,51,5446871,96021936,Richmond Hill,37878
 43.850946,-79.456335,2,141 Castle Rock Drive (475),a,141 Castle Rock Drive,16,25180125,630428475,Richmond Hill,37878
@@ -887,18 +595,15 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8509536,-79.4555634,2,Castle Rock Drive (927),a,Castle Rock Drive,67,5447782,328452927,Richmond Hill,37878
 43.8509544,-79.4529631,2,Sanderson Crescent (937),a,Sanderson Crescent,51,5446871,96021937,Richmond Hill,37878
 43.850957,-79.4538215,2,Sanderson Crescent (932),a,Sanderson Crescent,51,5446871,96021932,Richmond Hill,37878
-43.850959,-79.3839733,2,Leslie Street (933),a,Leslie Street,582,5446825,328451933,Richmond Hill,37878
 43.8509653,-79.456434,2,141 Castle Rock Drive (476),a,141 Castle Rock Drive,16,25180125,630428476,Richmond Hill,37878
 43.8509744,-79.4594205,2,Bathurst Street (008),a,Bathurst Street,383,5446829,497565008,Richmond Hill,37878
 43.8509744,-79.4594205,2,Bathurst Street (009),a,Bathurst Street,383,5446829,497565009,Richmond Hill,37878
-43.8509875,-79.3819298,2,Fulton Way (785),a,Fulton Way,37,5447157,98198785,Richmond Hill,37878
 43.8509884,-79.4528129,2,Sanderson Crescent (938),a,Sanderson Crescent,51,5446871,96021938,Richmond Hill,37878
 43.8509949,-79.4539574,2,Sanderson Crescent (931),a,Sanderson Crescent,51,5446871,96021931,Richmond Hill,37878
 43.8510025,-79.4565201,2,141 Castle Rock Drive (477),a,141 Castle Rock Drive,16,25180125,630428477,Richmond Hill,37878
 43.8510058,-79.456097,2,141 Castle Rock Drive (473),a,141 Castle Rock Drive,16,25180125,630428473,Richmond Hill,37878
 43.8510059,-79.4589578,2,Penticton Court (793),a,Penticton Court,25,5446780,354033793,Richmond Hill,37878
 43.8510077,-79.4590034,2,Penticton Court (792),a,Penticton Court,25,5446780,354033792,Richmond Hill,37878
-43.8510146,-79.3819078,2,Fulton Way (787),a,Fulton Way,37,5447157,98198787,Richmond Hill,37878
 43.8510147,-79.4589138,2,Penticton Court (794),a,Penticton Court,25,5446780,354033794,Richmond Hill,37878
 43.85102,-79.4590458,2,Penticton Court (791),a,Penticton Court,25,5446780,354033791,Richmond Hill,37878
 43.8510264,-79.4556237,2,Castle Rock Drive (926),a,Castle Rock Drive,67,5447782,328452926,Richmond Hill,37878
@@ -908,7 +613,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8510414,-79.4590805,2,Penticton Court (022),a,Penticton Court,25,5446780,579527022,Richmond Hill,37878
 43.8510415,-79.442942,2,Carrville Road (825),a,Carrville Road,116,5447246,98534825,Richmond Hill,37878
 43.8510492,-79.4526496,2,Sanderson Crescent (939),a,Sanderson Crescent,51,5446871,96021939,Richmond Hill,37878
-43.8510501,-79.3818695,2,Fulton Way (789),a,Fulton Way,37,5447157,98198789,Richmond Hill,37878
 43.8510596,-79.4588485,2,Penticton Court (796),a,Penticton Court,25,5446780,354033796,Richmond Hill,37878
 43.8510664,-79.4565807,2,141 Castle Rock Drive (478),a,141 Castle Rock Drive,16,25180125,630428478,Richmond Hill,37878
 43.8510698,-79.4591038,2,Penticton Court (733),a,Penticton Court,25,5446780,473374733,Richmond Hill,37878
@@ -916,27 +620,20 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8510854,-79.4456793,2,Avenue Road (033),a,Avenue Road,57,5447833,328454033,Richmond Hill,37878
 43.8510854,-79.4456793,2,Avenue Road (175),a,Avenue Road,57,5447833,328454175,Richmond Hill,37878
 43.8510901,-79.4556718,2,Castle Rock Drive (925),a,Castle Rock Drive,67,5447782,328452925,Richmond Hill,37878
-43.8510902,-79.3775171,2,East Beaver Creek Road (326),a,East Beaver Creek Road,150,5447485,630429326,Richmond Hill,37878
 43.8510904,-79.4508589,2,Hume Gate (511),a,Hume Gate,3,5447495,99058511,Richmond Hill,37878
 43.8510904,-79.4508589,2,Castle Rock Drive (934),a,Castle Rock Drive,67,5447782,99592934,Richmond Hill,37878
 43.8510909,-79.4588342,2,Penticton Court (254),a,Penticton Court,25,5446780,94716254,Richmond Hill,37878
 43.8510909,-79.4588342,2,Penticton Court (021),a,Penticton Court,25,5446780,579527021,Richmond Hill,37878
 43.851094,-79.4559579,2,141 Castle Rock Drive (472),a,141 Castle Rock Drive,16,25180125,630428472,Richmond Hill,37878
-43.8510944,-79.3818185,2,Fulton Way (791),a,Fulton Way,37,5447157,98198791,Richmond Hill,37878
 43.8510971,-79.4541911,2,Sanderson Crescent (929),a,Sanderson Crescent,51,5446871,96021929,Richmond Hill,37878
 43.851102,-79.4591133,2,Penticton Court (732),a,Penticton Court,25,5446780,473374732,Richmond Hill,37878
 43.8511192,-79.4524985,2,Sanderson Crescent (940),a,Sanderson Crescent,51,5446871,96021940,Richmond Hill,37878
-43.8511209,-79.3817805,2,Fulton Way (793),a,Fulton Way,37,5447157,98198793,Richmond Hill,37878
 43.8511248,-79.4588348,2,Penticton Court (728),a,Penticton Court,25,5446780,473374728,Richmond Hill,37878
 43.8511278,-79.4558255,2,141 Castle Rock Drive (471),a,141 Castle Rock Drive,16,25180125,630428471,Richmond Hill,37878
-43.8511345,-79.3840196,2,Leslie Street (394),a,Leslie Street,582,5446825,95412394,Richmond Hill,37878
-43.8511345,-79.3840196,2,Leslie Street (694),a,Leslie Street,582,5446825,95412694,Richmond Hill,37878
-43.8511345,-79.3840196,2,Leslie Street (831),a,Leslie Street,582,5446825,95412831,Richmond Hill,37878
 43.8511346,-79.4542523,2,Mayvern Crescent (984),a,Mayvern Crescent,29,5446775,94657984,Richmond Hill,37878
 43.8511346,-79.4542523,2,Sanderson Crescent (928),a,Sanderson Crescent,51,5446871,96021928,Richmond Hill,37878
 43.8511347,-79.4591079,2,Penticton Court (731),a,Penticton Court,25,5446780,473374731,Richmond Hill,37878
 43.8511413,-79.4557847,2,141 Castle Rock Drive (470),a,141 Castle Rock Drive,16,25180125,630428470,Richmond Hill,37878
-43.851156,-79.3817173,2,Fulton Way (796),a,Fulton Way,37,5447157,98198796,Richmond Hill,37878
 43.8511565,-79.4509497,2,Hume Gate (014),a,Hume Gate,3,5447495,328452014,Richmond Hill,37878
 43.8511566,-79.4588509,2,Penticton Court (729),a,Penticton Court,25,5446780,473374729,Richmond Hill,37878
 43.8511586,-79.4578107,2,Penticton Court (253),a,Penticton Court,25,5446780,94716253,Richmond Hill,37878
@@ -948,27 +645,18 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8511705,-79.4577,2,Penticton Court (961),a,Penticton Court,25,5446780,328448961,Richmond Hill,37878
 43.8511773,-79.4576361,2,Okanagan Drive (413),a,Okanagan Drive,18,5446778,94691413,Richmond Hill,37878
 43.8511773,-79.4576361,2,Penticton Court (252),a,Penticton Court,25,5446780,94716252,Richmond Hill,37878
-43.8511825,-79.3816793,2,Fulton Way (798),a,Fulton Way,37,5447157,98198798,Richmond Hill,37878
 43.8511828,-79.4588806,2,Penticton Court (797),a,Penticton Court,25,5446780,354033797,Richmond Hill,37878
 43.8511886,-79.4590552,2,Penticton Court (801),a,Penticton Court,25,5446780,354033801,Richmond Hill,37878
 43.8511987,-79.4523845,2,Sanderson Crescent (941),a,Sanderson Crescent,51,5446871,96021941,Richmond Hill,37878
-43.8511999,-79.3816415,2,Fulton Way (800),a,Fulton Way,37,5447157,98198800,Richmond Hill,37878
 43.8512005,-79.4589206,2,Penticton Court (798),a,Penticton Court,25,5446780,354033798,Richmond Hill,37878
 43.8512036,-79.4590131,2,Penticton Court (800),a,Penticton Court,25,5446780,354033800,Richmond Hill,37878
 43.8512077,-79.4589665,2,Penticton Court (799),a,Penticton Court,25,5446780,354033799,Richmond Hill,37878
-43.8512084,-79.3816039,2,Fulton Way (802),a,Fulton Way,37,5447157,98198802,Richmond Hill,37878
-43.8512165,-79.3815415,2,Fulton Way (804),a,Fulton Way,37,5447157,98198804,Richmond Hill,37878
-43.8512335,-79.3814664,2,Fulton Way (806),a,Fulton Way,37,5447157,98198806,Richmond Hill,37878
 43.8512434,-79.4594779,2,Bathurst Street (008),a,Bathurst Street,383,5446829,328454008,Richmond Hill,37878
 43.8512434,-79.4594779,2,Bathurst Street (664),a,Bathurst Street,383,5446829,579525664,Richmond Hill,37878
 43.8512434,-79.4594779,2,Bathurst Street (486),a,Bathurst Street,383,5446829,630428486,Richmond Hill,37878
 43.8512527,-79.4412089,2,Carrville Road (834),a,Carrville Road,116,5447246,98534834,Richmond Hill,37878
 43.8512527,-79.4412089,2,Carrville Road (880),a,Carrville Road,116,5447246,98534880,Richmond Hill,37878
-43.8512562,-79.3841525,2,Leslie Street (830),a,Leslie Street,582,5446825,95412830,Richmond Hill,37878
-43.8512673,-79.3813162,2,Fulton Way (808),a,Fulton Way,37,5447157,98198808,Richmond Hill,37878
 43.8512692,-79.4522707,2,Sanderson Crescent (942),a,Sanderson Crescent,51,5446871,96021942,Richmond Hill,37878
-43.8512694,-79.3840035,2,Leslie Street (695),a,Leslie Street,582,5446825,95412695,Richmond Hill,37878
-43.8512889,-79.3812203,2,Fulton Way (810),a,Fulton Way,37,5447157,98198810,Richmond Hill,37878
 43.8513376,-79.4486857,2,Kitsilano Crescent (046),a,Kitsilano Crescent,22,5447391,98852046,Richmond Hill,37878
 43.85134,-79.4521817,2,Sanderson Crescent (943),a,Sanderson Crescent,51,5446871,96021943,Richmond Hill,37878
 43.8513457,-79.4486233,2,Kitsilano Crescent (047),a,Kitsilano Crescent,22,5447391,98852047,Richmond Hill,37878
@@ -978,12 +666,9 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8513546,-79.4594303,2,Bathurst Street (009),a,Bathurst Street,383,5446829,328454009,Richmond Hill,37878
 43.8513796,-79.4484607,2,Kitsilano Crescent (048),a,Kitsilano Crescent,22,5447391,98852048,Richmond Hill,37878
 43.8513941,-79.4488709,2,Kitsilano Crescent (043),a,Kitsilano Crescent,22,5447391,98852043,Richmond Hill,37878
-43.8514253,-79.3806147,2,Fulton Way (706),a,Fulton Way,37,5447157,509626706,Richmond Hill,37878
 43.8514255,-79.4558374,2,Castle Rock Drive (923),a,Castle Rock Drive,67,5447782,328452923,Richmond Hill,37878
-43.8514361,-79.3805668,2,Fulton Way (127),a,Fulton Way,37,5447157,497565127,Richmond Hill,37878
 43.8514371,-79.4520424,2,Sanderson Crescent (944),a,Sanderson Crescent,51,5446871,96021944,Richmond Hill,37878
 43.8514485,-79.4488943,2,Kitsilano Crescent (042),a,Kitsilano Crescent,22,5447391,98852042,Richmond Hill,37878
-43.8514725,-79.380405,2,Fulton Way (882),a,Fulton Way,37,5447157,328449882,Richmond Hill,37878
 43.8514829,-79.4479787,2,Kitsilano Crescent (049),a,Kitsilano Crescent,22,5447391,98852049,Richmond Hill,37878
 43.8514888,-79.443673,2,Lillooet Crescent (456),a,Lillooet Crescent,28,5446771,630428456,Richmond Hill,37878
 43.8514919,-79.4436361,2,Lillooet Crescent (406),a,Lillooet Crescent,28,5446771,94612406,Richmond Hill,37878
@@ -995,9 +680,7 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8515084,-79.4399764,2,Carrville Road (882),a,Carrville Road,116,5447246,98534882,Richmond Hill,37878
 43.8515168,-79.4519408,2,Sanderson Crescent (945),a,Sanderson Crescent,51,5446871,96021945,Richmond Hill,37878
 43.8515235,-79.4437641,2,Lillooet Crescent (931),a,Lillooet Crescent,28,5446771,328448931,Richmond Hill,37878
-43.8515249,-79.3801725,2,Fulton Way (705),a,Fulton Way,37,5447157,509626705,Richmond Hill,37878
 43.8515301,-79.4435322,2,Lillooet Crescent (458),a,Lillooet Crescent,28,5446771,630428458,Richmond Hill,37878
-43.8515413,-79.3842187,2,Leslie Street (363),a,Leslie Street,582,5446825,328453363,Richmond Hill,37878
 43.851543,-79.4434833,2,Lillooet Crescent (459),a,Lillooet Crescent,28,5446771,630428459,Richmond Hill,37878
 43.8515442,-79.4437894,2,Lillooet Crescent (453),a,Lillooet Crescent,28,5446771,630428453,Richmond Hill,37878
 43.8515449,-79.4566803,2,141 Castle Rock Drive (480),a,141 Castle Rock Drive,16,25180125,630428480,Richmond Hill,37878
@@ -1008,17 +691,13 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8516053,-79.4518265,2,Sanderson Crescent (946),a,Sanderson Crescent,51,5446871,96021946,Richmond Hill,37878
 43.8516061,-79.4558825,2,Castle Rock Drive (922),a,Castle Rock Drive,67,5447782,328452922,Richmond Hill,37878
 43.8516194,-79.4438076,2,Lillooet Crescent (450),a,Lillooet Crescent,28,5446771,630428450,Richmond Hill,37878
-43.8516201,-79.3797499,2,Fulton Way (707),a,Fulton Way,37,5447157,509626707,Richmond Hill,37878
 43.8516205,-79.4489645,2,Kitsilano Crescent (041),a,Kitsilano Crescent,22,5447391,98852041,Richmond Hill,37878
 43.8516437,-79.4438146,2,Lillooet Crescent (449),a,Lillooet Crescent,28,5446771,630428449,Richmond Hill,37878
 43.8516439,-79.4400202,2,Plaisance Road (657),a,Plaisance Road,7,5446772,94618657,Richmond Hill,37878
 43.8516439,-79.4400202,2,Carrville Road (824),a,Carrville Road,116,5447246,98534824,Richmond Hill,37878
 43.8516505,-79.447197,2,Kitsilano Crescent (050),a,Kitsilano Crescent,22,5447391,98852050,Richmond Hill,37878
-43.8516532,-79.3796029,2,Fulton Way (708),a,Fulton Way,37,5447157,509626708,Richmond Hill,37878
 43.851665,-79.4438228,2,Lillooet Crescent (448),a,Lillooet Crescent,28,5446771,630428448,Richmond Hill,37878
 43.8516688,-79.4594999,2,Bathurst Street (010),a,Bathurst Street,383,5446829,328454010,Richmond Hill,37878
-43.8516701,-79.384106,2,Leslie Street (696),a,Leslie Street,582,5446825,95412696,Richmond Hill,37878
-43.8516701,-79.384106,2,Leslie Street (826),a,Leslie Street,582,5446825,95412826,Richmond Hill,37878
 43.8516758,-79.4470719,2,Kitsilano Crescent (051),a,Kitsilano Crescent,22,5447391,98852051,Richmond Hill,37878
 43.8516866,-79.4458422,2,Avenue Road (173),a,Avenue Road,57,5447833,328454173,Richmond Hill,37878
 43.8516934,-79.4516874,2,Sanderson Crescent (947),a,Sanderson Crescent,51,5446871,96021947,Richmond Hill,37878
@@ -1042,27 +721,17 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8517964,-79.4326116,2,Leatherwood Lane (694),a,Leatherwood Lane,5,25180050,630426694,Richmond Hill,37878
 43.8517998,-79.4515602,2,Sanderson Crescent (950),a,Sanderson Crescent,51,5446871,96021950,Richmond Hill,37878
 43.8518008,-79.4469941,2,Kitsilano Crescent (053),a,Kitsilano Crescent,22,5447391,98852053,Richmond Hill,37878
-43.8518076,-79.3776612,2,East Beaver Creek Road (324),a,East Beaver Creek Road,150,5447485,630429324,Richmond Hill,37878
-43.8518076,-79.3776612,2,East Beaver Creek Road (327),a,East Beaver Creek Road,150,5447485,630429327,Richmond Hill,37878
-43.8518093,-79.3789101,2,Fulton Way (884),a,Fulton Way,37,5447157,328449884,Richmond Hill,37878
 43.8518128,-79.4498678,2,Castle Rock Drive (944),a,Castle Rock Drive,67,5447782,99592944,Richmond Hill,37878
 43.8518202,-79.432502,2,Leatherwood Lane (695),a,Leatherwood Lane,5,25180050,630426695,Richmond Hill,37878
 43.8518393,-79.4590208,2,Shaw Boulevard (972),a,Shaw Boulevard,10,5447784,328452972,Richmond Hill,37878
 43.8518393,-79.4590208,2,Shaw Boulevard (422),a,Shaw Boulevard,10,5447784,328454422,Richmond Hill,37878
-43.8518529,-79.3787166,2,Fulton Way (331),a,Fulton Way,37,5447157,630429331,Richmond Hill,37878
 43.851855,-79.4470051,2,Kitsilano Crescent (054),a,Kitsilano Crescent,22,5447391,98852054,Richmond Hill,37878
 43.8518621,-79.4515088,2,Sanderson Crescent (951),a,Sanderson Crescent,51,5446871,96021951,Richmond Hill,37878
-43.8518656,-79.3786601,2,Fulton Way (986),a,Fulton Way,37,5447157,500828986,Richmond Hill,37878
-43.8518686,-79.3920313,2,West Wilmot Street (094),a,West Wilmot Street,45,5447694,99425094,Richmond Hill,37878
 43.8518712,-79.4576066,2,Okanagan Drive (510),a,Okanagan Drive,18,5446778,484071510,Richmond Hill,37878
 43.851889,-79.4576058,2,Okanagan Drive (468),a,Okanagan Drive,18,5446778,630428468,Richmond Hill,37878
-43.8518899,-79.3842995,2,Leslie Street (671),a,Leslie Street,582,5446825,95412671,Richmond Hill,37878
-43.8518899,-79.3842995,2,Leslie Street (829),a,Leslie Street,582,5446825,95412829,Richmond Hill,37878
 43.8518901,-79.4595538,2,Bathurst Street (656),a,Bathurst Street,383,5446829,579525656,Richmond Hill,37878
 43.8518921,-79.4497413,2,Castle Rock Drive (945),a,Castle Rock Drive,67,5447782,99592945,Richmond Hill,37878
-43.8518988,-79.3918466,2,West Wilmot Street (095),a,West Wilmot Street,45,5447694,99425095,Richmond Hill,37878
 43.8519094,-79.4416593,2,Lillooet Crescent (635),a,Lillooet Crescent,28,5446771,579526635,Richmond Hill,37878
-43.8519196,-79.3917532,2,West Wilmot Street (632),a,West Wilmot Street,45,5447694,630426632,Richmond Hill,37878
 43.8519207,-79.4414999,2,Lillooet Crescent (636),a,Lillooet Crescent,28,5446771,579526636,Richmond Hill,37878
 43.8519232,-79.4328568,2,Yonge Street (742),a,Yonge Street,892,5446601,431988742,Richmond Hill,37878
 43.8519244,-79.4514574,2,Sanderson Crescent (952),a,Sanderson Crescent,51,5446871,96021952,Richmond Hill,37878
@@ -1076,37 +745,27 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8519843,-79.4383736,2,Carrville Road (823),a,Carrville Road,116,5447246,98534823,Richmond Hill,37878
 43.8519859,-79.456775,2,141 Castle Rock Drive (483),a,141 Castle Rock Drive,16,25180125,630428483,Richmond Hill,37878
 43.8519875,-79.4413533,2,Lillooet Crescent (638),a,Lillooet Crescent,28,5446771,579526638,Richmond Hill,37878
-43.8519895,-79.3914388,2,West Wilmot Street (096),a,West Wilmot Street,45,5447694,99425096,Richmond Hill,37878
 43.851992,-79.4491415,2,Kitsilano Crescent (040),a,Kitsilano Crescent,22,5447391,98852040,Richmond Hill,37878
 43.8520016,-79.4576011,2,Stephen Street (128),a,Stephen Street,29,5446773,94634128,Richmond Hill,37878
 43.8520016,-79.4576011,2,Okanagan Drive (414),a,Okanagan Drive,18,5446778,94691414,Richmond Hill,37878
 43.8520016,-79.4576011,2,Shaw Boulevard (746),a,Shaw Boulevard,10,5447784,99595746,Richmond Hill,37878
 43.8520016,-79.4576011,2,Shaw Boulevard (128),a,Shaw Boulevard,10,5447784,579527128,Richmond Hill,37878
 43.8520042,-79.4457994,2,Avenue Road (172),a,Avenue Road,57,5447833,328454172,Richmond Hill,37878
-43.8520042,-79.3913778,2,West Wilmot Street (633),a,West Wilmot Street,45,5447694,630426633,Richmond Hill,37878
 43.8520048,-79.4317397,2,Leatherwood Lane (696),a,Leatherwood Lane,5,25180050,630426696,Richmond Hill,37878
 43.8520062,-79.4547459,2,Mica Court (622),a,Mica Court,4,5446777,94681622,Richmond Hill,37878
 43.8520148,-79.4494893,2,Castle Rock Drive (947),a,Castle Rock Drive,67,5447782,99592947,Richmond Hill,37878
-43.8520206,-79.391299,2,West Wilmot Street (097),a,West Wilmot Street,45,5447694,99425097,Richmond Hill,37878
 43.8520225,-79.4413377,2,Lillooet Crescent (414),a,Lillooet Crescent,28,5446771,94612414,Richmond Hill,37878
 43.8520285,-79.4328907,2,Yonge Street (210),a,Yonge Street,892,5446601,392305210,Richmond Hill,37878
-43.8520321,-79.3912501,2,West Wilmot Street (098),a,West Wilmot Street,45,5447694,99425098,Richmond Hill,37878
 43.8520328,-79.4491662,2,Kitsilano Crescent (929),a,Kitsilano Crescent,22,5447391,328450929,Richmond Hill,37878
-43.8520381,-79.3778943,2,Fulton Way (812),a,Fulton Way,37,5447157,98198812,Richmond Hill,37878
 43.8520496,-79.4494013,2,Castle Rock Drive (948),a,Castle Rock Drive,67,5447782,99592948,Richmond Hill,37878
 43.8520502,-79.4491767,2,Kitsilano Crescent (928),a,Kitsilano Crescent,22,5447391,328450928,Richmond Hill,37878
-43.8520515,-79.3778371,2,Fulton Way (885),a,Fulton Way,37,5447157,328449885,Richmond Hill,37878
 43.8520676,-79.4513915,2,Sanderson Crescent (954),a,Sanderson Crescent,51,5446871,96021954,Richmond Hill,37878
 43.85207,-79.4372152,2,Carrville Road (878),a,Carrville Road,116,5447246,98534878,Richmond Hill,37878
 43.8520736,-79.4413394,2,Lillooet Crescent (639),a,Lillooet Crescent,28,5446771,579526639,Richmond Hill,37878
-43.8520798,-79.3777162,2,Fulton Way (814),a,Fulton Way,37,5447157,98198814,Richmond Hill,37878
-43.8520798,-79.3777162,2,East Beaver Creek Road (155),a,East Beaver Creek Road,150,5447485,99042155,Richmond Hill,37878
-43.8520798,-79.3777162,2,East Beaver Creek Road (325),a,East Beaver Creek Road,150,5447485,630429325,Richmond Hill,37878
 43.8520844,-79.4493133,2,Castle Rock Drive (949),a,Castle Rock Drive,67,5447782,99592949,Richmond Hill,37878
 43.8520959,-79.4568154,2,Shaw Boulevard (742),a,Shaw Boulevard,10,5447784,99595742,Richmond Hill,37878
 43.8520959,-79.4568154,2,Shaw Boulevard (751),a,Shaw Boulevard,10,5447784,99595751,Richmond Hill,37878
 43.8520959,-79.4568154,2,141 Castle Rock Drive (484),a,141 Castle Rock Drive,16,25180125,630428484,Richmond Hill,37878
-43.852096,-79.3909782,2,West Wilmot Street (905),a,West Wilmot Street,45,5447694,334956905,Richmond Hill,37878
 43.8520978,-79.4576106,2,Stephen Street (509),a,Stephen Street,29,5446773,484071509,Richmond Hill,37878
 43.8521018,-79.4559906,2,Castle Rock Drive (443),a,Castle Rock Drive,67,5447782,630428443,Richmond Hill,37878
 43.8521043,-79.4378447,2,Carrville Road (822),a,Carrville Road,116,5447246,98534822,Richmond Hill,37878
@@ -1143,8 +802,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8522688,-79.4597044,2,Bathurst Street (016),a,Bathurst Street,383,5446829,328454016,Richmond Hill,37878
 43.8522688,-79.4597044,2,Bathurst Street (662),a,Bathurst Street,383,5446829,579525662,Richmond Hill,37878
 43.8522688,-79.4597044,2,Bathurst Street (485),a,Bathurst Street,383,5446829,630428485,Richmond Hill,37878
-43.8522713,-79.3928914,2,West Beaver Creek Road (456),a,West Beaver Creek Road,133,5447473,530161456,Richmond Hill,37878
-43.8522917,-79.390146,2,West Wilmot Street (906),a,West Wilmot Street,45,5447694,334956906,Richmond Hill,37878
 43.852296,-79.4440661,2,Springhead Gardens (252),a,Springhead Gardens,35,5446712,328453252,Richmond Hill,37878
 43.852296,-79.4440661,2,Lillooet Crescent (400),a,Lillooet Crescent,28,5446771,94612400,Richmond Hill,37878
 43.8522974,-79.4448922,2,Springhead Gardens (154),a,Springhead Gardens,35,5446712,579527154,Richmond Hill,37878
@@ -1153,13 +810,11 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8523062,-79.4525179,2,Mayvern Crescent (815),a,Mayvern Crescent,29,5446775,579526815,Richmond Hill,37878
 43.8523114,-79.4482282,2,Castle Rock Drive (959),a,Castle Rock Drive,67,5447782,328452959,Richmond Hill,37878
 43.8523123,-79.4402506,2,Plaisance Road (659),a,Plaisance Road,7,5446772,94618659,Richmond Hill,37878
-43.8523251,-79.3900189,2,West Wilmot Street (099),a,West Wilmot Street,45,5447694,99425099,Richmond Hill,37878
 43.8523374,-79.448112,2,Castle Rock Drive (960),a,Castle Rock Drive,67,5447782,328452960,Richmond Hill,37878
 43.8523473,-79.4327103,2,Yonge Street (293),a,Yonge Street,892,5446601,520310293,Richmond Hill,37878
 43.8523546,-79.4550424,2,Mica Court (488),a,Mica Court,4,5446777,630428488,Richmond Hill,37878
 43.8523665,-79.4576769,2,Stephen Street (191),a,Stephen Street,29,5446773,579527191,Richmond Hill,37878
 43.8523729,-79.4513339,2,Sanderson Crescent (958),a,Sanderson Crescent,51,5446871,96021958,Richmond Hill,37878
-43.852373,-79.389791,2,West Wilmot Street (819),a,West Wilmot Street,45,5447694,667086819,Richmond Hill,37878
 43.8523786,-79.4550617,2,Mica Court (487),a,Mica Court,4,5446777,630428487,Richmond Hill,37878
 43.8523887,-79.4456478,2,Avenue Road (171),a,Avenue Road,57,5447833,328454171,Richmond Hill,37878
 43.8524079,-79.4454598,2,Springhead Gardens (249),a,Springhead Gardens,35,5446712,328453249,Richmond Hill,37878
@@ -1172,133 +827,71 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8524456,-79.4456254,2,Castle Rock Drive (968),a,Castle Rock Drive,67,5447782,328452968,Richmond Hill,37878
 43.8524456,-79.4456254,2,Avenue Road (014),a,Avenue Road,57,5447833,473375014,Richmond Hill,37878
 43.8524456,-79.4456254,2,Avenue Road (022),a,Avenue Road,57,5447833,473375022,Richmond Hill,37878
-43.8524518,-79.386124,2,West Wilmot Street (087),a,West Wilmot Street,45,5447694,99425087,Richmond Hill,37878
-43.8524654,-79.3858126,2,West Wilmot Street (088),a,West Wilmot Street,45,5447694,99425088,Richmond Hill,37878
 43.8524676,-79.4457077,2,Castle Rock Drive (967),a,Castle Rock Drive,67,5447782,328452967,Richmond Hill,37878
-43.8524684,-79.3857766,2,West Wilmot Street (506),a,West Wilmot Street,45,5447694,328452506,Richmond Hill,37878
 43.8524721,-79.4513437,2,Sanderson Crescent (959),a,Sanderson Crescent,51,5446871,96021959,Richmond Hill,37878
 43.8524735,-79.4457367,2,Castle Rock Drive (444),a,Castle Rock Drive,67,5447782,630428444,Richmond Hill,37878
-43.8524748,-79.385701,2,West Wilmot Street (508),a,West Wilmot Street,45,5447694,328452508,Richmond Hill,37878
-43.8524761,-79.3865713,2,West Wilmot Street (086),a,West Wilmot Street,45,5447694,99425086,Richmond Hill,37878
 43.8524825,-79.4353246,2,Carrville Road (860),a,Carrville Road,116,5447246,98534860,Richmond Hill,37878
 43.8524825,-79.4353246,2,Carrville Road (861),a,Carrville Road,116,5447246,98534861,Richmond Hill,37878
-43.8524885,-79.3855382,2,West Wilmot Street (089),a,West Wilmot Street,45,5447694,99425089,Richmond Hill,37878
-43.8525013,-79.3868615,2,West Wilmot Street (502),a,West Wilmot Street,45,5447694,328452502,Richmond Hill,37878
-43.8525084,-79.3869436,2,West Wilmot Street (085),a,West Wilmot Street,45,5447694,99425085,Richmond Hill,37878
 43.8525108,-79.4455532,2,Avenue Road (023),a,Avenue Road,57,5447833,473375023,Richmond Hill,37878
 43.8525224,-79.4327668,2,Yonge Street (208),a,Yonge Street,892,5446601,392305208,Richmond Hill,37878
 43.8525249,-79.4472739,2,Kitsilano Crescent (056),a,Kitsilano Crescent,22,5447391,98852056,Richmond Hill,37878
 43.8525249,-79.4472739,2,Castle Rock Drive (961),a,Castle Rock Drive,67,5447782,328452961,Richmond Hill,37878
 43.8525296,-79.4547113,2,Crimson Court (550),a,Crimson Court,7,5446776,94671550,Richmond Hill,37878
-43.8525326,-79.3891217,2,West Wilmot Street (101),a,West Wilmot Street,45,5447694,99425101,Richmond Hill,37878
 43.8525346,-79.4460045,2,Castle Rock Drive (966),a,Castle Rock Drive,67,5447782,328452966,Richmond Hill,37878
-43.8525388,-79.3890953,2,West Wilmot Street (102),a,West Wilmot Street,45,5447694,99425102,Richmond Hill,37878
-43.852539,-79.385288,2,West Wilmot Street (090),a,West Wilmot Street,45,5447694,99425090,Richmond Hill,37878
-43.8525391,-79.3872041,2,Kinnear Court (796),a,Kinnear Court,17,5447285,98628796,Richmond Hill,37878
-43.8525391,-79.3872041,2,West Wilmot Street (084),a,West Wilmot Street,45,5447694,99425084,Richmond Hill,37878
-43.8525391,-79.3872041,2,West Wilmot Street (113),a,West Wilmot Street,45,5447694,99425113,Richmond Hill,37878
 43.8525409,-79.4471241,2,Castle Rock Drive (962),a,Castle Rock Drive,67,5447782,328452962,Richmond Hill,37878
-43.8525424,-79.3890743,2,West Wilmot Street (274),a,West Wilmot Street,45,5447694,504606274,Richmond Hill,37878
 43.8525444,-79.4513667,2,Sanderson Crescent (960),a,Sanderson Crescent,51,5446871,96021960,Richmond Hill,37878
-43.8525521,-79.3890187,2,West Wilmot Street (103),a,West Wilmot Street,45,5447694,99425103,Richmond Hill,37878
 43.8525549,-79.4349952,2,Carrville Road (806),a,Carrville Road,116,5447246,98534806,Richmond Hill,37878
 43.8525549,-79.4349952,2,Carrville Road (863),a,Carrville Road,116,5447246,98534863,Richmond Hill,37878
-43.852558,-79.3852038,2,West Wilmot Street (509),a,West Wilmot Street,45,5447694,328452509,Richmond Hill,37878
-43.8525597,-79.3844771,2,Leslie Street (670),a,Leslie Street,582,5446825,95412670,Richmond Hill,37878
 43.852575,-79.446327,2,Castle Rock Drive (965),a,Castle Rock Drive,67,5447782,328452965,Richmond Hill,37878
 43.852577,-79.4468902,2,Castle Rock Drive (963),a,Castle Rock Drive,67,5447782,328452963,Richmond Hill,37878
-43.852584,-79.3843228,2,Leslie Street (827),a,Leslie Street,582,5446825,95412827,Richmond Hill,37878
-43.8525887,-79.3888078,2,West Wilmot Street (105),a,West Wilmot Street,45,5447694,99425105,Richmond Hill,37878
-43.8525942,-79.3849135,2,West Wilmot Street (023),a,West Wilmot Street,45,5447694,435757023,Richmond Hill,37878
 43.8525968,-79.4466001,2,Castle Rock Drive (964),a,Castle Rock Drive,67,5447782,328452964,Richmond Hill,37878
 43.852599,-79.4353819,2,Carrville Road (821),a,Carrville Road,116,5447246,98534821,Richmond Hill,37878
-43.8526026,-79.3850613,2,West Wilmot Street (083),a,West Wilmot Street,45,5447694,99425083,Richmond Hill,37878
-43.8526026,-79.3850613,2,West Wilmot Street (091),a,West Wilmot Street,45,5447694,99425091,Richmond Hill,37878
-43.8526026,-79.3850613,2,West Wilmot Street (115),a,West Wilmot Street,45,5447694,99425115,Richmond Hill,37878
-43.8526031,-79.3879116,2,West Wilmot Street (111),a,West Wilmot Street,45,5447694,99425111,Richmond Hill,37878
 43.8526093,-79.4577404,2,Stephen Street (190),a,Stephen Street,29,5446773,579527190,Richmond Hill,37878
-43.8526134,-79.3880584,2,West Wilmot Street (110),a,West Wilmot Street,45,5447694,99425110,Richmond Hill,37878
-43.8526172,-79.3881123,2,West Wilmot Street (273),a,West Wilmot Street,45,5447694,504606273,Richmond Hill,37878
-43.8526209,-79.3885332,2,West Wilmot Street (106),a,West Wilmot Street,45,5447694,99425106,Richmond Hill,37878
-43.8526248,-79.3882906,2,West Wilmot Street (107),a,West Wilmot Street,45,5447694,99425107,Richmond Hill,37878
-43.8526257,-79.3882344,2,West Wilmot Street (108),a,West Wilmot Street,45,5447694,99425108,Richmond Hill,37878
 43.8526272,-79.4346179,2,Carrville Road (807),a,Carrville Road,116,5447246,98534807,Richmond Hill,37878
 43.8526348,-79.4513893,2,Sanderson Crescent (961),a,Sanderson Crescent,51,5446871,96021961,Richmond Hill,37878
-43.8526388,-79.3846621,2,West Wilmot Street (547),a,West Wilmot Street,45,5447694,630428547,Richmond Hill,37878
 43.8526483,-79.4541018,2,Crimson Court (552),a,Crimson Court,7,5446776,94671552,Richmond Hill,37878
 43.8526512,-79.453822,2,Crimson Court (104),a,Crimson Court,7,5446776,579526104,Richmond Hill,37878
-43.8526669,-79.3845028,2,Leslie Street (669),a,Leslie Street,582,5446825,95412669,Richmond Hill,37878
-43.8526669,-79.3845028,2,Leslie Street (702),a,Leslie Street,582,5446825,95412702,Richmond Hill,37878
-43.8526669,-79.3845028,2,West Wilmot Street (119),a,West Wilmot Street,45,5447694,99425119,Richmond Hill,37878
 43.8526744,-79.4588497,2,Miles Court (244),a,Miles Court,3,5446774,94646244,Richmond Hill,37878
 43.8526765,-79.44537,2,Avenue Road (021),a,Avenue Road,57,5447833,473375021,Richmond Hill,37878
-43.8526792,-79.3849259,2,West Wilmot Street (022),a,West Wilmot Street,45,5447694,435757022,Richmond Hill,37878
 43.8526816,-79.434362,2,Carrville Road (808),a,Carrville Road,116,5447246,98534808,Richmond Hill,37878
 43.8526816,-79.434362,2,Carrville Road (865),a,Carrville Road,116,5447246,98534865,Richmond Hill,37878
-43.8526888,-79.3871604,2,Kinnear Court (797),a,Kinnear Court,17,5447285,98628797,Richmond Hill,37878
 43.8526963,-79.4577798,2,Stephen Street (189),a,Stephen Street,29,5446773,579527189,Richmond Hill,37878
-43.8527019,-79.3843546,2,Leslie Street (672),a,Leslie Street,582,5446825,95412672,Richmond Hill,37878
-43.8527019,-79.3843546,2,Leslie Street (828),a,Leslie Street,582,5446825,95412828,Richmond Hill,37878
-43.8527019,-79.3843546,2,East Wilmot Street (895),a,East Wilmot Street,32,5447697,99428895,Richmond Hill,37878
 43.8527044,-79.4416267,2,Lillooet Crescent (641),a,Lillooet Crescent,28,5446771,579526641,Richmond Hill,37878
 43.8527071,-79.4514123,2,Sanderson Crescent (962),a,Sanderson Crescent,51,5446871,96021962,Richmond Hill,37878
-43.8527217,-79.3846834,2,West Wilmot Street (550),a,West Wilmot Street,45,5447694,630428550,Richmond Hill,37878
-43.8527274,-79.3871492,2,Kinnear Court (798),a,Kinnear Court,17,5447285,98628798,Richmond Hill,37878
 43.8527355,-79.4416379,2,Lillooet Crescent (461),a,Lillooet Crescent,28,5446771,630428461,Richmond Hill,37878
 43.85274,-79.4340871,2,Carrville Road (274),a,Carrville Road,116,5447246,328453274,Richmond Hill,37878
-43.8527402,-79.3841828,2,East Wilmot Street (896),a,East Wilmot Street,32,5447697,99428896,Richmond Hill,37878
 43.8527422,-79.4578393,2,Stephen Street (188),a,Stephen Street,29,5446773,579527188,Richmond Hill,37878
-43.8527488,-79.3845234,2,Leslie Street (701),a,Leslie Street,582,5446825,95412701,Richmond Hill,37878
-43.8527488,-79.3845234,2,Leslie Street (720),a,Leslie Street,582,5446825,95412720,Richmond Hill,37878
-43.8527488,-79.3845234,2,West Wilmot Street (080),a,West Wilmot Street,45,5447694,99425080,Richmond Hill,37878
 43.8527589,-79.4580477,2,Stephen Street (186),a,Stephen Street,29,5446773,579527186,Richmond Hill,37878
 43.8527594,-79.4579358,2,Stephen Street (187),a,Stephen Street,29,5446773,579527187,Richmond Hill,37878
 43.8527662,-79.4330886,2,Yonge Street (532),a,Yonge Street,892,5446601,473374532,Richmond Hill,37878
-43.8527838,-79.3843799,2,Leslie Street (674),a,Leslie Street,582,5446825,95412674,Richmond Hill,37878
-43.8527838,-79.3843799,2,Leslie Street (724),a,Leslie Street,582,5446825,95412724,Richmond Hill,37878
-43.8527838,-79.3843799,2,East Wilmot Street (883),a,East Wilmot Street,32,5447697,99428883,Richmond Hill,37878
 43.8527891,-79.4581914,2,Stephen Street (185),a,Stephen Street,29,5446773,579527185,Richmond Hill,37878
 43.8527983,-79.43285,2,Yonge Street (530),a,Yonge Street,892,5446601,473374530,Richmond Hill,37878
 43.8528022,-79.434416,2,Carrville Road (820),a,Carrville Road,116,5447246,98534820,Richmond Hill,37878
 43.8528036,-79.4416647,2,Springhead Gardens (159),a,Springhead Gardens,35,5446712,579527159,Richmond Hill,37878
 43.8528036,-79.4416647,2,Lillooet Crescent (643),a,Lillooet Crescent,28,5446771,579526643,Richmond Hill,37878
-43.8528092,-79.3930184,2,West Beaver Creek Road (659),a,West Beaver Creek Road,133,5447473,328451659,Richmond Hill,37878
-43.8528232,-79.3842061,2,East Wilmot Street (882),a,East Wilmot Street,32,5447697,99428882,Richmond Hill,37878
-43.852831,-79.3837786,2,East Wilmot Street (897),a,East Wilmot Street,32,5447697,99428897,Richmond Hill,37878
-43.8528426,-79.3778687,2,East Beaver Creek Road (491),a,East Beaver Creek Road,150,5447485,328452491,Richmond Hill,37878
-43.8528444,-79.3871461,2,Kinnear Court (799),a,Kinnear Court,17,5447285,98628799,Richmond Hill,37878
 43.8528471,-79.4335826,2,Carrville Road (867),a,Carrville Road,116,5447246,98534867,Richmond Hill,37878
 43.8528606,-79.4514457,2,Sanderson Crescent (963),a,Sanderson Crescent,51,5446871,96021963,Richmond Hill,37878
 43.852862,-79.4598478,2,Bathurst Street (701),a,Bathurst Street,383,5446829,408997701,Richmond Hill,37878
 43.852862,-79.4598478,2,Bathurst Street (863),a,Bathurst Street,383,5446829,408997863,Richmond Hill,37878
 43.852862,-79.4598478,2,Bathurst Street (866),a,Bathurst Street,383,5446829,408997866,Richmond Hill,37878
-43.8528634,-79.3845475,2,Leslie Street (549),a,Leslie Street,582,5446825,630428549,Richmond Hill,37878
 43.8528645,-79.4586573,2,Miles Court (243),a,Miles Court,3,5446774,94646243,Richmond Hill,37878
 43.8528798,-79.4566322,2,McNairn Court (059),a,McNairn Court,24,5446838,328449059,Richmond Hill,37878
 43.8528798,-79.4566322,2,McNairn Court (836),a,McNairn Court,24,5446838,579526836,Richmond Hill,37878
 43.8528834,-79.456589,2,McNairn Court (060),a,McNairn Court,24,5446838,328449060,Richmond Hill,37878
-43.8528846,-79.384403,2,Leslie Street (548),a,Leslie Street,582,5446825,630428548,Richmond Hill,37878
 43.8528864,-79.4566748,2,McNairn Court (690),a,McNairn Court,24,5446838,95627690,Richmond Hill,37878
 43.8528967,-79.4565495,2,McNairn Court (061),a,McNairn Court,24,5446838,328449061,Richmond Hill,37878
 43.8529024,-79.4567122,2,McNairn Court (688),a,McNairn Court,24,5446838,95627688,Richmond Hill,37878
-43.8529053,-79.38382,2,East Wilmot Street (881),a,East Wilmot Street,32,5447697,99428881,Richmond Hill,37878
-43.8529116,-79.3836232,2,East Wilmot Street (880),a,East Wilmot Street,32,5447697,99428880,Richmond Hill,37878
-43.8529116,-79.3836232,2,East Wilmot Street (884),a,East Wilmot Street,32,5447697,99428884,Richmond Hill,37878
-43.8529116,-79.3836232,2,East Wilmot Street (898),a,East Wilmot Street,32,5447697,99428898,Richmond Hill,37878
 43.8529136,-79.4332644,2,Carrville Road (671),a,Carrville Road,116,5447246,630426671,Richmond Hill,37878
 43.8529183,-79.456518,2,McNairn Court (062),a,McNairn Court,24,5446838,328449062,Richmond Hill,37878
 43.8529223,-79.4585872,2,Stephen Street (184),a,Stephen Street,29,5446773,579527184,Richmond Hill,37878
 43.8529223,-79.4585872,2,Miles Court (839),a,Miles Court,3,5446774,579526839,Richmond Hill,37878
 43.8529262,-79.4567407,2,McNairn Court (686),a,McNairn Court,24,5446838,95627686,Richmond Hill,37878
 43.8529371,-79.4598247,2,Bathurst Street (702),a,Bathurst Street,383,5446829,408997702,Richmond Hill,37878
-43.8529436,-79.3871559,2,Kinnear Court (800),a,Kinnear Court,17,5447285,98628800,Richmond Hill,37878
 43.8529461,-79.4564978,2,McNairn Court (063),a,McNairn Court,24,5446838,328449063,Richmond Hill,37878
 43.8529471,-79.4331346,2,Yonge Street (534),a,Yonge Street,892,5446601,473374534,Richmond Hill,37878
 43.8529471,-79.4331346,2,Carrville Road (275),a,Carrville Road,116,5447246,328453275,Richmond Hill,37878
 43.852952,-79.4405285,2,Plaisance Road (089),a,Plaisance Road,7,5446772,630429089,Richmond Hill,37878
-43.8529535,-79.3834395,2,East Wilmot Street (885),a,East Wilmot Street,32,5447697,99428885,Richmond Hill,37878
 43.8529552,-79.4567571,2,McNairn Court (685),a,McNairn Court,24,5446838,95627685,Richmond Hill,37878
-43.8529618,-79.3834031,2,East Wilmot Street (693),a,East Wilmot Street,32,5447697,490773693,Richmond Hill,37878
 43.8529654,-79.4330118,2,Carrville Road (078),a,Carrville Road,116,5447246,355881078,Richmond Hill,37878
 43.8529771,-79.4564908,2,McNairn Court (064),a,McNairn Court,24,5446838,328449064,Richmond Hill,37878
 43.8529841,-79.4328967,2,Yonge Street (529),a,Yonge Street,892,5446601,473374529,Richmond Hill,37878
@@ -1307,9 +900,7 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8529841,-79.4328967,2,Carrville Road (276),a,Carrville Road,116,5447246,328453276,Richmond Hill,37878
 43.852986,-79.4449581,2,Avenue Road (020),a,Avenue Road,57,5447833,473375020,Richmond Hill,37878
 43.8529879,-79.4567596,2,McNairn Court (069),a,McNairn Court,24,5446838,328449069,Richmond Hill,37878
-43.8529926,-79.3778977,2,East Beaver Creek Road (156),a,East Beaver Creek Road,150,5447485,99042156,Richmond Hill,37878
 43.8529961,-79.4514795,2,Sanderson Crescent (964),a,Sanderson Crescent,51,5446871,96021964,Richmond Hill,37878
-43.8529998,-79.3930643,2,West Beaver Creek Road (660),a,West Beaver Creek Road,133,5447473,328451660,Richmond Hill,37878
 43.8530081,-79.4564979,2,McNairn Court (692),a,McNairn Court,24,5446838,95627692,Richmond Hill,37878
 43.8530081,-79.4564979,2,McNairn Court (694),a,McNairn Court,24,5446838,95627694,Richmond Hill,37878
 43.8530123,-79.4563364,2,McNairn Court (762),a,McNairn Court,24,5446838,392304762,Richmond Hill,37878
@@ -1320,7 +911,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.853028,-79.4405604,2,Springhead Gardens (445),a,Springhead Gardens,35,5446712,630428445,Richmond Hill,37878
 43.853028,-79.4405604,2,Plaisance Road (090),a,Plaisance Road,7,5446772,630429090,Richmond Hill,37878
 43.8530307,-79.4327355,2,16th Avenue (672),a,16th Avenue,368,5446604,630426672,Richmond Hill,37878
-43.8530337,-79.3871659,2,Kinnear Court (801),a,Kinnear Court,17,5447285,98628801,Richmond Hill,37878
 43.8530352,-79.4332952,2,Carrville Road (101),a,Carrville Road,116,5447246,630429101,Richmond Hill,37878
 43.8530368,-79.4565194,2,McNairn Court (679),a,McNairn Court,24,5446838,95627679,Richmond Hill,37878
 43.8530459,-79.4567207,2,McNairn Court (067),a,McNairn Court,24,5446838,328449067,Richmond Hill,37878
@@ -1340,29 +930,16 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.853106,-79.4329166,2,Yonge Street (520),a,Yonge Street,892,5446601,579527520,Richmond Hill,37878
 43.853106,-79.4329166,2,16th Avenue (221),a,16th Avenue,368,5446604,560837221,Richmond Hill,37878
 43.853106,-79.4329166,2,16th Avenue (225),a,16th Avenue,368,5446604,560837225,Richmond Hill,37878
-43.8531245,-79.3846168,2,Leslie Street (716),a,Leslie Street,582,5446825,95412716,Richmond Hill,37878
-43.8531279,-79.3826719,2,East Wilmot Street (886),a,East Wilmot Street,32,5447697,99428886,Richmond Hill,37878
 43.8531281,-79.4323119,2,16th Avenue (385),a,16th Avenue,368,5446604,92831385,Richmond Hill,37878
 43.8531313,-79.4514884,2,Sanderson Crescent (966),a,Sanderson Crescent,51,5446871,96021966,Richmond Hill,37878
-43.8531333,-79.3872005,2,Kinnear Court (802),a,Kinnear Court,17,5447285,98628802,Richmond Hill,37878
-43.8531406,-79.3826217,2,Sims Crescent (340),a,Sims Crescent,37,5447279,98614340,Richmond Hill,37878
-43.8531406,-79.3826217,2,East Wilmot Street (887),a,East Wilmot Street,32,5447697,99428887,Richmond Hill,37878
-43.8531406,-79.3826217,2,East Wilmot Street (888),a,East Wilmot Street,32,5447697,99428888,Richmond Hill,37878
 43.8531419,-79.4526525,2,Mayvern Crescent (812),a,Mayvern Crescent,29,5446775,579526812,Richmond Hill,37878
-43.8531432,-79.3844682,2,Leslie Street (726),a,Leslie Street,582,5446825,95412726,Richmond Hill,37878
 43.8531475,-79.4327646,2,16th Avenue (669),a,16th Avenue,368,5446604,630426669,Richmond Hill,37878
 43.8531675,-79.4514999,2,Sanderson Crescent (967),a,Sanderson Crescent,51,5446871,96021967,Richmond Hill,37878
 43.8531684,-79.4399987,2,Springhead Gardens (826),a,Springhead Gardens,35,5446712,93901826,Richmond Hill,37878
-43.8531823,-79.3779423,2,East Beaver Creek Road (157),a,East Beaver Creek Road,150,5447485,99042157,Richmond Hill,37878
-43.8531831,-79.3824463,2,East Wilmot Street (889),a,East Wilmot Street,32,5447697,99428889,Richmond Hill,37878
 43.8531939,-79.4526462,2,Mayvern Crescent (811),a,Mayvern Crescent,29,5446775,579526811,Richmond Hill,37878
 43.853215,-79.4515201,2,Sanderson Crescent (968),a,Sanderson Crescent,51,5446871,96021968,Richmond Hill,37878
-43.8532162,-79.3826474,2,Sims Crescent (341),a,Sims Crescent,37,5447279,98614341,Richmond Hill,37878
 43.8532168,-79.4526434,2,Mayvern Crescent (969),a,Mayvern Crescent,29,5446775,94657969,Richmond Hill,37878
 43.8532168,-79.4526434,2,Sanderson Crescent (977),a,Sanderson Crescent,51,5446871,96021977,Richmond Hill,37878
-43.8532175,-79.3823334,2,East Wilmot Street (890),a,East Wilmot Street,32,5447697,99428890,Richmond Hill,37878
-43.8532196,-79.3931236,2,West Beaver Creek Road (100),a,West Beaver Creek Road,133,5447473,481627100,Richmond Hill,37878
-43.8532326,-79.3822665,2,East Wilmot Street (546),a,East Wilmot Street,32,5447697,328452546,Richmond Hill,37878
 43.8532398,-79.4515229,2,Sanderson Crescent (969),a,Sanderson Crescent,51,5446871,96021969,Richmond Hill,37878
 43.8532438,-79.4322816,2,16th Avenue (222),a,16th Avenue,368,5446604,560837222,Richmond Hill,37878
 43.853245,-79.4322757,2,16th Avenue (211),a,16th Avenue,368,5446604,560837211,Richmond Hill,37878
@@ -1370,15 +947,11 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.853246,-79.4524366,2,Sanderson Crescent (976),a,Sanderson Crescent,51,5446871,96021976,Richmond Hill,37878
 43.8532462,-79.4398347,2,Springhead Gardens (160),a,Springhead Gardens,35,5446712,579527160,Richmond Hill,37878
 43.8532495,-79.4317396,2,16th Avenue (387),a,16th Avenue,368,5446604,92831387,Richmond Hill,37878
-43.8532528,-79.3821771,2,East Wilmot Street (891),a,East Wilmot Street,32,5447697,99428891,Richmond Hill,37878
 43.853267,-79.4515347,2,Sanderson Crescent (970),a,Sanderson Crescent,51,5446871,96021970,Richmond Hill,37878
-43.8532737,-79.377967,2,East Beaver Creek Road (492),a,East Beaver Creek Road,150,5447485,328452492,Richmond Hill,37878
-43.853278,-79.3872464,2,Kinnear Court (803),a,Kinnear Court,17,5447285,98628803,Richmond Hill,37878
 43.8532799,-79.4331848,2,Yonge Street (670),a,Yonge Street,892,5446601,630426670,Richmond Hill,37878
 43.8533084,-79.4329333,2,Yonge Street (541),a,Yonge Street,892,5446601,473374541,Richmond Hill,37878
 43.8533125,-79.4515708,2,Sanderson Crescent (971),a,Sanderson Crescent,51,5446871,96021971,Richmond Hill,37878
 43.8533174,-79.4519315,2,Sanderson Crescent (975),a,Sanderson Crescent,51,5446871,96021975,Richmond Hill,37878
-43.8533277,-79.3818452,2,East Wilmot Street (892),a,East Wilmot Street,32,5447697,99428892,Richmond Hill,37878
 43.8533387,-79.4318097,2,16th Avenue (093),a,16th Avenue,368,5446604,92831093,Richmond Hill,37878
 43.8533387,-79.4318097,2,16th Avenue (410),a,16th Avenue,368,5446604,92831410,Richmond Hill,37878
 43.8533402,-79.4516199,2,Sanderson Crescent (972),a,Sanderson Crescent,51,5446871,96021972,Richmond Hill,37878
@@ -1391,44 +964,28 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8533506,-79.4550536,2,Law Crescent (206),a,Law Crescent,25,5447331,98731206,Richmond Hill,37878
 43.8533508,-79.4397044,2,Springhead Gardens (827),a,Springhead Gardens,35,5446712,93901827,Richmond Hill,37878
 43.8533508,-79.4397044,2,Rathfon Crescent (110),a,Rathfon Crescent,21,5446770,94607110,Richmond Hill,37878
-43.8533513,-79.3931591,2,West Beaver Creek Road (386),a,West Beaver Creek Road,133,5447473,579527386,Richmond Hill,37878
 43.8533581,-79.4549414,2,Law Crescent (209),a,Law Crescent,25,5447331,98731209,Richmond Hill,37878
 43.8533661,-79.4548666,2,Law Crescent (210),a,Law Crescent,25,5447331,98731210,Richmond Hill,37878
-43.8533672,-79.3846099,2,Leslie Street (656),a,Leslie Street,582,5446825,95412656,Richmond Hill,37878
-43.8533672,-79.3846099,2,Leslie Street (714),a,Leslie Street,582,5446825,95412714,Richmond Hill,37878
-43.8533672,-79.3846099,2,Leslie Street (727),a,Leslie Street,582,5446825,95412727,Richmond Hill,37878
-43.8533673,-79.3779924,2,East Beaver Creek Road (158),a,East Beaver Creek Road,150,5447485,99042158,Richmond Hill,37878
 43.8533693,-79.4551029,2,Law Crescent (205),a,Law Crescent,25,5447331,98731205,Richmond Hill,37878
 43.8533833,-79.4548039,2,Law Crescent (211),a,Law Crescent,25,5447331,98731211,Richmond Hill,37878
 43.8533878,-79.4551397,2,Law Crescent (204),a,Law Crescent,25,5447331,98731204,Richmond Hill,37878
 43.8533878,-79.4397707,2,Rathfon Crescent (093),a,Rathfon Crescent,21,5446770,630429093,Richmond Hill,37878
-43.85339,-79.3815691,2,East Wilmot Street (547),a,East Wilmot Street,32,5447697,328452547,Richmond Hill,37878
 43.8533996,-79.4546791,2,Law Crescent (212),a,Law Crescent,25,5447331,98731212,Richmond Hill,37878
-43.8534142,-79.3873298,2,Kinnear Court (804),a,Kinnear Court,17,5447285,98628804,Richmond Hill,37878
 43.8534181,-79.4398246,2,Rathfon Crescent (111),a,Rathfon Crescent,21,5446770,94607111,Richmond Hill,37878
 43.853424,-79.4551513,2,Law Crescent (203),a,Law Crescent,25,5447331,98731203,Richmond Hill,37878
-43.8534361,-79.3931819,2,West Beaver Creek Road (641),a,West Beaver Creek Road,133,5447473,630426641,Richmond Hill,37878
-43.8534362,-79.3813642,2,East Wilmot Street (548),a,East Wilmot Street,32,5447697,328452548,Richmond Hill,37878
 43.8534598,-79.4317162,2,16th Avenue (665),a,16th Avenue,368,5446604,630426665,Richmond Hill,37878
 43.8534602,-79.4551628,2,Law Crescent (202),a,Law Crescent,25,5447331,98731202,Richmond Hill,37878
-43.8534627,-79.3873527,2,Kinnear Court (805),a,Kinnear Court,17,5447285,98628805,Richmond Hill,37878
 43.8534661,-79.4395683,2,Springhead Gardens (161),a,Springhead Gardens,35,5446712,579527161,Richmond Hill,37878
 43.8534703,-79.4301415,2,16th Avenue (350),a,16th Avenue,368,5446604,92831350,Richmond Hill,37878
 43.853503,-79.4300024,2,16th Avenue (352),a,16th Avenue,368,5446604,92831352,Richmond Hill,37878
-43.8535167,-79.3780328,2,East Beaver Creek Road (159),a,East Beaver Creek Road,150,5447485,99042159,Richmond Hill,37878
 43.8535226,-79.4590793,2,Stephen Street (111),a,Stephen Street,29,5446773,94634111,Richmond Hill,37878
 43.8535322,-79.4551609,2,Law Crescent (201),a,Law Crescent,25,5447331,98731201,Richmond Hill,37878
 43.8535332,-79.4332407,2,Yonge Street (539),a,Yonge Street,892,5446601,473374539,Richmond Hill,37878
-43.8535511,-79.3808547,2,East Wilmot Street (549),a,East Wilmot Street,32,5447697,328452549,Richmond Hill,37878
 43.8535603,-79.453916,2,Law Crescent (213),a,Law Crescent,25,5447331,98731213,Richmond Hill,37878
-43.8535834,-79.3807117,2,East Wilmot Street (910),a,East Wilmot Street,32,5447697,334956910,Richmond Hill,37878
 43.8535872,-79.4296443,2,16th Avenue (050),a,16th Avenue,368,5446604,397278050,Richmond Hill,37878
-43.8535873,-79.3932227,2,West Beaver Creek Road (661),a,West Beaver Creek Road,133,5447473,328451661,Richmond Hill,37878
 43.8536043,-79.4551715,2,Law Crescent (200),a,Law Crescent,25,5447331,98731200,Richmond Hill,37878
 43.8536049,-79.4394686,2,Springhead Gardens (162),a,Springhead Gardens,35,5446712,579527162,Richmond Hill,37878
-43.8536098,-79.3805946,2,East Wilmot Street (694),a,East Wilmot Street,32,5447697,490773694,Richmond Hill,37878
 43.8536123,-79.4537653,2,Law Crescent (214),a,Law Crescent,25,5447331,98731214,Richmond Hill,37878
-43.8536136,-79.387424,2,Kinnear Court (806),a,Kinnear Court,17,5447285,98628806,Richmond Hill,37878
 43.8536234,-79.4294905,2,16th Avenue (353),a,16th Avenue,368,5446604,92831353,Richmond Hill,37878
 43.8536462,-79.4294339,2,16th Avenue (682),a,16th Avenue,368,5446604,630426682,Richmond Hill,37878
 43.8536568,-79.4537268,2,Law Crescent (215),a,Law Crescent,25,5447331,98731215,Richmond Hill,37878
@@ -1437,31 +994,21 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8536616,-79.4316277,2,16th Avenue (673),a,16th Avenue,368,5446604,630426673,Richmond Hill,37878
 43.8536668,-79.4439968,2,Avenue Road (019),a,Avenue Road,57,5447833,473375019,Richmond Hill,37878
 43.8536668,-79.4439968,2,Avenue Road (025),a,Avenue Road,57,5447833,473375025,Richmond Hill,37878
-43.8536678,-79.3874349,2,Kinnear Court (807),a,Kinnear Court,17,5447285,98628807,Richmond Hill,37878
 43.8536877,-79.429374,2,16th Avenue (683),a,16th Avenue,368,5446604,630426683,Richmond Hill,37878
 43.8536951,-79.4316138,2,16th Avenue (674),a,16th Avenue,368,5446604,630426674,Richmond Hill,37878
-43.8537075,-79.3801613,2,East Wilmot Street (911),a,East Wilmot Street,32,5447697,334956911,Richmond Hill,37878
-43.8537095,-79.382815,2,Sims Crescent (664),a,Sims Crescent,37,5447279,334956664,Richmond Hill,37878
 43.8537193,-79.4536879,2,Law Crescent (216),a,Law Crescent,25,5447331,98731216,Richmond Hill,37878
 43.8537199,-79.4591246,2,Stephen Street (183),a,Stephen Street,29,5446773,579527183,Richmond Hill,37878
-43.8537213,-79.3873962,2,Kinnear Court (808),a,Kinnear Court,17,5447285,98628808,Richmond Hill,37878
 43.8537308,-79.4293469,2,16th Avenue (684),a,16th Avenue,368,5446604,630426684,Richmond Hill,37878
 43.8537402,-79.4244833,2,Lloyd Hill Lane (658),a,Lloyd Hill Lane,7,25180049,630426658,Richmond Hill,37878
-43.8537512,-79.3932627,2,West Beaver Creek Road (642),a,West Beaver Creek Road,133,5447473,630426642,Richmond Hill,37878
 43.8537518,-79.4404504,2,Rathfon Crescent (045),a,Rathfon Crescent,21,5446770,579527045,Richmond Hill,37878
-43.8537566,-79.3873455,2,Kinnear Court (809),a,Kinnear Court,17,5447285,98628809,Richmond Hill,37878
 43.8537618,-79.4315466,2,16th Avenue (675),a,16th Avenue,368,5446604,630426675,Richmond Hill,37878
 43.8537844,-79.4293268,2,16th Avenue (685),a,16th Avenue,368,5446604,630426685,Richmond Hill,37878
-43.8537913,-79.3872574,2,Kinnear Court (810),a,Kinnear Court,17,5447285,98628810,Richmond Hill,37878
 43.853794,-79.4600097,2,Bathurst Street (703),a,Bathurst Street,383,5446829,408997703,Richmond Hill,37878
 43.8538003,-79.4536858,2,Law Crescent (217),a,Law Crescent,25,5447331,98731217,Richmond Hill,37878
 43.8538088,-79.4313784,2,16th Avenue (364),a,16th Avenue,368,5446604,92831364,Richmond Hill,37878
 43.8538198,-79.4243281,2,Lloyd Hill Lane (657),a,Lloyd Hill Lane,7,25180049,630426657,Richmond Hill,37878
-43.8538262,-79.3781354,2,East Beaver Creek Road (551),a,East Beaver Creek Road,150,5447485,630428551,Richmond Hill,37878
 43.853836,-79.4406082,2,Rathfon Crescent (112),a,Rathfon Crescent,21,5446770,94607112,Richmond Hill,37878
-43.8538444,-79.3932854,2,West Beaver Creek Road (662),a,West Beaver Creek Road,133,5447473,328451662,Richmond Hill,37878
 43.8538605,-79.4406285,2,Rathfon Crescent (046),a,Rathfon Crescent,21,5446770,579527046,Richmond Hill,37878
-43.8538622,-79.379424,2,East Wilmot Street (912),a,East Wilmot Street,32,5447697,334956912,Richmond Hill,37878
 43.8538709,-79.4311121,2,16th Avenue (365),a,16th Avenue,368,5446604,92831365,Richmond Hill,37878
 43.8538769,-79.4421096,2,Penwick Crescent (024),a,Penwick Crescent,23,5446768,579527024,Richmond Hill,37878
 43.8538787,-79.4420323,2,Penwick Crescent (025),a,Penwick Crescent,23,5446768,579527025,Richmond Hill,37878
@@ -1470,18 +1017,12 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.853881,-79.4600796,2,Bathurst Street (865),a,Bathurst Street,383,5446829,408997865,Richmond Hill,37878
 43.8538905,-79.4536959,2,Law Crescent (218),a,Law Crescent,25,5447331,98731218,Richmond Hill,37878
 43.8538986,-79.4406231,2,Rathfon Crescent (047),a,Rathfon Crescent,21,5446770,579527047,Richmond Hill,37878
-43.8539013,-79.3867568,2,Kinnear Court (811),a,Kinnear Court,17,5447285,98628811,Richmond Hill,37878
 43.8539015,-79.459122,2,Stephen Street (182),a,Stephen Street,29,5446773,579527182,Richmond Hill,37878
 43.8539045,-79.442191,2,Penwick Crescent (023),a,Penwick Crescent,23,5446768,579527023,Richmond Hill,37878
 43.8539084,-79.4419422,2,Penwick Crescent (026),a,Penwick Crescent,23,5446768,579527026,Richmond Hill,37878
-43.8539163,-79.3792148,2,East Wilmot Street (989),a,East Wilmot Street,32,5447697,500828989,Richmond Hill,37878
 43.8539326,-79.4564181,2,Castle Rock Drive (012),a,Castle Rock Drive,67,5447782,579526012,Richmond Hill,37878
-43.8539343,-79.3865444,2,Kinnear Court (812),a,Kinnear Court,17,5447285,98628812,Richmond Hill,37878
 43.8539451,-79.4405936,2,Rathfon Crescent (048),a,Rathfon Crescent,21,5446770,579527048,Richmond Hill,37878
-43.8539521,-79.3790767,2,East Wilmot Street (550),a,East Wilmot Street,32,5447697,328452550,Richmond Hill,37878
-43.8539548,-79.3828983,2,Sims Crescent (342),a,Sims Crescent,37,5447279,98614342,Richmond Hill,37878
 43.8539789,-79.433355,2,Yonge Street (540),a,Yonge Street,892,5446601,473374540,Richmond Hill,37878
-43.8539828,-79.378941,2,East Wilmot Street (551),a,East Wilmot Street,32,5447697,328452551,Richmond Hill,37878
 43.8539871,-79.4418687,2,Penwick Crescent (027),a,Penwick Crescent,23,5446768,579527027,Richmond Hill,37878
 43.8539954,-79.456431,2,Mayvern Crescent (953),a,Mayvern Crescent,29,5446775,94657953,Richmond Hill,37878
 43.8539954,-79.456431,2,Castle Rock Drive (915),a,Castle Rock Drive,67,5447782,328452915,Richmond Hill,37878
@@ -1489,42 +1030,28 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8540057,-79.4305371,2,16th Avenue (366),a,16th Avenue,368,5446604,92831366,Richmond Hill,37878
 43.8540074,-79.4563252,2,Mayvern Crescent (947),a,Mayvern Crescent,29,5446775,328448947,Richmond Hill,37878
 43.8540188,-79.4234864,2,Lloyd Hill Lane (656),a,Lloyd Hill Lane,7,25180049,630426656,Richmond Hill,37878
-43.8540356,-79.3847552,2,Leslie Street (646),a,Leslie Street,582,5446825,95412646,Richmond Hill,37878
-43.8540356,-79.3847552,2,Leslie Street (657),a,Leslie Street,582,5446825,95412657,Richmond Hill,37878
-43.8540356,-79.3847552,2,Leslie Street (658),a,Leslie Street,582,5446825,95412658,Richmond Hill,37878
 43.8540561,-79.423422,2,Lloyd Hill Lane (655),a,Lloyd Hill Lane,7,25180049,630426655,Richmond Hill,37878
-43.8540571,-79.3829341,2,Sims Crescent (332),a,Sims Crescent,37,5447279,328450332,Richmond Hill,37878
 43.8540603,-79.4553097,2,Law Crescent (199),a,Law Crescent,25,5447331,98731199,Richmond Hill,37878
 43.8540624,-79.4553103,2,Law Crescent (546),a,Law Crescent,25,5447331,579526546,Richmond Hill,37878
 43.8540636,-79.4333764,2,Yonge Street (232),a,Yonge Street,892,5446601,392305232,Richmond Hill,37878
-43.8540932,-79.393346,2,West Beaver Creek Road (663),a,West Beaver Creek Road,133,5447473,328451663,Richmond Hill,37878
-43.8540951,-79.3784427,2,East Wilmot Street (893),a,East Wilmot Street,32,5447697,99428893,Richmond Hill,37878
 43.8541044,-79.452386,2,Mayvern Crescent (964),a,Mayvern Crescent,29,5446775,94657964,Richmond Hill,37878
 43.8541044,-79.452386,2,Drumern Crescent (325),a,Drumern Crescent,30,5446913,96511325,Richmond Hill,37878
 43.8541053,-79.4101087,2,Bayview Avenue (244),a,Bayview Avenue,594,5447186,98385244,Richmond Hill,37878
 43.8541083,-79.4234025,2,Lloyd Hill Lane (654),a,Lloyd Hill Lane,7,25180049,630426654,Richmond Hill,37878
-43.8541111,-79.3783717,2,East Wilmot Street (552),a,East Wilmot Street,32,5447697,328452552,Richmond Hill,37878
 43.8541171,-79.4331348,2,Yonge Street (828),a,Yonge Street,892,5446601,92566828,Richmond Hill,37878
 43.8541171,-79.4331348,2,Yonge Street (499),a,Yonge Street,892,5446601,579527499,Richmond Hill,37878
 43.8541187,-79.4392108,2,Springhead Gardens (163),a,Springhead Gardens,35,5446712,579527163,Richmond Hill,37878
 43.8541279,-79.4417649,2,Penwick Crescent (028),a,Penwick Crescent,23,5446768,579527028,Richmond Hill,37878
-43.8541306,-79.393351,2,West Beaver Creek Road (797),a,West Beaver Creek Road,133,5447473,503123797,Richmond Hill,37878
 43.8541313,-79.4521966,2,Drumern Crescent (323),a,Drumern Crescent,30,5446913,96511323,Richmond Hill,37878
 43.8541314,-79.4433856,2,Avenue Road (024),a,Avenue Road,57,5447833,473375024,Richmond Hill,37878
-43.8541409,-79.3782398,2,East Beaver Creek Road (160),a,East Beaver Creek Road,150,5447485,99042160,Richmond Hill,37878
-43.8541409,-79.3782398,2,East Beaver Creek Road (745),a,East Beaver Creek Road,150,5447485,630426745,Richmond Hill,37878
-43.8541409,-79.3782398,2,East Wilmot Street (894),a,East Wilmot Street,32,5447697,99428894,Richmond Hill,37878
 43.8541462,-79.4553357,2,Mayvern Crescent (956),a,Mayvern Crescent,29,5446775,94657956,Richmond Hill,37878
 43.8541462,-79.4553357,2,Drumern Crescent (276),a,Drumern Crescent,30,5446913,96511276,Richmond Hill,37878
 43.8541462,-79.4553357,2,Law Crescent (198),a,Law Crescent,25,5447331,98731198,Richmond Hill,37878
 43.8541494,-79.4590424,2,Stephen Street (181),a,Stephen Street,29,5446773,579527181,Richmond Hill,37878
 43.8541494,-79.4590424,2,Stephen Street (193),a,Stephen Street,29,5446773,579527193,Richmond Hill,37878
 43.8541633,-79.4518972,2,Drumern Crescent (321),a,Drumern Crescent,30,5446913,96511321,Richmond Hill,37878
-43.8541718,-79.3848584,2,Leslie Street (643),a,Leslie Street,582,5446825,95412643,Richmond Hill,37878
 43.8541733,-79.4552006,2,Mayvern Crescent (441),a,Mayvern Crescent,29,5446775,630428441,Richmond Hill,37878
 43.8541775,-79.4523802,2,Mayvern Crescent (442),a,Mayvern Crescent,29,5446775,630428442,Richmond Hill,37878
-43.8541825,-79.3847644,2,Leslie Street (492),a,Leslie Street,582,5446825,482214492,Richmond Hill,37878
-43.8541987,-79.3829837,2,Sims Crescent (665),a,Sims Crescent,37,5447279,334956665,Richmond Hill,37878
 43.8542026,-79.4334115,2,Yonge Street (072),a,Yonge Street,892,5446601,92567072,Richmond Hill,37878
 43.8542026,-79.4334115,2,Yonge Street (498),a,Yonge Street,892,5446601,579527498,Richmond Hill,37878
 43.8542029,-79.451498,2,Drumern Crescent (320),a,Drumern Crescent,30,5446913,96511320,Richmond Hill,37878
@@ -1534,20 +1061,15 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8542429,-79.4553522,2,Drumern Crescent (279),a,Drumern Crescent,30,5446913,96511279,Richmond Hill,37878
 43.8542448,-79.451273,2,Drumern Crescent (316),a,Drumern Crescent,30,5446913,96511316,Richmond Hill,37878
 43.8542494,-79.4416772,2,Penwick Crescent (029),a,Penwick Crescent,23,5446768,579527029,Richmond Hill,37878
-43.8542506,-79.3933668,2,West Beaver Creek Road (798),a,West Beaver Creek Road,133,5447473,503123798,Richmond Hill,37878
 43.8542779,-79.4101516,2,Bayview Avenue (132),a,Bayview Avenue,594,5447186,497565132,Richmond Hill,37878
 43.8542779,-79.4101516,2,Bayview Avenue (143),a,Bayview Avenue,594,5447186,497565143,Richmond Hill,37878
-43.85428,-79.3830122,2,Sims Crescent (666),a,Sims Crescent,37,5447279,334956666,Richmond Hill,37878
 43.8542982,-79.4512218,2,Drumern Crescent (314),a,Drumern Crescent,30,5446913,96511314,Richmond Hill,37878
 43.8542994,-79.4588839,2,Stephen Street (180),a,Stephen Street,29,5446773,579527180,Richmond Hill,37878
 43.8543059,-79.4429442,2,Penwick Crescent (787),a,Penwick Crescent,23,5446768,630426787,Richmond Hill,37878
 43.8543112,-79.4391435,2,Springhead Gardens (164),a,Springhead Gardens,35,5446712,579527164,Richmond Hill,37878
-43.8543214,-79.378302,2,East Beaver Creek Road (746),a,East Beaver Creek Road,150,5447485,630426746,Richmond Hill,37878
 43.8543273,-79.4524027,2,Mayvern Crescent (962),a,Mayvern Crescent,29,5446775,94657962,Richmond Hill,37878
-43.8543277,-79.393377,2,West Beaver Creek Road (664),a,West Beaver Creek Road,133,5447473,328451664,Richmond Hill,37878
 43.8543287,-79.4565144,2,Castle Rock Drive (914),a,Castle Rock Drive,67,5447782,328452914,Richmond Hill,37878
 43.8543436,-79.4403507,2,Rathfon Crescent (113),a,Rathfon Crescent,21,5446770,94607113,Richmond Hill,37878
-43.8543474,-79.3933727,2,West Beaver Creek Road (387),a,West Beaver Creek Road,133,5447473,579527387,Richmond Hill,37878
 43.8543632,-79.4538264,2,Law Crescent (547),a,Law Crescent,25,5447331,579526547,Richmond Hill,37878
 43.8543642,-79.4430889,2,Penwick Crescent (381),a,Penwick Crescent,23,5446768,94592381,Richmond Hill,37878
 43.8543642,-79.4430889,2,Avenue Road (354),a,Avenue Road,57,5447833,99662354,Richmond Hill,37878
@@ -1559,9 +1081,7 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8543698,-79.4511951,2,Drumern Crescent (311),a,Drumern Crescent,30,5446913,96511311,Richmond Hill,37878
 43.8543708,-79.4331983,2,Yonge Street (830),a,Yonge Street,892,5446601,92566830,Richmond Hill,37878
 43.854376,-79.4587716,2,Stephen Street (179),a,Stephen Street,29,5446773,579527179,Richmond Hill,37878
-43.8544163,-79.38306,2,Sims Crescent (343),a,Sims Crescent,37,5447279,98614343,Richmond Hill,37878
 43.8544212,-79.4524959,2,Mayvern Crescent (809),a,Mayvern Crescent,29,5446775,579526809,Richmond Hill,37878
-43.8544361,-79.3933533,2,West Beaver Creek Road (388),a,West Beaver Creek Road,133,5447473,579527388,Richmond Hill,37878
 43.8544366,-79.4430231,2,Avenue Road (786),a,Avenue Road,57,5447833,630426786,Richmond Hill,37878
 43.8544448,-79.453849,2,Mayvern Crescent (957),a,Mayvern Crescent,29,5446775,94657957,Richmond Hill,37878
 43.8544448,-79.453849,2,Law Crescent (220),a,Law Crescent,25,5447331,98731220,Richmond Hill,37878
@@ -1570,37 +1090,23 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8544691,-79.4601305,2,Bathurst Street (018),a,Bathurst Street,383,5446829,328454018,Richmond Hill,37878
 43.8544783,-79.4512296,2,Drumern Crescent (308),a,Drumern Crescent,30,5446913,96511308,Richmond Hill,37878
 43.8544951,-79.4584102,2,Stephen Street (177),a,Stephen Street,29,5446773,579527177,Richmond Hill,37878
-43.8544955,-79.3783572,2,East Beaver Creek Road (747),a,East Beaver Creek Road,150,5447485,630426747,Richmond Hill,37878
-43.8544955,-79.3783572,2,East Beaver Creek Road (748),a,East Beaver Creek Road,150,5447485,630426748,Richmond Hill,37878
 43.8544957,-79.4332257,2,Yonge Street (833),a,Yonge Street,892,5446601,92566833,Richmond Hill,37878
 43.8545049,-79.4526163,2,Mayvern Crescent (808),a,Mayvern Crescent,29,5446775,579526808,Richmond Hill,37878
 43.8545304,-79.4583247,2,Stephen Street (100),a,Stephen Street,29,5446773,94634100,Richmond Hill,37878
-43.8545458,-79.3783731,2,East Beaver Creek Road (101),a,East Beaver Creek Road,150,5447485,481627101,Richmond Hill,37878
-43.8545652,-79.3848465,2,Leslie Street (493),a,Leslie Street,582,5446825,482214493,Richmond Hill,37878
 43.8545665,-79.4527665,2,Mayvern Crescent (807),a,Mayvern Crescent,29,5446775,579526807,Richmond Hill,37878
-43.8545786,-79.3830805,2,Sims Crescent (344),a,Sims Crescent,37,5447279,98614344,Richmond Hill,37878
 43.8545834,-79.4415033,2,Penwick Crescent (030),a,Penwick Crescent,23,5446768,579527030,Richmond Hill,37878
 43.8545847,-79.4390639,2,Springhead Gardens (165),a,Springhead Gardens,35,5446712,579527165,Richmond Hill,37878
 43.8545875,-79.4531322,2,Mayvern Crescent (805),a,Mayvern Crescent,29,5446775,579526805,Richmond Hill,37878
-43.854588,-79.3933202,2,West Beaver Creek Road (665),a,West Beaver Creek Road,133,5447473,328451665,Richmond Hill,37878
 43.8545955,-79.4582546,2,Stephen Street (098),a,Stephen Street,29,5446773,94634098,Richmond Hill,37878
 43.8545958,-79.4529509,2,Mayvern Crescent (806),a,Mayvern Crescent,29,5446775,579526806,Richmond Hill,37878
-43.8545992,-79.3830771,2,Sims Crescent (667),a,Sims Crescent,37,5447279,334956667,Richmond Hill,37878
 43.8546006,-79.4428738,2,Avenue Road (785),a,Avenue Road,57,5447833,630426785,Richmond Hill,37878
 43.8546324,-79.4513003,2,Drumern Crescent (306),a,Drumern Crescent,30,5446913,96511306,Richmond Hill,37878
-43.8546685,-79.3830656,2,Sims Crescent (345),a,Sims Crescent,37,5447279,98614345,Richmond Hill,37878
-43.8546855,-79.3848829,2,Leslie Street (659),a,Leslie Street,582,5446825,95412659,Richmond Hill,37878
 43.8546934,-79.458217,2,Stephen Street (097),a,Stephen Street,29,5446773,94634097,Richmond Hill,37878
-43.8547191,-79.3932536,2,West Beaver Creek Road (131),a,West Beaver Creek Road,133,5447473,420121131,Richmond Hill,37878
-43.8547313,-79.3830515,2,Sims Crescent (346),a,Sims Crescent,37,5447279,98614346,Richmond Hill,37878
 43.8547351,-79.4601877,2,Bathurst Street (019),a,Bathurst Street,383,5446829,328454019,Richmond Hill,37878
-43.8547848,-79.3830127,2,Sims Crescent (347),a,Sims Crescent,37,5447279,98614347,Richmond Hill,37878
 43.8547961,-79.4377281,2,Denava Gate (979),a,Denava Gate,6,5447779,473374979,Richmond Hill,37878
 43.854815,-79.4427359,2,Avenue Road (784),a,Avenue Road,57,5447833,630426784,Richmond Hill,37878
 43.8548203,-79.4414114,2,Penwick Crescent (031),a,Penwick Crescent,23,5446768,579527031,Richmond Hill,37878
-43.8548205,-79.393202,2,West Beaver Creek Road (666),a,West Beaver Creek Road,133,5447473,328451666,Richmond Hill,37878
 43.8548236,-79.4554511,2,Drumern Crescent (281),a,Drumern Crescent,30,5446913,96511281,Richmond Hill,37878
-43.8548291,-79.3829617,2,Sims Crescent (348),a,Sims Crescent,37,5447279,98614348,Richmond Hill,37878
 43.854836,-79.3850286,2,Leslie Street (490),a,Leslie Street,582,5446825,328452490,Richmond Hill,37878
 43.8548414,-79.4514442,2,Drumern Crescent (303),a,Drumern Crescent,30,5446913,96511303,Richmond Hill,37878
 43.8548437,-79.4382586,2,Denava Gate (837),a,Denava Gate,6,5447779,99577837,Richmond Hill,37878
@@ -1614,15 +1120,11 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8548845,-79.4388739,2,Denava Gate (836),a,Denava Gate,6,5447779,99577836,Richmond Hill,37878
 43.8548861,-79.4388971,2,Denava Gate (092),a,Denava Gate,6,5447779,630429092,Richmond Hill,37878
 43.8548882,-79.4401962,2,Rathfon Crescent (114),a,Rathfon Crescent,21,5446770,94607114,Richmond Hill,37878
-43.8548914,-79.3829103,2,Sims Crescent (349),a,Sims Crescent,37,5447279,98614349,Richmond Hill,37878
 43.8548923,-79.4389968,2,Springhead Gardens (166),a,Springhead Gardens,35,5446712,579527166,Richmond Hill,37878
 43.8548923,-79.4389968,2,Denava Gate (159),a,Denava Gate,6,5447779,579526159,Richmond Hill,37878
 43.8549121,-79.459996,2,Weldrick Road West (378),a,Weldrick Road West,53,5447736,579527378,Richmond Hill,37878
-43.8549142,-79.3828708,2,Sims Crescent (333),a,Sims Crescent,37,5447279,328450333,Richmond Hill,37878
 43.8549169,-79.4237363,2,Lloyd Hill Lane (653),a,Lloyd Hill Lane,7,25180049,630426653,Richmond Hill,37878
-43.8549244,-79.3784931,2,East Beaver Creek Road (216),a,East Beaver Creek Road,150,5447485,99042216,Richmond Hill,37878
 43.8549318,-79.4554607,2,Drumern Crescent (285),a,Drumern Crescent,30,5446913,96511285,Richmond Hill,37878
-43.8549353,-79.3828344,2,Sims Crescent (350),a,Sims Crescent,37,5447279,98614350,Richmond Hill,37878
 43.854944,-79.4239363,2,16th Avenue (729),a,16th Avenue,368,5446604,297028729,Richmond Hill,37878
 43.8549509,-79.4515533,2,Drumern Crescent (301),a,Drumern Crescent,30,5446913,96511301,Richmond Hill,37878
 43.8549566,-79.4238098,2,16th Avenue (415),a,16th Avenue,368,5446604,92831415,Richmond Hill,37878
@@ -1630,75 +1132,57 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8549566,-79.4238098,2,Berwick Crescent (497),a,Berwick Crescent,61,5446863,95936497,Richmond Hill,37878
 43.8549656,-79.4237569,2,16th Avenue (651),a,16th Avenue,368,5446604,630426651,Richmond Hill,37878
 43.8549656,-79.4237569,2,Lloyd Hill Lane (652),a,Lloyd Hill Lane,7,25180049,630426652,Richmond Hill,37878
-43.8549699,-79.382734,2,Sims Crescent (351),a,Sims Crescent,37,5447279,98614351,Richmond Hill,37878
 43.8549719,-79.4237202,2,16th Avenue (419),a,16th Avenue,368,5446604,92831419,Richmond Hill,37878
 43.8549719,-79.4237202,2,16th Avenue (508),a,16th Avenue,368,5446604,92831508,Richmond Hill,37878
 43.8549719,-79.4237202,2,Berwick Crescent (432),a,Berwick Crescent,61,5446863,95936432,Richmond Hill,37878
 43.8549762,-79.4602477,2,Bathurst Street (507),a,Bathurst Street,383,5446829,328453507,Richmond Hill,37878
 43.8549766,-79.4554471,2,Drumern Crescent (286),a,Drumern Crescent,30,5446913,96511286,Richmond Hill,37878
-43.8549894,-79.3930482,2,West Beaver Creek Road (667),a,West Beaver Creek Road,133,5447473,328451667,Richmond Hill,37878
 43.8549941,-79.4554093,2,Drumern Crescent (287),a,Drumern Crescent,30,5446913,96511287,Richmond Hill,37878
-43.8549955,-79.3826337,2,Sims Crescent (352),a,Sims Crescent,37,5447279,98614352,Richmond Hill,37878
 43.8549994,-79.4235763,2,16th Avenue (442),a,16th Avenue,368,5446604,451763442,Richmond Hill,37878
 43.8550113,-79.4553467,2,Drumern Crescent (288),a,Drumern Crescent,30,5446913,96511288,Richmond Hill,37878
-43.8550295,-79.3824959,2,Sims Crescent (353),a,Sims Crescent,37,5447279,98614353,Richmond Hill,37878
-43.855038,-79.3824584,2,Sims Crescent (354),a,Sims Crescent,37,5447279,98614354,Richmond Hill,37878
 43.8550386,-79.4239758,2,16th Avenue (730),a,16th Avenue,368,5446604,297028730,Richmond Hill,37878
 43.8550429,-79.4487192,2,Greenbelt Crescent (655),a,Greenbelt Crescent,25,5446764,94548655,Richmond Hill,37878
 43.8550464,-79.4594108,2,Weldrick Road West (373),a,Weldrick Road West,53,5447736,579527373,Richmond Hill,37878
 43.8550464,-79.4594108,2,Weldrick Road West (379),a,Weldrick Road West,53,5447736,579527379,Richmond Hill,37878
-43.8550465,-79.3824208,2,Sims Crescent (355),a,Sims Crescent,37,5447279,98614355,Richmond Hill,37878
 43.8550514,-79.4516627,2,Drumern Crescent (299),a,Drumern Crescent,30,5446913,96511299,Richmond Hill,37878
 43.8550553,-79.4413463,2,Penwick Crescent (394),a,Penwick Crescent,23,5446768,94592394,Richmond Hill,37878
 43.855061,-79.4238414,2,16th Avenue (416),a,16th Avenue,368,5446604,92831416,Richmond Hill,37878
 43.855061,-79.4238414,2,16th Avenue (510),a,16th Avenue,368,5446604,92831510,Richmond Hill,37878
 43.855061,-79.4238414,2,Berwick Crescent (494),a,Berwick Crescent,61,5446863,95936494,Richmond Hill,37878
-43.8550668,-79.3785488,2,East Beaver Creek Road (217),a,East Beaver Creek Road,150,5447485,99042217,Richmond Hill,37878
 43.8550739,-79.4485733,2,Greenbelt Crescent (654),a,Greenbelt Crescent,25,5446764,94548654,Richmond Hill,37878
 43.8550745,-79.4426501,2,Avenue Road (783),a,Avenue Road,57,5447833,630426783,Richmond Hill,37878
 43.8550775,-79.4237496,2,16th Avenue (424),a,16th Avenue,368,5446604,92831424,Richmond Hill,37878
 43.8550775,-79.4237496,2,16th Avenue (509),a,16th Avenue,368,5446604,92831509,Richmond Hill,37878
 43.8550775,-79.4237496,2,Berwick Crescent (437),a,Berwick Crescent,61,5446863,95936437,Richmond Hill,37878
 43.8550775,-79.4237496,2,Berwick Crescent (500),a,Berwick Crescent,61,5446863,95936500,Richmond Hill,37878
-43.8550973,-79.3821955,2,Sims Crescent (356),a,Sims Crescent,37,5447279,98614356,Richmond Hill,37878
 43.8550995,-79.4485161,2,Greenbelt Crescent (653),a,Greenbelt Crescent,25,5446764,94548653,Richmond Hill,37878
 43.8550999,-79.4591505,2,Weldrick Road West (374),a,Weldrick Road West,53,5447736,579527374,Richmond Hill,37878
 43.8551018,-79.4236168,2,16th Avenue (443),a,16th Avenue,368,5446604,451763443,Richmond Hill,37878
 43.8551024,-79.4230381,2,16th Avenue (731),a,16th Avenue,368,5446604,297028731,Richmond Hill,37878
-43.8551058,-79.3821554,2,Sims Crescent (668),a,Sims Crescent,37,5447279,334956668,Richmond Hill,37878
 43.8551188,-79.4229521,2,16th Avenue (420),a,16th Avenue,368,5446604,92831420,Richmond Hill,37878
 43.8551234,-79.4401876,2,Rathfon Crescent (115),a,Rathfon Crescent,21,5446770,94607115,Richmond Hill,37878
 43.8551313,-79.3851065,2,Leslie Street (489),a,Leslie Street,582,5446825,328452489,Richmond Hill,37878
 43.8551341,-79.451785,2,Drumern Crescent (297),a,Drumern Crescent,30,5446913,96511297,Richmond Hill,37878
 43.8551366,-79.4238811,2,Berwick Crescent (208),a,Berwick Crescent,61,5446863,328450208,Richmond Hill,37878
-43.8551395,-79.3819953,2,Sims Crescent (357),a,Sims Crescent,37,5447279,98614357,Richmond Hill,37878
 43.8551399,-79.4566911,2,Castle Rock Drive (913),a,Castle Rock Drive,67,5447782,328452913,Richmond Hill,37878
 43.8551399,-79.4566911,2,Castle Rock Drive (760),a,Castle Rock Drive,67,5447782,630426760,Richmond Hill,37878
-43.8551403,-79.3928948,2,West Beaver Creek Road (668),a,West Beaver Creek Road,133,5447473,328451668,Richmond Hill,37878
-43.8551476,-79.3819593,2,Sims Crescent (669),a,Sims Crescent,37,5447279,334956669,Richmond Hill,37878
 43.8551556,-79.458332,2,Stephen Street (095),a,Stephen Street,29,5446773,94634095,Richmond Hill,37878
 43.8551579,-79.4237766,2,Berwick Crescent (376),a,Berwick Crescent,61,5446863,328450376,Richmond Hill,37878
-43.8551599,-79.3819042,2,Sims Crescent (334),a,Sims Crescent,37,5447279,328450334,Richmond Hill,37878
 43.8551672,-79.4238888,2,Berwick Crescent (491),a,Berwick Crescent,61,5446863,95936491,Richmond Hill,37878
 43.8551722,-79.4583367,2,Stephen Street (176),a,Stephen Street,29,5446773,579527176,Richmond Hill,37878
 43.8551722,-79.4401881,2,Rathfon Crescent (049),a,Rathfon Crescent,21,5446770,579527049,Richmond Hill,37878
 43.8551819,-79.4226665,2,16th Avenue (421),a,16th Avenue,368,5446604,92831421,Richmond Hill,37878
 43.8551819,-79.4226665,2,16th Avenue (477),a,16th Avenue,368,5446604,92831477,Richmond Hill,37878
-43.8551967,-79.3817404,2,Sims Crescent (335),a,Sims Crescent,37,5447279,328450335,Richmond Hill,37878
-43.8552134,-79.3927736,2,West Beaver Creek Road (225),a,West Beaver Creek Road,133,5447473,497565225,Richmond Hill,37878
 43.8552212,-79.4229639,2,16th Avenue (423),a,16th Avenue,368,5446604,92831423,Richmond Hill,37878
 43.8552263,-79.4519443,2,Drumern Crescent (296),a,Drumern Crescent,30,5446913,96511296,Richmond Hill,37878
 43.855231,-79.4402061,2,Rathfon Crescent (050),a,Rathfon Crescent,21,5446770,579527050,Richmond Hill,37878
 43.8552351,-79.4238021,2,Berwick Crescent (504),a,Berwick Crescent,61,5446863,95936504,Richmond Hill,37878
-43.8552445,-79.3786081,2,East Beaver Creek Road (218),a,East Beaver Creek Road,150,5447485,99042218,Richmond Hill,37878
 43.8552506,-79.4583559,2,Stephen Street (094),a,Stephen Street,29,5446773,94634094,Richmond Hill,37878
 43.8552506,-79.4583559,2,Weldrick Road West (245),a,Weldrick Road West,53,5447736,328453245,Richmond Hill,37878
 43.8552546,-79.4336738,2,Yonge Street (069),a,Yonge Street,892,5446601,92567069,Richmond Hill,37878
-43.8552547,-79.3927051,2,West Beaver Creek Road (669),a,West Beaver Creek Road,133,5447473,328451669,Richmond Hill,37878
 43.8552623,-79.4495158,2,Greenbelt Crescent (771),a,Greenbelt Crescent,25,5446764,630426771,Richmond Hill,37878
 43.8552665,-79.422272,2,16th Avenue (478),a,16th Avenue,368,5446604,92831478,Richmond Hill,37878
 43.8552722,-79.4402081,2,Rathfon Crescent (051),a,Rathfon Crescent,21,5446770,579527051,Richmond Hill,37878
-43.8552733,-79.3926534,2,West Beaver Creek Road (670),a,West Beaver Creek Road,133,5447473,328451670,Richmond Hill,37878
 43.8552738,-79.4227081,2,16th Avenue (422),a,16th Avenue,368,5446604,92831422,Richmond Hill,37878
 43.8552738,-79.4227081,2,16th Avenue (473),a,16th Avenue,368,5446604,92831473,Richmond Hill,37878
 43.8552783,-79.4481428,2,Greenbelt Crescent (356),a,Greenbelt Crescent,25,5446764,579526356,Richmond Hill,37878
@@ -1706,7 +1190,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8552828,-79.4334299,2,Yonge Street (835),a,Yonge Street,892,5446601,92566835,Richmond Hill,37878
 43.855286,-79.4603285,2,Bathurst Street (508),a,Bathurst Street,383,5446829,328453508,Richmond Hill,37878
 43.8553005,-79.4521042,2,Drumern Crescent (295),a,Drumern Crescent,30,5446913,96511295,Richmond Hill,37878
-43.8553027,-79.3925877,2,West Beaver Creek Road (172),a,West Beaver Creek Road,133,5447473,560838172,Richmond Hill,37878
 43.8553069,-79.4495754,2,Greenbelt Crescent (772),a,Greenbelt Crescent,25,5446764,630426772,Richmond Hill,37878
 43.8553101,-79.4401937,2,Rathfon Crescent (052),a,Rathfon Crescent,21,5446770,579527052,Richmond Hill,37878
 43.8553303,-79.4426248,2,Avenue Road (782),a,Avenue Road,57,5447833,630426782,Richmond Hill,37878
@@ -1722,11 +1205,9 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8553661,-79.4522891,2,Drumern Crescent (294),a,Drumern Crescent,30,5446913,96511294,Richmond Hill,37878
 43.855382,-79.4334526,2,Yonge Street (026),a,Yonge Street,892,5446601,392305026,Richmond Hill,37878
 43.8553845,-79.4393351,2,Rathfon Crescent (094),a,Rathfon Crescent,21,5446770,630429094,Richmond Hill,37878
-43.8553855,-79.392403,2,West Beaver Creek Road (671),a,West Beaver Creek Road,133,5447473,328451671,Richmond Hill,37878
 43.855389,-79.438952,2,Springhead Gardens (446),a,Springhead Gardens,35,5446712,630428446,Richmond Hill,37878
 43.855389,-79.438952,2,Rathfon Crescent (096),a,Rathfon Crescent,21,5446770,630429096,Richmond Hill,37878
 43.8553958,-79.439054,2,Rathfon Crescent (095),a,Rathfon Crescent,21,5446770,630429095,Richmond Hill,37878
-43.855396,-79.3808526,2,Sims Crescent (336),a,Sims Crescent,37,5447279,328450336,Richmond Hill,37878
 43.8554023,-79.4524527,2,Drumern Crescent (293),a,Drumern Crescent,30,5446913,96511293,Richmond Hill,37878
 43.8554057,-79.4221124,2,16th Avenue (472),a,16th Avenue,368,5446604,92831472,Richmond Hill,37878
 43.8554057,-79.4221124,2,16th Avenue (476),a,16th Avenue,368,5446604,92831476,Richmond Hill,37878
@@ -1734,14 +1215,12 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8554177,-79.4337063,2,Yonge Street (604),a,Yonge Street,892,5446601,297028604,Richmond Hill,37878
 43.8554236,-79.4525489,2,Drumern Crescent (292),a,Drumern Crescent,30,5446913,96511292,Richmond Hill,37878
 43.8554337,-79.4532952,2,Drumern Crescent (289),a,Drumern Crescent,30,5446913,96511289,Richmond Hill,37878
-43.8554385,-79.3922006,2,West Beaver Creek Road (799),a,West Beaver Creek Road,133,5447473,503123799,Richmond Hill,37878
 43.855439,-79.4259962,2,Berwick Crescent (522),a,Berwick Crescent,61,5446863,95936522,Richmond Hill,37878
 43.8554391,-79.4219667,2,16th Avenue (475),a,16th Avenue,368,5446604,92831475,Richmond Hill,37878
 43.8554413,-79.4258925,2,Berwick Crescent (451),a,Berwick Crescent,61,5446863,451763451,Richmond Hill,37878
 43.8554446,-79.4257472,2,Berwick Crescent (519),a,Berwick Crescent,61,5446863,95936519,Richmond Hill,37878
 43.8554483,-79.453046,2,Drumern Crescent (290),a,Drumern Crescent,30,5446913,96511290,Richmond Hill,37878
 43.8554519,-79.4239569,2,Berwick Crescent (487),a,Berwick Crescent,61,5446863,95936487,Richmond Hill,37878
-43.8554528,-79.3805996,2,Sims Crescent (670),a,Sims Crescent,37,5447279,334956670,Richmond Hill,37878
 43.8554541,-79.4528094,2,Drumern Crescent (291),a,Drumern Crescent,30,5446913,96511291,Richmond Hill,37878
 43.8554546,-79.4256623,2,Berwick Crescent (453),a,Berwick Crescent,61,5446863,451763453,Richmond Hill,37878
 43.8554554,-79.4260701,2,Berwick Crescent (452),a,Berwick Crescent,61,5446863,451763452,Richmond Hill,37878
@@ -1750,23 +1229,18 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8554645,-79.4238651,2,Berwick Crescent (507),a,Berwick Crescent,61,5446863,95936507,Richmond Hill,37878
 43.8554658,-79.4334718,2,Yonge Street (568),a,Yonge Street,892,5446601,297028568,Richmond Hill,37878
 43.8554658,-79.4334718,2,Yonge Street (581),a,Yonge Street,892,5446601,297028581,Richmond Hill,37878
-43.8554709,-79.3920772,2,West Beaver Creek Road (672),a,West Beaver Creek Road,133,5447473,328451672,Richmond Hill,37878
 43.8554772,-79.4476799,2,Greenbelt Crescent (770),a,Greenbelt Crescent,25,5446764,630426770,Richmond Hill,37878
-43.8554817,-79.3920281,2,West Beaver Creek Road (673),a,West Beaver Creek Road,133,5447473,328451673,Richmond Hill,37878
 43.8554849,-79.425404,2,Berwick Crescent (454),a,Berwick Crescent,61,5446863,451763454,Richmond Hill,37878
 43.8554857,-79.4261121,2,Berwick Crescent (527),a,Berwick Crescent,61,5446863,95936527,Richmond Hill,37878
 43.8554881,-79.4213247,2,16th Avenue (480),a,16th Avenue,368,5446604,92831480,Richmond Hill,37878
 43.8554881,-79.4213247,2,16th Avenue (484),a,16th Avenue,368,5446604,92831484,Richmond Hill,37878
 43.8554881,-79.4213247,2,Elm Avenue (617),a,Elm Avenue,12,5446887,328449617,Richmond Hill,37878
-43.8554888,-79.3786886,2,East Beaver Creek Road (219),a,East Beaver Creek Road,150,5447485,99042219,Richmond Hill,37878
 43.8554988,-79.4426406,2,Avenue Road (350),a,Avenue Road,57,5447833,99662350,Richmond Hill,37878
 43.8554999,-79.4567638,2,Castle Rock Drive (758),a,Castle Rock Drive,67,5447782,630426758,Richmond Hill,37878
 43.8555038,-79.4476497,2,Greenbelt Crescent (769),a,Greenbelt Crescent,25,5446764,630426769,Richmond Hill,37878
 43.8555039,-79.4261314,2,Berwick Crescent (530),a,Berwick Crescent,61,5446863,95936530,Richmond Hill,37878
 43.8555112,-79.42518,2,Berwick Crescent (455),a,Berwick Crescent,61,5446863,451763455,Richmond Hill,37878
-43.8555116,-79.3918926,2,West Beaver Creek Road (171),a,West Beaver Creek Road,133,5447473,560838171,Richmond Hill,37878
 43.8555143,-79.425154,2,Berwick Crescent (921),a,Berwick Crescent,61,5446863,397277921,Richmond Hill,37878
-43.8555203,-79.3786995,2,East Beaver Creek Road (220),a,East Beaver Creek Road,150,5447485,99042220,Richmond Hill,37878
 43.8555252,-79.4250608,2,Berwick Crescent (439),a,Berwick Crescent,61,5446863,95936439,Richmond Hill,37878
 43.8555252,-79.4250608,2,Berwick Crescent (517),a,Berwick Crescent,61,5446863,95936517,Richmond Hill,37878
 43.8555252,-79.4250608,2,Estoril Street (399),a,Estoril Street,7,5447359,98790399,Richmond Hill,37878
@@ -1777,7 +1251,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8555468,-79.4249297,2,Berwick Crescent (450),a,Berwick Crescent,61,5446863,451763450,Richmond Hill,37878
 43.8555534,-79.4337257,2,Yonge Street (493),a,Yonge Street,892,5446601,473374493,Richmond Hill,37878
 43.8555534,-79.4337257,2,Yonge Street (501),a,Yonge Street,892,5446601,473374501,Richmond Hill,37878
-43.8555537,-79.3801501,2,Sims Crescent (671),a,Sims Crescent,37,5447279,334956671,Richmond Hill,37878
 43.8555573,-79.4214966,2,16th Avenue (733),a,16th Avenue,368,5446604,297028733,Richmond Hill,37878
 43.8555724,-79.433505,2,Yonge Street (569),a,Yonge Street,892,5446601,297028569,Richmond Hill,37878
 43.8555832,-79.4247087,2,Berwick Crescent (449),a,Berwick Crescent,61,5446863,451763449,Richmond Hill,37878
@@ -1791,7 +1264,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8556031,-79.4208247,2,16th Avenue (783),a,16th Avenue,368,5446604,401675783,Richmond Hill,37878
 43.8556061,-79.4245699,2,Berwick Crescent (442),a,Berwick Crescent,61,5446863,95936442,Richmond Hill,37878
 43.8556072,-79.4208129,2,16th Avenue (485),a,16th Avenue,368,5446604,92831485,Richmond Hill,37878
-43.8556083,-79.3799067,2,Sims Crescent (672),a,Sims Crescent,37,5447279,334956672,Richmond Hill,37878
 43.8556141,-79.4208009,2,16th Avenue (784),a,16th Avenue,368,5446604,401675784,Richmond Hill,37878
 43.8556156,-79.4244553,2,Berwick Crescent (448),a,Berwick Crescent,61,5446863,451763448,Richmond Hill,37878
 43.8556163,-79.4567019,2,Weldrick Road West (472),a,Weldrick Road West,53,5447736,451763472,Richmond Hill,37878
@@ -1809,36 +1281,23 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8556233,-79.4413565,2,Penwick Crescent (395),a,Penwick Crescent,23,5446768,94592395,Richmond Hill,37878
 43.855633,-79.4207824,2,16th Avenue (786),a,16th Avenue,368,5446604,401675786,Richmond Hill,37878
 43.8556424,-79.4484493,2,Kilkenny Place (510),a,Kilkenny Place,4,5446765,579526510,Richmond Hill,37878
-43.8556447,-79.3912901,2,West Beaver Creek Road (674),a,West Beaver Creek Road,133,5447473,328451674,Richmond Hill,37878
-43.8556616,-79.3796695,2,Sims Crescent (337),a,Sims Crescent,37,5447279,328450337,Richmond Hill,37878
 43.855665,-79.4207635,2,16th Avenue (481),a,16th Avenue,368,5446604,92831481,Richmond Hill,37878
 43.855665,-79.4207635,2,16th Avenue (486),a,16th Avenue,368,5446604,92831486,Richmond Hill,37878
 43.855665,-79.4207635,2,16th Avenue (578),a,16th Avenue,368,5446604,579525578,Richmond Hill,37878
 43.8556665,-79.3852613,2,Leslie Street (488),a,Leslie Street,582,5446825,328452488,Richmond Hill,37878
-43.8556788,-79.3911352,2,West Beaver Creek Road (173),a,West Beaver Creek Road,133,5447473,560838173,Richmond Hill,37878
 43.8556903,-79.4337558,2,Yonge Street (192),a,Yonge Street,892,5446601,392305192,Richmond Hill,37878
-43.8556965,-79.3795141,2,Sims Crescent (338),a,Sims Crescent,37,5447279,328450338,Richmond Hill,37878
 43.8557009,-79.4208581,2,16th Avenue (482),a,16th Avenue,368,5446604,92831482,Richmond Hill,37878
 43.8557049,-79.4205804,2,16th Avenue (213),a,16th Avenue,368,5446604,560837213,Richmond Hill,37878
 43.8557049,-79.4205804,2,16th Avenue (233),a,16th Avenue,368,5446604,560837233,Richmond Hill,37878
 43.8557153,-79.4335379,2,Yonge Street (000),a,Yonge Street,892,5446601,392305000,Richmond Hill,37878
 43.8557173,-79.4239732,2,Berwick Crescent (635),a,Berwick Crescent,61,5446863,95936635,Richmond Hill,37878
 43.8557208,-79.4426896,2,Avenue Road (781),a,Avenue Road,57,5447833,630426781,Richmond Hill,37878
-43.8558153,-79.3789858,2,Sims Crescent (358),a,Sims Crescent,37,5447279,98614358,Richmond Hill,37878
 43.8558254,-79.4239828,2,Berwick Crescent (636),a,Berwick Crescent,61,5446863,95936636,Richmond Hill,37878
-43.8558278,-79.3789296,2,Sims Crescent (339),a,Sims Crescent,37,5447279,328450339,Richmond Hill,37878
 43.8558312,-79.4250527,2,Estoril Street (400),a,Estoril Street,7,5447359,98790400,Richmond Hill,37878
-43.855832,-79.3904389,2,West Beaver Creek Road (675),a,West Beaver Creek Road,133,5447473,328451675,Richmond Hill,37878
 43.8558494,-79.4389419,2,Springhead Gardens (169),a,Springhead Gardens,35,5446712,579527169,Richmond Hill,37878
-43.8558534,-79.3788151,2,Sims Crescent (359),a,Sims Crescent,37,5447279,98614359,Richmond Hill,37878
-43.8558534,-79.3788151,2,East Beaver Creek Road (181),a,East Beaver Creek Road,150,5447485,99042181,Richmond Hill,37878
-43.8558534,-79.3788151,2,East Beaver Creek Road (221),a,East Beaver Creek Road,150,5447485,99042221,Richmond Hill,37878
 43.8558592,-79.4414073,2,Penwick Crescent (788),a,Penwick Crescent,23,5446768,630426788,Richmond Hill,37878
-43.8558735,-79.3902443,2,West Beaver Creek Road (455),a,West Beaver Creek Road,133,5447473,530161455,Richmond Hill,37878
 43.8558914,-79.3853311,2,Leslie Street (487),a,Leslie Street,582,5446825,328452487,Richmond Hill,37878
 43.8559371,-79.4427758,2,Avenue Road (780),a,Avenue Road,57,5447833,630426780,Richmond Hill,37878
-43.8559603,-79.3898575,2,West Beaver Creek Road (389),a,West Beaver Creek Road,133,5447473,579527389,Richmond Hill,37878
-43.856001,-79.3896763,2,West Beaver Creek Road (676),a,West Beaver Creek Road,133,5447473,328451676,Richmond Hill,37878
 43.8560052,-79.4569385,2,Annette Gate (143),a,Annette Gate,5,5447195,98415143,Richmond Hill,37878
 43.8560207,-79.3853717,2,Leslie Street (486),a,Leslie Street,582,5446825,328452486,Richmond Hill,37878
 43.8560486,-79.4261323,2,Berwick Crescent (452),a,Berwick Crescent,61,5446863,95936452,Richmond Hill,37878
@@ -1856,7 +1315,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8561427,-79.4587171,2,Sabrina Court (785),a,Sabrina Court,26,5447082,354033785,Richmond Hill,37878
 43.8561435,-79.4587973,2,Sabrina Court (787),a,Sabrina Court,26,5447082,354033787,Richmond Hill,37878
 43.8561446,-79.4402734,2,Brightway Crescent (546),a,Brightway Crescent,9,5446769,94601546,Richmond Hill,37878
-43.856148,-79.3890105,2,West Beaver Creek Road (677),a,West Beaver Creek Road,133,5447473,328451677,Richmond Hill,37878
 43.8561566,-79.4586814,2,Sabrina Court (784),a,Sabrina Court,26,5447082,354033784,Richmond Hill,37878
 43.8561582,-79.4588325,2,Sabrina Court (788),a,Sabrina Court,26,5447082,354033788,Richmond Hill,37878
 43.8561784,-79.4586541,2,Sabrina Court (783),a,Sabrina Court,26,5447082,354033783,Richmond Hill,37878
@@ -1866,13 +1324,11 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8562079,-79.4588735,2,Sabrina Court (388),a,Sabrina Court,26,5447082,97631388,Richmond Hill,37878
 43.8562079,-79.4588735,2,Sabrina Court (104),a,Sabrina Court,26,5447082,579527104,Richmond Hill,37878
 43.8562334,-79.4415509,2,Penwick Crescent (789),a,Penwick Crescent,23,5446768,630426789,Richmond Hill,37878
-43.856237,-79.3886111,2,West Beaver Creek Road (454),a,West Beaver Creek Road,133,5447473,530161454,Richmond Hill,37878
 43.8562448,-79.4586503,2,Sabrina Court (781),a,Sabrina Court,26,5447082,354033781,Richmond Hill,37878
 43.8562498,-79.4494852,2,Greenbelt Crescent (657),a,Greenbelt Crescent,25,5446764,94548657,Richmond Hill,37878
 43.856274,-79.449473,2,Greenbelt Crescent (774),a,Greenbelt Crescent,25,5446764,630426774,Richmond Hill,37878
 43.8562783,-79.4261359,2,Berwick Crescent (454),a,Berwick Crescent,61,5446863,95936454,Richmond Hill,37878
 43.8562859,-79.4570557,2,Annette Gate (144),a,Annette Gate,5,5447195,98415144,Richmond Hill,37878
-43.8562935,-79.3883578,2,West Beaver Creek Road (678),a,West Beaver Creek Road,133,5447473,328451678,Richmond Hill,37878
 43.8562994,-79.4494348,2,Greenbelt Crescent (775),a,Greenbelt Crescent,25,5446764,630426775,Richmond Hill,37878
 43.8563006,-79.443096,2,Avenue Road (778),a,Avenue Road,57,5447833,630426778,Richmond Hill,37878
 43.8563009,-79.4535092,2,Weldrick Road West (247),a,Weldrick Road West,53,5447736,328453247,Richmond Hill,37878
@@ -1898,9 +1354,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8564019,-79.4454547,2,Leora Court (048),a,Leora Court,13,5446766,630429048,Richmond Hill,37878
 43.8564113,-79.4604307,2,Hoste Lane (814),a,Hoste Lane,3,16143517,408997814,Richmond Hill,37878
 43.8564128,-79.4587128,2,Sabrina Court (845),a,Sabrina Court,26,5447082,473374845,Richmond Hill,37878
-43.8564136,-79.3878312,2,Granton Drive (893),a,Granton Drive,23,5446978,96979893,Richmond Hill,37878
-43.8564136,-79.3878312,2,West Beaver Creek Road (608),a,West Beaver Creek Road,133,5447473,99014608,Richmond Hill,37878
-43.8564136,-79.3878312,2,West Beaver Creek Road (634),a,West Beaver Creek Road,133,5447473,630426634,Richmond Hill,37878
 43.8564149,-79.4589176,2,Sabrina Court (778),a,Sabrina Court,26,5447082,354033778,Richmond Hill,37878
 43.8564334,-79.4433101,2,Merrylynn Drive (819),a,Merrylynn Drive,12,5446767,94574819,Richmond Hill,37878
 43.8564334,-79.4433101,2,Avenue Road (346),a,Avenue Road,57,5447833,99662346,Richmond Hill,37878
@@ -1922,7 +1375,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8564849,-79.4599876,2,Hoste Lane (429),a,Hoste Lane,3,16143517,328454429,Richmond Hill,37878
 43.8564849,-79.4599876,2,Jodphur Lane (430),a,Jodphur Lane,3,16143518,328454430,Richmond Hill,37878
 43.8564887,-79.4010832,2,Valleymede Drive (707),a,Valleymede Drive,134,5447474,328451707,Richmond Hill,37878
-43.8564911,-79.38789,2,Granton Drive (638),a,Granton Drive,23,5446978,630426638,Richmond Hill,37878
 43.8564987,-79.4431977,2,Merrylynn Drive (038),a,Merrylynn Drive,12,5446767,630429038,Richmond Hill,37878
 43.8565052,-79.44753,2,Greenbelt Crescent (765),a,Greenbelt Crescent,25,5446764,630426765,Richmond Hill,37878
 43.8565109,-79.4525157,2,Weldrick Road West (452),a,Weldrick Road West,53,5447736,99505452,Richmond Hill,37878
@@ -1932,17 +1384,13 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8565404,-79.4167457,2,16th Avenue (265),a,16th Avenue,368,5446604,92831265,Richmond Hill,37878
 43.8565404,-79.4167457,2,16th Avenue (302),a,16th Avenue,368,5446604,92831302,Richmond Hill,37878
 43.8565404,-79.4167457,2,16th Avenue (411),a,16th Avenue,368,5446604,92831411,Richmond Hill,37878
-43.8565493,-79.3879139,2,Granton Drive (261),a,Granton Drive,23,5446978,328449261,Richmond Hill,37878
 43.8565501,-79.4161456,2,Fern Avenue (241),a,Fern Avenue,88,5446888,328450241,Richmond Hill,37878
 43.856556,-79.4165048,2,16th Avenue (311),a,16th Avenue,368,5446604,92831311,Richmond Hill,37878
-43.8565561,-79.3790467,2,East Beaver Creek Road (908),a,East Beaver Creek Road,150,5447485,334956908,Richmond Hill,37878
 43.8565571,-79.4437728,2,Leora Court (041),a,Leora Court,13,5446766,630429041,Richmond Hill,37878
 43.8565662,-79.4571706,2,Annette Gate (145),a,Annette Gate,5,5447195,98415145,Richmond Hill,37878
 43.8565691,-79.441771,2,Penwick Crescent (791),a,Penwick Crescent,23,5446768,630426791,Richmond Hill,37878
-43.8565818,-79.3870904,2,West Beaver Creek Road (635),a,West Beaver Creek Road,133,5447473,630426635,Richmond Hill,37878
 43.8565891,-79.4163517,2,16th Avenue (314),a,16th Avenue,368,5446604,92831314,Richmond Hill,37878
 43.8565893,-79.4475463,2,Greenbelt Crescent (764),a,Greenbelt Crescent,25,5446764,630426764,Richmond Hill,37878
-43.8565999,-79.3870279,2,West Beaver Creek Road (636),a,West Beaver Creek Road,133,5447473,630426636,Richmond Hill,37878
 43.8566049,-79.4520206,2,Walmer Road (597),a,Walmer Road,7,5446706,93809597,Richmond Hill,37878
 43.8566049,-79.4520206,2,Weldrick Road West (453),a,Weldrick Road West,53,5447736,99505453,Richmond Hill,37878
 43.8566049,-79.4520206,2,Weldrick Road West (371),a,Weldrick Road West,53,5447736,579527371,Richmond Hill,37878
@@ -1955,11 +1403,7 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8566236,-79.4161919,2,Fern Avenue (230),a,Fern Avenue,88,5446888,579526230,Richmond Hill,37878
 43.8566307,-79.4009425,2,Valleymede Drive (708),a,Valleymede Drive,134,5447474,328451708,Richmond Hill,37878
 43.8566397,-79.4405309,2,Brightway Crescent (547),a,Brightway Crescent,9,5446769,94601547,Richmond Hill,37878
-43.8566428,-79.3790753,2,East Beaver Creek Road (014),a,East Beaver Creek Road,150,5447485,363931014,Richmond Hill,37878
-43.8566439,-79.3879411,2,Granton Drive (262),a,Granton Drive,23,5446978,328449262,Richmond Hill,37878
 43.8566453,-79.4476925,2,Greenbelt Crescent (659),a,Greenbelt Crescent,25,5446764,94548659,Richmond Hill,37878
-43.8566458,-79.3868259,2,West Beaver Creek Road (637),a,West Beaver Creek Road,133,5447473,630426637,Richmond Hill,37878
-43.8566458,-79.3868259,2,West Beaver Creek Road (743),a,West Beaver Creek Road,133,5447473,630426743,Richmond Hill,37878
 43.8566465,-79.4165397,2,16th Avenue (262),a,16th Avenue,368,5446604,92831262,Richmond Hill,37878
 43.8566497,-79.4436838,2,Leora Court (438),a,Leora Court,13,5446766,94565438,Richmond Hill,37878
 43.8566497,-79.4436838,2,Avenue Road (345),a,Avenue Road,57,5447833,99662345,Richmond Hill,37878
@@ -1972,19 +1416,14 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8566707,-79.4475776,2,Greenbelt Crescent (660),a,Greenbelt Crescent,25,5446764,94548660,Richmond Hill,37878
 43.8566707,-79.4475776,2,Greenbelt Crescent (357),a,Greenbelt Crescent,25,5446764,579526357,Richmond Hill,37878
 43.8566731,-79.4600606,2,Jodphur Lane (431),a,Jodphur Lane,3,16143518,328454431,Richmond Hill,37878
-43.8566841,-79.3879527,2,Granton Drive (263),a,Granton Drive,23,5446978,328449263,Richmond Hill,37878
 43.8566848,-79.41637,2,16th Avenue (260),a,16th Avenue,368,5446604,92831260,Richmond Hill,37878
-43.856692,-79.3790915,2,East Beaver Creek Road (182),a,East Beaver Creek Road,150,5447485,99042182,Richmond Hill,37878
 43.8567063,-79.4515166,2,Weldrick Road West (450),a,Weldrick Road West,53,5447736,99505450,Richmond Hill,37878
 43.8567126,-79.4162253,2,16th Avenue (258),a,16th Avenue,368,5446604,92831258,Richmond Hill,37878
 43.8567126,-79.4162253,2,16th Avenue (284),a,16th Avenue,368,5446604,92831284,Richmond Hill,37878
 43.8567126,-79.4162253,2,Fern Avenue (754),a,Fern Avenue,88,5446888,96222754,Richmond Hill,37878
-43.8567291,-79.3865037,2,West Beaver Creek Road (741),a,West Beaver Creek Road,133,5447473,630426741,Richmond Hill,37878
-43.8567291,-79.3865037,2,West Beaver Creek Road (744),a,West Beaver Creek Road,133,5447473,630426744,Richmond Hill,37878
 43.8567308,-79.4428029,2,Merrylynn Drive (821),a,Merrylynn Drive,12,5446767,94574821,Richmond Hill,37878
 43.856743,-79.4373919,2,Hillcrest Gate (873),a,Hillcrest Gate,5,5446784,94744873,Richmond Hill,37878
 43.856752,-79.4160651,2,16th Avenue (727),a,16th Avenue,368,5446604,297028727,Richmond Hill,37878
-43.8567545,-79.3791127,2,East Beaver Creek Road (533),a,East Beaver Creek Road,150,5447485,328452533,Richmond Hill,37878
 43.8567587,-79.4155413,2,16th Avenue (295),a,16th Avenue,368,5446604,92831295,Richmond Hill,37878
 43.856762,-79.4460289,2,125 Weldrick Road West (940),a,125 Weldrick Road West,4,5447729,99481940,Richmond Hill,37878
 43.8567706,-79.4239704,2,Berwick Crescent (640),a,Berwick Crescent,61,5446863,95936640,Richmond Hill,37878
@@ -1995,77 +1434,40 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.856781,-79.4162556,2,Fern Avenue (231),a,Fern Avenue,88,5446888,579526231,Richmond Hill,37878
 43.8567861,-79.4185698,2,Gordon Rowe Crescent (145),a,Gordon Rowe Crescent,35,5447113,97884145,Richmond Hill,37878
 43.8567893,-79.3855705,2,Leslie Street (640),a,Leslie Street,582,5446825,95412640,Richmond Hill,37878
-43.8567926,-79.3860662,2,West Beaver Creek Road (678),a,West Beaver Creek Road,133,5447473,328453678,Richmond Hill,37878
-43.8567986,-79.3862353,2,West Beaver Creek Road (392),a,West Beaver Creek Road,133,5447473,579527392,Richmond Hill,37878
-43.8567986,-79.3862353,2,West Beaver Creek Road (393),a,West Beaver Creek Road,133,5447473,579527393,Richmond Hill,37878
-43.8567986,-79.3862353,2,West Beaver Creek Road (742),a,West Beaver Creek Road,133,5447473,630426742,Richmond Hill,37878
-43.8568065,-79.3854237,2,Leslie Street (852),a,Leslie Street,582,5446825,95412852,Richmond Hill,37878
 43.8568098,-79.4162857,2,Fern Avenue (668),a,Fern Avenue,88,5446888,96222668,Richmond Hill,37878
 43.8568171,-79.4162458,2,Fern Avenue (733),a,Fern Avenue,88,5446888,96222733,Richmond Hill,37878
-43.8568264,-79.3791289,2,East Beaver Creek Road (749),a,East Beaver Creek Road,150,5447485,630426749,Richmond Hill,37878
 43.8568381,-79.4154273,2,16th Avenue (268),a,16th Avenue,368,5446604,92831268,Richmond Hill,37878
 43.8568381,-79.4154273,2,16th Avenue (274),a,16th Avenue,368,5446604,92831274,Richmond Hill,37878
 43.8568381,-79.4154273,2,16th Avenue (299),a,16th Avenue,368,5446604,92831299,Richmond Hill,37878
-43.8568471,-79.3857637,2,West Beaver Creek Road (651),a,West Beaver Creek Road,133,5447473,99014651,Richmond Hill,37878
 43.8568497,-79.4156136,2,16th Avenue (277),a,16th Avenue,368,5446604,92831277,Richmond Hill,37878
 43.856859,-79.4005258,2,Valleymede Drive (710),a,Valleymede Drive,134,5447474,328451710,Richmond Hill,37878
 43.8568632,-79.4163405,2,Fern Avenue (667),a,Fern Avenue,88,5446888,96222667,Richmond Hill,37878
-43.8568791,-79.3861358,2,West Beaver Creek Road (679),a,West Beaver Creek Road,133,5447473,328453679,Richmond Hill,37878
 43.8568797,-79.4162281,2,Fern Avenue (735),a,Fern Avenue,88,5446888,96222735,Richmond Hill,37878
-43.8568862,-79.385595,2,Leslie Street (633),a,Leslie Street,582,5446825,95412633,Richmond Hill,37878
-43.8568862,-79.385595,2,Leslie Street (684),a,Leslie Street,582,5446825,95412684,Richmond Hill,37878
-43.8568862,-79.385595,2,West Beaver Creek Road (652),a,West Beaver Creek Road,133,5447473,99014652,Richmond Hill,37878
-43.8568862,-79.385595,2,East Beaver Creek Road (172),a,East Beaver Creek Road,150,5447485,99042172,Richmond Hill,37878
 43.8569071,-79.4559827,2,Dexter Road (534),a,Dexter Road,6,5446906,96441534,Richmond Hill,37878
-43.8569191,-79.3854442,2,Leslie Street (685),a,Leslie Street,582,5446825,95412685,Richmond Hill,37878
-43.8569191,-79.3854442,2,Leslie Street (853),a,Leslie Street,582,5446825,95412853,Richmond Hill,37878
-43.8569191,-79.3854442,2,East Beaver Creek Road (173),a,East Beaver Creek Road,150,5447485,99042173,Richmond Hill,37878
-43.8569191,-79.3854442,2,East Beaver Creek Road (174),a,East Beaver Creek Road,150,5447485,99042174,Richmond Hill,37878
-43.856927,-79.3791597,2,East Beaver Creek Road (184),a,East Beaver Creek Road,150,5447485,99042184,Richmond Hill,37878
 43.8569367,-79.4002873,2,Valleymede Drive (711),a,Valleymede Drive,134,5447474,328451711,Richmond Hill,37878
 43.8569391,-79.446077,2,125 Weldrick Road West (939),a,125 Weldrick Road West,4,5447729,99481939,Richmond Hill,37878
-43.8569473,-79.3858027,2,West Beaver Creek Road (654),a,West Beaver Creek Road,133,5447473,99014654,Richmond Hill,37878
 43.856951,-79.442145,2,Penwick Crescent (033),a,Penwick Crescent,23,5446768,579527033,Richmond Hill,37878
 43.8569584,-79.4557267,2,Dexter Road (535),a,Dexter Road,6,5446906,96441535,Richmond Hill,37878
 43.8569595,-79.44428,2,Avenue Road (028),a,Avenue Road,57,5447833,473375028,Richmond Hill,37878
-43.8569613,-79.3852754,2,East Beaver Creek Road (175),a,East Beaver Creek Road,150,5447485,99042175,Richmond Hill,37878
 43.8569668,-79.4421593,2,Penwick Crescent (398),a,Penwick Crescent,23,5446768,94592398,Richmond Hill,37878
 43.8569829,-79.4147749,2,16th Avenue (537),a,16th Avenue,368,5446604,630426537,Richmond Hill,37878
-43.8569911,-79.3856153,2,Leslie Street (667),a,Leslie Street,582,5446825,95412667,Richmond Hill,37878
-43.8569911,-79.3856153,2,Leslie Street (681),a,Leslie Street,582,5446825,95412681,Richmond Hill,37878
-43.8569911,-79.3856153,2,West Beaver Creek Road (645),a,West Beaver Creek Road,133,5447473,99014645,Richmond Hill,37878
-43.8569911,-79.3856153,2,West Beaver Creek Road (653),a,West Beaver Creek Road,133,5447473,99014653,Richmond Hill,37878
 43.8570052,-79.4000366,2,Valleymede Drive (712),a,Valleymede Drive,134,5447474,328451712,Richmond Hill,37878
 43.8570126,-79.4549167,2,Dexter Road (536),a,Dexter Road,6,5446906,96441536,Richmond Hill,37878
-43.8570229,-79.3854645,2,Leslie Street (675),a,Leslie Street,582,5446825,95412675,Richmond Hill,37878
-43.8570229,-79.3854645,2,Leslie Street (686),a,Leslie Street,582,5446825,95412686,Richmond Hill,37878
-43.8570229,-79.3854645,2,West Beaver Creek Road (644),a,West Beaver Creek Road,133,5447473,99014644,Richmond Hill,37878
-43.8570229,-79.3854645,2,East Beaver Creek Road (167),a,East Beaver Creek Road,150,5447485,99042167,Richmond Hill,37878
 43.857026,-79.4422127,2,Merrylynn Drive (822),a,Merrylynn Drive,12,5446767,94574822,Richmond Hill,37878
 43.857026,-79.4422127,2,Penwick Crescent (399),a,Penwick Crescent,23,5446768,94592399,Richmond Hill,37878
 43.8570262,-79.4145795,2,16th Avenue (538),a,16th Avenue,368,5446604,630426538,Richmond Hill,37878
-43.8570359,-79.379219,2,East Beaver Creek Road (185),a,East Beaver Creek Road,150,5447485,99042185,Richmond Hill,37878
 43.8570484,-79.4606503,2,Pemberton Road (699),a,Pemberton Road,10,5446705,93801699,Richmond Hill,37878
-43.8570579,-79.3853072,2,East Beaver Creek Road (166),a,East Beaver Creek Road,150,5447485,99042166,Richmond Hill,37878
 43.8570683,-79.4605423,2,Pemberton Road (700),a,Pemberton Road,10,5446705,93801700,Richmond Hill,37878
-43.8570697,-79.38478,2,East Beaver Creek Road (176),a,East Beaver Creek Road,150,5447485,99042176,Richmond Hill,37878
 43.8570711,-79.4375185,2,Hillcrest Gate (872),a,Hillcrest Gate,5,5446784,94744872,Richmond Hill,37878
 43.8570714,-79.4164221,2,Fern Avenue (665),a,Fern Avenue,88,5446888,96222665,Richmond Hill,37878
 43.8570969,-79.4163094,2,Fern Avenue (737),a,Fern Avenue,88,5446888,96222737,Richmond Hill,37878
-43.8571142,-79.385644,2,Leslie Street (666),a,Leslie Street,582,5446825,95412666,Richmond Hill,37878
 43.8571163,-79.4408313,2,Brightway Crescent (549),a,Brightway Crescent,9,5446769,94601549,Richmond Hill,37878
-43.8571338,-79.3854855,2,Leslie Street (677),a,Leslie Street,582,5446825,95412677,Richmond Hill,37878
 43.8571345,-79.4395157,2,Springhead Gardens (447),a,Springhead Gardens,35,5446712,630428447,Richmond Hill,37878
 43.8571345,-79.4395157,2,Springhead Gardens (071),a,Springhead Gardens,35,5446712,630429071,Richmond Hill,37878
 43.8571345,-79.4395157,2,Baif Boulevard (067),a,Baif Boulevard,19,5446783,630429067,Richmond Hill,37878
 43.857158,-79.3948812,2,Southgate Crescent (549),a,Southgate Crescent,29,5446950,96792549,Richmond Hill,37878
 43.857159,-79.3949559,2,Southgate Crescent (548),a,Southgate Crescent,29,5446950,96792548,Richmond Hill,37878
-43.8571604,-79.3848274,2,East Beaver Creek Road (165),a,East Beaver Creek Road,150,5447485,99042165,Richmond Hill,37878
-43.857163,-79.3792902,2,East Beaver Creek Road (186),a,East Beaver Creek Road,150,5447485,99042186,Richmond Hill,37878
 43.8571641,-79.4394127,2,Baif Boulevard (066),a,Baif Boulevard,19,5446783,630429066,Richmond Hill,37878
-43.8571655,-79.3845535,2,East Beaver Creek Road (164),a,East Beaver Creek Road,150,5447485,99042164,Richmond Hill,37878
-43.8571655,-79.3845535,2,East Beaver Creek Road (177),a,East Beaver Creek Road,150,5447485,99042177,Richmond Hill,37878
-43.8571655,-79.3845535,2,East Beaver Creek Road (202),a,East Beaver Creek Road,150,5447485,99042202,Richmond Hill,37878
 43.8571659,-79.3948064,2,Southgate Crescent (550),a,Southgate Crescent,29,5446950,96792550,Richmond Hill,37878
 43.8571663,-79.4163878,2,Fern Avenue (662),a,Fern Avenue,88,5446888,96222662,Richmond Hill,37878
 43.8571663,-79.4163878,2,Fern Avenue (738),a,Fern Avenue,88,5446888,96222738,Richmond Hill,37878
@@ -2078,23 +1480,17 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8572077,-79.3991215,2,Valleymede Drive (715),a,Valleymede Drive,134,5447474,328451715,Richmond Hill,37878
 43.8572122,-79.4165393,2,Gordon Rowe Crescent (347),a,Gordon Rowe Crescent,35,5447113,579526347,Richmond Hill,37878
 43.8572144,-79.3950539,2,Southgate Crescent (546),a,Southgate Crescent,29,5446950,96792546,Richmond Hill,37878
-43.8572162,-79.3793313,2,East Beaver Creek Road (750),a,East Beaver Creek Road,150,5447485,630426750,Richmond Hill,37878
 43.8572231,-79.4341022,2,Yonge Street (544),a,Yonge Street,892,5446601,473374544,Richmond Hill,37878
 43.8572264,-79.4375865,2,Hillcrest Gate (871),a,Hillcrest Gate,5,5446784,94744871,Richmond Hill,37878
 43.8572323,-79.4202378,2,Belinda Court (374),a,Belinda Court,28,5446851,95775374,Richmond Hill,37878
 43.8572323,-79.4202378,2,Gordon Rowe Crescent (116),a,Gordon Rowe Crescent,35,5447113,97884116,Richmond Hill,37878
 43.8572323,-79.4202378,2,Gordon Rowe Crescent (137),a,Gordon Rowe Crescent,35,5447113,97884137,Richmond Hill,37878
 43.8572327,-79.4261357,2,Berwick Crescent (457),a,Berwick Crescent,61,5446863,95936457,Richmond Hill,37878
-43.857233,-79.3793442,2,East Beaver Creek Road (534),a,East Beaver Creek Road,150,5447485,328452534,Richmond Hill,37878
 43.8572368,-79.4164146,2,Fern Avenue (911),a,Fern Avenue,88,5446888,328451911,Richmond Hill,37878
 43.8572368,-79.4164146,2,Gordon Rowe Crescent (147),a,Gordon Rowe Crescent,35,5447113,97884147,Richmond Hill,37878
-43.8572467,-79.3841778,2,East Beaver Creek Road (540),a,East Beaver Creek Road,150,5447485,328452540,Richmond Hill,37878
 43.8572507,-79.4200691,2,Belinda Court (375),a,Belinda Court,28,5446851,95775375,Richmond Hill,37878
 43.8572554,-79.4419203,2,Merrylynn Drive (823),a,Merrylynn Drive,12,5446767,94574823,Richmond Hill,37878
-43.8572722,-79.3793744,2,East Beaver Creek Road (187),a,East Beaver Creek Road,150,5447485,99042187,Richmond Hill,37878
 43.8572756,-79.4542033,2,Dexter Road (537),a,Dexter Road,6,5446906,96441537,Richmond Hill,37878
-43.8572762,-79.3840412,2,East Beaver Creek Road (541),a,East Beaver Creek Road,150,5447485,328452541,Richmond Hill,37878
-43.8572762,-79.3840412,2,East Beaver Creek Road (753),a,East Beaver Creek Road,150,5447485,630426753,Richmond Hill,37878
 43.8572813,-79.4447091,2,Avenue Road (027),a,Avenue Road,57,5447833,473375027,Richmond Hill,37878
 43.8572926,-79.3987381,2,Valleymede Drive (716),a,Valleymede Drive,134,5447474,328451716,Richmond Hill,37878
 43.857296,-79.3950891,2,Southgate Crescent (545),a,Southgate Crescent,29,5446950,96792545,Richmond Hill,37878
@@ -2102,7 +1498,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8573491,-79.3984824,2,Valleymede Drive (780),a,Valleymede Drive,134,5447474,512186780,Richmond Hill,37878
 43.85735,-79.4388672,2,Baif Boulevard (274),a,Baif Boulevard,19,5446783,328454274,Richmond Hill,37878
 43.8573646,-79.4539243,2,Dexter Road (538),a,Dexter Road,6,5446906,96441538,Richmond Hill,37878
-43.8573816,-79.3794709,2,East Beaver Creek Road (188),a,East Beaver Creek Road,150,5447485,99042188,Richmond Hill,37878
 43.8573823,-79.4477632,2,Greenbelt Crescent (648),a,Greenbelt Crescent,25,5446764,94548648,Richmond Hill,37878
 43.8573889,-79.434142,2,Yonge Street (798),a,Yonge Street,892,5446601,328452798,Richmond Hill,37878
 43.8573889,-79.434142,2,Yonge Street (500),a,Yonge Street,892,5446601,579527500,Richmond Hill,37878
@@ -2112,17 +1507,12 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8574382,-79.4586552,2,Pemberton Road (702),a,Pemberton Road,10,5446705,93801702,Richmond Hill,37878
 43.857452,-79.3857154,2,Leslie Street (597),a,Leslie Street,582,5446825,579526597,Richmond Hill,37878
 43.8574544,-79.4126116,2,16th Avenue (278),a,16th Avenue,368,5446604,661635278,Richmond Hill,37878
-43.8574555,-79.3832709,2,East Beaver Creek Road (222),a,East Beaver Creek Road,150,5447485,99042222,Richmond Hill,37878
-43.8574555,-79.3832709,2,East Beaver Creek Road (754),a,East Beaver Creek Road,150,5447485,630426754,Richmond Hill,37878
-43.8574555,-79.3832709,2,Mural Street (904),a,Mural Street,56,5447695,334956904,Richmond Hill,37878
-43.8574555,-79.3832709,2,Mural Street (913),a,Mural Street,56,5447695,334956913,Richmond Hill,37878
 43.8574589,-79.3855659,2,Leslie Street (678),a,Leslie Street,582,5446825,95412678,Richmond Hill,37878
 43.8574714,-79.3881797,2,Granton Drive (264),a,Granton Drive,23,5446978,328449264,Richmond Hill,37878
 43.8574791,-79.3978949,2,Valleymede Drive (718),a,Valleymede Drive,134,5447474,328451718,Richmond Hill,37878
 43.8574791,-79.3978949,2,Valleymede Drive (720),a,Valleymede Drive,134,5447474,328451720,Richmond Hill,37878
 43.8574929,-79.447792,2,Greenbelt Crescent (646),a,Greenbelt Crescent,25,5446764,94548646,Richmond Hill,37878
 43.8574929,-79.447792,2,Weldrick Road West (451),a,Weldrick Road West,53,5447736,99505451,Richmond Hill,37878
-43.8575008,-79.379617,2,East Beaver Creek Road (189),a,East Beaver Creek Road,150,5447485,99042189,Richmond Hill,37878
 43.8575021,-79.4189117,2,Belinda Court (376),a,Belinda Court,28,5446851,95775376,Richmond Hill,37878
 43.8575052,-79.3933165,2,Southgate Crescent (552),a,Southgate Crescent,29,5446950,96792552,Richmond Hill,37878
 43.8575186,-79.4416553,2,Merrylynn Drive (831),a,Merrylynn Drive,12,5446767,94574831,Richmond Hill,37878
@@ -2134,7 +1524,6 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8575307,-79.4151283,2,Somerset Crescent (049),a,Somerset Crescent,25,5447055,97433049,Richmond Hill,37878
 43.8575369,-79.4188237,2,Belinda Court (377),a,Belinda Court,28,5446851,95775377,Richmond Hill,37878
 43.8575386,-79.4122324,2,16th Avenue (279),a,16th Avenue,368,5446604,661635279,Richmond Hill,37878
-43.8575488,-79.3833554,2,Mural Street (562),a,Mural Street,56,5447695,328452562,Richmond Hill,37878
 43.8575494,-79.3951818,2,Southgate Crescent (544),a,Southgate Crescent,29,5446950,96792544,Richmond Hill,37878
 43.8575525,-79.4154015,2,Somerset Crescent (052),a,Somerset Crescent,25,5447055,97433052,Richmond Hill,37878
 43.8575563,-79.4121393,2,16th Avenue (243),a,16th Avenue,368,5446604,661635243,Richmond Hill,37878
@@ -2142,29 +1531,22 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8575563,-79.4121393,2,16th Avenue (280),a,16th Avenue,368,5446604,661635280,Richmond Hill,37878
 43.8575673,-79.4381631,2,Baif Boulevard (273),a,Baif Boulevard,19,5446783,328454273,Richmond Hill,37878
 43.8575696,-79.397486,2,Valleymede Drive (721),a,Valleymede Drive,134,5447474,328451721,Richmond Hill,37878
-43.857571,-79.3832634,2,Mural Street (496),a,Mural Street,56,5447695,328452496,Richmond Hill,37878
 43.8575722,-79.418773,2,Belinda Court (378),a,Belinda Court,28,5446851,95775378,Richmond Hill,37878
-43.8575785,-79.3833823,2,Mural Street (507),a,Mural Street,56,5447695,99426507,Richmond Hill,37878
 43.857584,-79.4339773,2,Yonge Street (001),a,Yonge Street,892,5446601,392305001,Richmond Hill,37878
 43.857584,-79.4339773,2,Yonge Street (234),a,Yonge Street,892,5446601,392305234,Richmond Hill,37878
 43.8575863,-79.3882128,2,Granton Drive (895),a,Granton Drive,23,5446978,96979895,Richmond Hill,37878
 43.8575863,-79.3882128,2,Granton Drive (896),a,Granton Drive,23,5446978,96979896,Richmond Hill,37878
 43.8575929,-79.4377476,2,Hillcrest Gate (068),a,Hillcrest Gate,5,5446784,630429068,Richmond Hill,37878
-43.857602,-79.379776,2,East Beaver Creek Road (190),a,East Beaver Creek Road,150,5447485,99042190,Richmond Hill,37878
 43.857607,-79.4154373,2,Somerset Crescent (053),a,Somerset Crescent,25,5447055,97433053,Richmond Hill,37878
-43.8576104,-79.3832608,2,Mural Street (474),a,Mural Street,56,5447695,99426474,Richmond Hill,37878
 43.8576172,-79.4187718,2,Belinda Court (379),a,Belinda Court,28,5446851,95775379,Richmond Hill,37878
 43.8576197,-79.4398646,2,Springhead Gardens (278),a,Springhead Gardens,35,5446712,328454278,Richmond Hill,37878
 43.8576232,-79.4115433,2,16th Avenue (248),a,16th Avenue,368,5446604,661635248,Richmond Hill,37878
 43.8576285,-79.4120393,2,16th Avenue (242),a,16th Avenue,368,5446604,661635242,Richmond Hill,37878
 43.8576308,-79.4448986,2,Avenue Road (017),a,Avenue Road,57,5447833,473375017,Richmond Hill,37878
 43.8576315,-79.4413814,2,Brightway Crescent (928),a,Brightway Crescent,9,5446769,579525928,Richmond Hill,37878
-43.8576438,-79.3824691,2,East Beaver Creek Road (914),a,East Beaver Creek Road,150,5447485,334956914,Richmond Hill,37878
 43.8576447,-79.4413955,2,Brightway Crescent (551),a,Brightway Crescent,9,5446769,94601551,Richmond Hill,37878
-43.8576554,-79.3824195,2,East Beaver Creek Road (642),a,East Beaver Creek Road,150,5447485,653920642,Richmond Hill,37878
 43.8576573,-79.4304694,2,Marshall Street (316),a,Marshall Street,6,5446785,94749316,Richmond Hill,37878
 43.8576619,-79.4339925,2,Yonge Street (711),a,Yonge Street,892,5446601,500082711,Richmond Hill,37878
-43.8576659,-79.3823749,2,East Beaver Creek Road (224),a,East Beaver Creek Road,150,5447485,99042224,Richmond Hill,37878
 43.8576672,-79.3952409,2,Southgate Crescent (543),a,Southgate Crescent,29,5446950,96792543,Richmond Hill,37878
 43.8576692,-79.4377808,2,Baif Boulevard (247),a,Baif Boulevard,19,5446783,94741247,Richmond Hill,37878
 43.8576692,-79.4377808,2,Baif Boulevard (644),a,Baif Boulevard,19,5446783,579525644,Richmond Hill,37878
@@ -2174,20 +1556,12 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.857691,-79.3857031,2,Leslie Street (579),a,Leslie Street,582,5446825,579526579,Richmond Hill,37878
 43.857691,-79.3857031,2,Leslie Street (596),a,Leslie Street,582,5446825,579526596,Richmond Hill,37878
 43.857691,-79.3857031,2,Leslie Street (599),a,Leslie Street,582,5446825,579526599,Richmond Hill,37878
-43.8576913,-79.3822622,2,East Beaver Creek Road (913),a,East Beaver Creek Road,150,5447485,473374913,Richmond Hill,37878
-43.8576945,-79.3799477,2,East Beaver Creek Road (191),a,East Beaver Creek Road,150,5447485,99042191,Richmond Hill,37878
 43.8576946,-79.4414488,2,Merrylynn Drive (832),a,Merrylynn Drive,12,5446767,94574832,Richmond Hill,37878
 43.8576946,-79.4414488,2,Brightway Crescent (553),a,Brightway Crescent,9,5446769,94601553,Richmond Hill,37878
-43.8577073,-79.3821827,2,East Beaver Creek Road (539),a,East Beaver Creek Road,150,5447485,328452539,Richmond Hill,37878
-43.8577073,-79.3821827,2,East Beaver Creek Road (564),a,East Beaver Creek Road,150,5447485,328452564,Richmond Hill,37878
-43.8577115,-79.379988,2,East Beaver Creek Road (751),a,East Beaver Creek Road,150,5447485,630426751,Richmond Hill,37878
 43.8577117,-79.446287,2,125 Weldrick Road West (938),a,125 Weldrick Road West,4,5447729,99481938,Richmond Hill,37878
-43.8577481,-79.3800744,2,East Beaver Creek Road (752),a,East Beaver Creek Road,150,5447485,630426752,Richmond Hill,37878
 43.8577503,-79.3966696,2,Valleymede Drive (722),a,Valleymede Drive,134,5447474,328451722,Richmond Hill,37878
 43.8577543,-79.4465064,2,Weldrick Road West (059),a,Weldrick Road West,53,5447736,630429059,Richmond Hill,37878
-43.8577598,-79.3801077,2,East Beaver Creek Road (192),a,East Beaver Creek Road,150,5447485,99042192,Richmond Hill,37878
 43.8577647,-79.4188838,2,Belinda Court (521),a,Belinda Court,28,5446851,630426521,Richmond Hill,37878
-43.857767,-79.3818869,2,East Beaver Creek Road (199),a,East Beaver Creek Road,150,5447485,99042199,Richmond Hill,37878
 43.8577682,-79.4189306,2,Belinda Court (520),a,Belinda Court,28,5446851,630426520,Richmond Hill,37878
 43.8577687,-79.4373496,2,Baif Boulevard (246),a,Baif Boulevard,19,5446783,94741246,Richmond Hill,37878
 43.8577723,-79.418838,2,Belinda Court (522),a,Belinda Court,28,5446851,630426522,Richmond Hill,37878
@@ -2207,12 +1581,10 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8578128,-79.3953489,2,Southgate Crescent (542),a,Southgate Crescent,29,5446950,96792542,Richmond Hill,37878
 43.8578128,-79.3953489,2,Southgate Crescent (560),a,Southgate Crescent,29,5446950,96792560,Richmond Hill,37878
 43.8578128,-79.3953489,2,Glenhurst Road (762),a,Glenhurst Road,15,5447206,98445762,Richmond Hill,37878
-43.8578159,-79.3802555,2,East Beaver Creek Road (193),a,East Beaver Creek Road,150,5447485,99042193,Richmond Hill,37878
 43.8578173,-79.418767,2,Belinda Court (524),a,Belinda Court,28,5446851,630426524,Richmond Hill,37878
 43.8578214,-79.4461883,2,Weldrick Road West (060),a,Weldrick Road West,53,5447736,630429060,Richmond Hill,37878
 43.8578238,-79.4340241,2,Yonge Street (235),a,Yonge Street,892,5446601,392305235,Richmond Hill,37878
 43.8578285,-79.3964684,2,Valleymede Drive (724),a,Valleymede Drive,134,5447474,328451724,Richmond Hill,37878
-43.8578356,-79.3815599,2,East Beaver Creek Road (538),a,East Beaver Creek Road,150,5447485,328452538,Richmond Hill,37878
 43.8578357,-79.4190295,2,Belinda Court (517),a,Belinda Court,28,5446851,630426517,Richmond Hill,37878
 43.8578357,-79.4190295,2,Belinda Court (536),a,Belinda Court,28,5446851,630426536,Richmond Hill,37878
 43.8578498,-79.4187506,2,Belinda Court (525),a,Belinda Court,28,5446851,630426525,Richmond Hill,37878
@@ -2222,28 +1594,21 @@ lat,lon,sz,names,len_cat,street,street_nodes,street_id,node_id,source_city,sourc
 43.8578615,-79.3952696,2,Glenhurst Road (342),a,Glenhurst Road,15,5447206,579526342,Richmond Hill,37878
 43.8578618,-79.4166842,2,Fern Avenue (912),a,Fern Avenue,88,5446888,328451912,Richmond Hill,37878
 43.8578618,-79.4166842,2,Elmsley Drive (030),a,Elmsley Drive,14,5447103,97801030,Richmond Hill,37878
-43.8578672,-79.381409,2,East Beaver Creek Road (537),a,East Beaver Creek Road,150,5447485,328452537,Richmond Hill,37878
 43.857868,-79.4411011,2,Merrylynn Drive (833),a,Merrylynn Drive,12,5446767,94574833,Richmond Hill,37878
 43.8578692,-79.419037,2,Belinda Court (535),a,Belinda Court,28,5446851,630426535,Richmond Hill,37878
 43.8578713,-79.4459656,2,Weldrick Road West (061),a,Weldrick Road West,53,5447736,630429061,Richmond Hill,37878
 43.857873,-79.3952509,2,Glenhurst Road (766),a,Glenhurst Road,15,5447206,98445766,Richmond Hill,37878
-43.8578731,-79.3804779,2,East Beaver Creek Road (194),a,East Beaver Creek Road,150,5447485,99042194,Richmond Hill,37878
 43.8578809,-79.4261311,2,Berwick Crescent (463),a,Berwick Crescent,61,5446863,95936463,Richmond Hill,37878
 43.8578841,-79.4250609,2,Estoril Street (401),a,Estoril Street,7,5447359,98790401,Richmond Hill,37878
 43.8578844,-79.4187499,2,Belinda Court (526),a,Belinda Court,28,5446851,630426526,Richmond Hill,37878
-43.8578851,-79.3813237,2,East Beaver Creek Road (198),a,East Beaver Creek Road,150,5447485,99042198,Richmond Hill,37878
 43.8578871,-79.3833768,2,Mural Street (475),a,Mural Street,56,5447695,99426475,Richmond Hill,37878
 43.8578919,-79.4165963,2,Elmsley Drive (035),a,Elmsley Drive,14,5447103,97801035,Richmond Hill,37878
 43.8578984,-79.3963172,2,Valleymede Drive (725),a,Valleymede Drive,134,5447474,328451725,Richmond Hill,37878
 43.8579002,-79.4563478,2,Pemberton Road (705),a,Pemberton Road,10,5446705,93801705,Richmond Hill,37878
 43.8579005,-79.4165598,2,Elmsley Drive (661),a,Elmsley Drive,14,5447103,328449661,Richmond Hill,37878
-43.8579008,-79.3811616,2,East Beaver Creek Road (197),a,East Beaver Creek Road,150,5447485,99042197,Richmond Hill,37878
 43.8579013,-79.4458318,2,Weldrick Road West (062),a,Weldrick Road West,53,5447736,630429062,Richmond Hill,37878
 43.8579026,-79.4190291,2,Belinda Court (534),a,Belinda Court,28,5446851,630426534,Richmond Hill,37878
-43.8579036,-79.380726,2,East Beaver Creek Road (195),a,East Beaver Creek Road,150,5447485,99042195,Richmond Hill,37878
-43.8579115,-79.380871,2,East Beaver Creek Road (536),a,East Beaver Creek Road,150,5447485,328452536,Richmond Hill,37878
 43.8579126,-79.4366771,2,Baif Boulevard (242),a,Baif Boulevard,19,5446783,94741242,Richmond Hill,37878
-43.8579158,-79.3809496,2,East Beaver Creek Road (196),a,East Beaver Creek Road,150,5447485,99042196,Richmond Hill,37878
 43.8579172,-79.418765,2,Belinda Court (527),a,Belinda Court,28,5446851,630426527,Richmond Hill,37878
 43.8579185,-79.4457549,2,Weldrick Road West (063),a,Weldrick Road West,53,5447736,630429063,Richmond Hill,37878
 43.8579202,-79.4133021,2,Somerset Crescent (048),a,Somerset Crescent,25,5447055,97433048,Richmond Hill,37878

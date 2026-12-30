@@ -2,10 +2,10 @@
   "city": "richmond_hill",
   "city_id": "37878",
   "download_strategy": "adaptive_quadtree",
-  "generated_at": "2026-12-29T20:44:50.616185+00:00",
-  "node_count": 22376,
+  "generated_at": "2026-12-30T17:57:45.384638+00:00",
+  "node_count": 21754,
   "schema_version": 1,
-  "sha256": "1dcee0059101d361c8b65f65fbb1a3b56cb25b35759f3b06ffbd2e507a6d47c5",
+  "sha256": "8e95f18ff593da5a4326f3d8d186478cc9073d44d538e646bbe18d505e0516c9",
   "source_city": "Richmond Hill",
-  "street_count": 1013
+  "street_count": 998
 }

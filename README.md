@@ -4,7 +4,12 @@
 
 # How to Use the Python Scripts
 
-1. `git clone https://github.com/codereport/city-strides-hacking.git`
+1. Clone the repository and its private planner submodule (requires access):
+
+```bash
+git clone --recurse-submodules https://github.com/codereport/city-strides-hacking.git
+cd city-strides-hacking
+```
 
 2. Install the dependencies:
 
@@ -49,7 +54,9 @@ worker stalls when the page is opened from disk.
 
 For a city without an OSM dataset, `./get_data_for_new_city.py CITY` downloads
 it. `./add_new_city.py CITY` registers a new CityStrides city and bounding box
-with the node downloader.
+with the node downloader. City registration uses the same automatic browser
+sign-in when cookies are missing or expired; `--city-id ID` skips the
+authenticated city search when you already know the ID.
 
 `--relation-id` requires an OSM boundary **relation** ID; node and way IDs do
 not identify a city area. Cape Town uses the City of Cape Town boundary,
@@ -63,8 +70,8 @@ relation `79604`, automatically:
 Empty or incomplete Overpass downloads are rejected. An unusable existing
 dataset is downloaded again automatically; use `--force` to replace a valid one.
 
-The two repository-root download commands are compatibility launchers. Their
-single canonical implementations live in `city-strides-route-planner/`, so
+The repository-root download and city registration commands are compatibility
+launchers. Their canonical implementations live in `city-strides-route-planner/`, so
 fixes and city configuration must be made there rather than copied between the
 parent repository and submodule.
 
@@ -75,9 +82,18 @@ The closed-loop route planner is maintained in the private
 it with:
 
 ```bash
-git submodule update --init --recursive
+git -c submodule.city-strides-route-planner.update=checkout submodule update --init city-strides-route-planner
 python3 route_planner.py serve --city richmond_hill
 ```
+
+An `upload-pack: not our ref` error means the pinned planner commit is
+unavailable from the submodule remote. The missing commit must be pushed from
+the checkout that contains it, or the parent reference must be corrected to a
+published planner commit. Retrying initialization alone cannot fix it.
+
+Push planner commits before the parent repository. Use
+`git push --recurse-submodules=check` when pushing the parent to check that its
+referenced planner commits have been published.
 
 The repository-root `route_planner.py` launches the private planner, so it can
 be run directly from this directory. Public GitHub Pages builds use a sparse

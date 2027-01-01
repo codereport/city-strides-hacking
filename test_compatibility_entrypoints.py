@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parent
 class CompatibilityEntrypointTest(unittest.TestCase):
     def test_root_scripts_delegate_to_the_canonical_planner_commands(self):
         expectations = {
+            "add_new_city.py": "--city-id",
             "download_node_csv.py": "--city",
             "get_data_for_new_city.py": "--query-type",
             "route_planner.py": "{generate,serve,fetch-all}",
